@@ -1,0 +1,55 @@
+[ 2026-03-15 18:13:49,511 ] 11 MedicineExpiryPredictor - INFO - ============================================================
+[ 2026-03-15 18:13:49,511 ] 12 MedicineExpiryPredictor - INFO - TRAINING PIPELINE STARTED
+[ 2026-03-15 18:13:49,513 ] 13 MedicineExpiryPredictor - INFO - ============================================================
+[ 2026-03-15 18:13:49,513 ] 16 MedicineExpiryPredictor - INFO - STEP 1: Data Ingestion
+[ 2026-03-15 18:13:49,513 ] 74 MedicineExpiryPredictor - INFO - Data Ingestion started
+[ 2026-03-15 18:13:49,589 ] 69 MedicineExpiryPredictor - INFO - Synthetic dataset created with shape: (2000, 14)
+[ 2026-03-15 18:13:49,600 ] 70 MedicineExpiryPredictor - INFO - Risk distribution:
+Low Risk       1704
+Medium Risk     185
+High Risk       111
+Name: expiry_risk, dtype: int64
+[ 2026-03-15 18:13:49,645 ] 82 MedicineExpiryPredictor - INFO - Raw data saved at: artifacts\raw_data.csv
+[ 2026-03-15 18:13:49,685 ] 89 MedicineExpiryPredictor - INFO - Train data saved: artifacts\train.csv
+[ 2026-03-15 18:13:49,685 ] 90 MedicineExpiryPredictor - INFO - Test data saved: artifacts\test.csv
+[ 2026-03-15 18:13:49,685 ] 91 MedicineExpiryPredictor - INFO - Data Ingestion completed successfully
+[ 2026-03-15 18:13:49,686 ] 21 MedicineExpiryPredictor - INFO - STEP 2: Data Transformation
+[ 2026-03-15 18:13:49,769 ] 81 MedicineExpiryPredictor - INFO - Train and test data loaded successfully
+[ 2026-03-15 18:13:49,779 ] 98 MedicineExpiryPredictor - INFO - Target encoding done: Low Risk=0, Medium Risk=1, High Risk=2
+[ 2026-03-15 18:13:49,779 ] 68 MedicineExpiryPredictor - INFO - Numerical features: ['stock_quantity', 'daily_sales_rate', 'days_until_expiry', 'reorder_frequency_days', 'price_per_unit', 'temperature_c', 'humidity_percent', 'months_in_stock', 'past_expiry_count', 'days_to_sell']
+[ 2026-03-15 18:13:49,779 ] 69 MedicineExpiryPredictor - INFO - Categorical features: ['medicine_type', 'season', 'storage_condition']
+[ 2026-03-15 18:13:49,822 ] 107 MedicineExpiryPredictor - INFO - Preprocessing pipeline applied successfully
+[ 2026-03-15 18:13:49,833 ] 19 MedicineExpiryPredictor - INFO - Object saved at: artifacts\preprocessor.pkl
+[ 2026-03-15 18:13:49,834 ] 119 MedicineExpiryPredictor - INFO - Preprocessor saved at: artifacts\preprocessor.pkl
+[ 2026-03-15 18:13:49,834 ] 28 MedicineExpiryPredictor - INFO - STEP 3: Model Training with MLflow
+[ 2026-03-15 18:13:49,834 ] 29 MedicineExpiryPredictor - INFO - Splitting train/test arrays into features and target
+[ 2026-03-15 18:13:49,867 ] 48 MedicineExpiryPredictor - INFO - Starting MLflow experiment tracking for all models
+[ 2026-03-15 18:13:50,403 ] 42 MedicineExpiryPredictor - INFO - Training model: Logistic Regression
+[ 2026-03-15 18:14:04,810 ] 70 MedicineExpiryPredictor - INFO - Logistic Regression | Train Acc: 0.9694 | Test Acc: 0.9575 | F1: 0.9543
+[ 2026-03-15 18:14:04,821 ] 42 MedicineExpiryPredictor - INFO - Training model: Decision Tree
+[ 2026-03-15 18:14:11,878 ] 70 MedicineExpiryPredictor - INFO - Decision Tree | Train Acc: 1.0000 | Test Acc: 0.9750 | F1: 0.9749
+[ 2026-03-15 18:14:11,887 ] 42 MedicineExpiryPredictor - INFO - Training model: Random Forest
+[ 2026-03-15 18:14:21,186 ] 70 MedicineExpiryPredictor - INFO - Random Forest | Train Acc: 1.0000 | Test Acc: 0.9800 | F1: 0.9794
+[ 2026-03-15 18:14:21,195 ] 42 MedicineExpiryPredictor - INFO - Training model: Gradient Boosting
+[ 2026-03-15 18:14:37,473 ] 70 MedicineExpiryPredictor - INFO - Gradient Boosting | Train Acc: 1.0000 | Test Acc: 0.9800 | F1: 0.9796
+[ 2026-03-15 18:14:37,549 ] 42 MedicineExpiryPredictor - INFO - Training model: XGBoost
+[ 2026-03-15 18:14:48,155 ] 70 MedicineExpiryPredictor - INFO - XGBoost | Train Acc: 1.0000 | Test Acc: 0.9850 | F1: 0.9850
+[ 2026-03-15 18:14:48,163 ] 60 MedicineExpiryPredictor - INFO - Model Report: {'Logistic Regression': 0.9575, 'Decision Tree': 0.975, 'Random Forest': 0.98, 'Gradient Boosting': 0.98, 'XGBoost': 0.985}
+[ 2026-03-15 18:14:48,164 ] 66 MedicineExpiryPredictor - INFO - Best Model: XGBoost with accuracy: 0.9850
+[ 2026-03-15 18:14:50,225 ] 80 MedicineExpiryPredictor - INFO - 
+Final Classification Report:
+              precision    recall  f1-score   support
+
+    Low Risk       0.99      0.99      0.99       336
+ Medium Risk       0.95      0.91      0.93        45
+   High Risk       0.90      1.00      0.95        19
+
+    accuracy                           0.98       400
+   macro avg       0.95      0.97      0.96       400
+weighted avg       0.99      0.98      0.98       400
+
+[ 2026-03-15 18:14:56,835 ] 19 MedicineExpiryPredictor - INFO - Object saved at: artifacts\model.pkl
+[ 2026-03-15 18:14:56,835 ] 94 MedicineExpiryPredictor - INFO - Best model saved at: artifacts\model.pkl
+[ 2026-03-15 18:14:56,898 ] 32 MedicineExpiryPredictor - INFO - ============================================================
+[ 2026-03-15 18:14:56,898 ] 33 MedicineExpiryPredictor - INFO - TRAINING COMPLETE | Best Model: XGBoost | Accuracy: 0.9850
+[ 2026-03-15 18:14:56,899 ] 34 MedicineExpiryPredictor - INFO - ============================================================

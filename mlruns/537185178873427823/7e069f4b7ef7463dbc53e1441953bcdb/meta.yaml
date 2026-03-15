@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/indun/OneDrive/Desktop/ml-project/mlruns/537185178873427823/7e069f4b7ef7463dbc53e1441953bcdb/artifacts
+end_time: 1773578494692
+entry_point_name: ''
+experiment_id: '537185178873427823'
+lifecycle_stage: active
+run_id: 7e069f4b7ef7463dbc53e1441953bcdb
+run_name: Random Forest
+run_uuid: 7e069f4b7ef7463dbc53e1441953bcdb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773578489263
+status: 3
+tags: []
+user_id: indun

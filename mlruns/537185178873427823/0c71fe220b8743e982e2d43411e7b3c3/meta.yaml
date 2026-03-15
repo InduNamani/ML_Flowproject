@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/indun/OneDrive/Desktop/ml-project/mlruns/537185178873427823/0c71fe220b8743e982e2d43411e7b3c3/artifacts
+end_time: 1773578688157
+entry_point_name: ''
+experiment_id: '537185178873427823'
+lifecycle_stage: active
+run_id: 0c71fe220b8743e982e2d43411e7b3c3
+run_name: XGBoost
+run_uuid: 0c71fe220b8743e982e2d43411e7b3c3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773578677617
+status: 3
+tags: []
+user_id: indun

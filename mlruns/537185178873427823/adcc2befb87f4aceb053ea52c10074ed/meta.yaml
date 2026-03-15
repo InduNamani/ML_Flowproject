@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/indun/OneDrive/Desktop/ml-project/mlruns/537185178873427823/adcc2befb87f4aceb053ea52c10074ed/artifacts
+end_time: 1773578118840
+entry_point_name: ''
+experiment_id: '537185178873427823'
+lifecycle_stage: active
+run_id: adcc2befb87f4aceb053ea52c10074ed
+run_name: Decision Tree
+run_uuid: adcc2befb87f4aceb053ea52c10074ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773578115067
+status: 3
+tags: []
+user_id: indun

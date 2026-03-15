@@ -1,0 +1,1601 @@
+medicine_type,stock_quantity,daily_sales_rate,days_until_expiry,reorder_frequency_days,season,storage_condition,price_per_unit,temperature_c,humidity_percent,months_in_stock,past_expiry_count,days_to_sell,expiry_risk
+Syrup,17,11.63,662,7,Spring,Refrigerated,205.55,36.5,34.4,0,5,1.5,Low Risk
+Vitamin,296,8.68,282,36,Summer,Cool & Dry,271.69,20.8,49.2,11,7,34.1,Low Risk
+Vitamin,426,13.71,664,86,Winter,Cool & Dry,400.28,41.0,39.1,4,5,31.1,Low Risk
+Antidiabetic,192,15.16,318,80,Summer,Room Temperature,481.62,31.2,40.9,11,5,12.7,Low Risk
+Antacid,220,6.11,566,34,Monsoon,Cool & Dry,77.75,33.6,78.6,0,9,36.0,Low Risk
+Vitamin,172,9.13,388,25,Spring,Room Temperature,296.11,30.4,39.2,20,2,18.8,Low Risk
+Painkiller,403,6.59,480,43,Monsoon,Room Temperature,442.53,16.3,50.4,22,6,61.2,Low Risk
+Antibiotic,69,6.16,676,12,Spring,Room Temperature,294.57,32.5,43.9,14,2,11.2,Low Risk
+Antacid,25,4.49,331,31,Summer,Cool & Dry,297.76,31.8,80.0,0,7,5.6,Low Risk
+Antihypertensive,136,16.63,362,52,Monsoon,Room Temperature,312.59,17.8,59.4,14,4,8.2,Low Risk
+Antihypertensive,19,3.65,643,18,Summer,Room Temperature,268.25,33.0,33.3,4,1,5.2,Low Risk
+Antihypertensive,127,14.05,291,57,Spring,Room Temperature,184.34,16.9,87.0,14,4,9.0,Low Risk
+Antihypertensive,303,18.95,124,22,Monsoon,Cool & Dry,90.29,18.5,89.4,12,6,16.0,Low Risk
+Antidiabetic,35,17.85,367,76,Summer,Room Temperature,56.8,30.3,68.7,19,3,2.0,Low Risk
+Antidiabetic,342,15.52,571,49,Spring,Refrigerated,113.9,41.1,71.0,9,4,22.0,Low Risk
+Supplement,310,17.39,665,44,Winter,Room Temperature,11.55,33.2,52.2,2,4,17.8,Low Risk
+Painkiller,158,15.54,70,73,Monsoon,Refrigerated,215.08,37.6,88.6,5,7,10.2,Medium Risk
+Antibiotic,268,7.08,125,23,Summer,Cool & Dry,370.11,29.8,43.4,21,1,37.9,Low Risk
+Painkiller,247,13.42,202,87,Spring,Refrigerated,17.0,34.1,36.4,14,7,18.4,Low Risk
+Vitamin,44,19.16,115,13,Spring,Cool & Dry,280.69,26.6,86.3,15,6,2.3,Low Risk
+Antibiotic,80,17.71,572,24,Summer,Refrigerated,498.63,33.0,41.2,16,9,4.5,Low Risk
+Syrup,200,14.17,592,68,Winter,Cool & Dry,376.28,17.2,70.6,16,7,14.1,Low Risk
+Antibiotic,99,15.17,132,22,Winter,Cool & Dry,126.69,26.3,44.0,2,4,6.5,Low Risk
+Vitamin,228,5.21,94,19,Monsoon,Cool & Dry,321.58,21.8,31.6,15,3,43.8,Low Risk
+Vitamin,136,13.63,698,65,Winter,Room Temperature,151.32,34.0,62.8,2,8,10.0,Low Risk
+Painkiller,497,18.49,726,56,Monsoon,Refrigerated,138.02,21.2,60.8,19,5,26.9,Low Risk
+Antacid,370,12.25,190,19,Summer,Refrigerated,320.05,23.4,62.7,21,2,30.2,Low Risk
+Antipyretic,427,0.63,167,34,Winter,Cool & Dry,422.02,26.7,48.8,2,8,677.8,High Risk
+Antidiabetic,389,4.55,162,83,Monsoon,Room Temperature,485.63,32.4,65.3,22,7,85.5,Low Risk
+Antipyretic,271,1.27,559,81,Winter,Room Temperature,253.5,29.3,55.0,22,6,213.4,Low Risk
+Antihypertensive,270,19.05,166,26,Winter,Room Temperature,371.05,24.4,41.4,7,9,14.2,Low Risk
+Painkiller,404,17.52,37,85,Spring,Cool & Dry,412.28,25.5,69.2,20,2,23.1,Medium Risk
+Supplement,316,12.27,488,47,Winter,Room Temperature,64.35,32.6,40.7,9,4,25.8,Low Risk
+Antidiabetic,393,0.87,525,69,Monsoon,Room Temperature,384.45,40.3,71.4,6,8,451.7,Medium Risk
+Syrup,399,11.71,47,18,Spring,Room Temperature,239.71,29.0,57.5,7,5,34.1,Medium Risk
+Antifungal,408,7.85,696,39,Winter,Refrigerated,178.27,21.8,63.7,18,8,52.0,Low Risk
+Antidiabetic,418,6.35,144,24,Summer,Cool & Dry,247.73,37.5,58.1,16,1,65.8,Low Risk
+Antacid,325,16.02,381,83,Winter,Cool & Dry,401.18,24.1,53.7,6,2,20.3,Low Risk
+Supplement,342,8.66,666,58,Winter,Cool & Dry,100.44,38.1,61.5,4,7,39.5,Low Risk
+Antibiotic,39,18.41,55,31,Winter,Refrigerated,299.3,35.8,39.8,15,4,2.1,Medium Risk
+Antipyretic,229,13.68,88,60,Monsoon,Cool & Dry,104.62,39.5,76.3,8,8,16.7,Medium Risk
+Antipyretic,104,17.04,155,18,Summer,Cool & Dry,273.09,37.9,47.4,8,5,6.1,Low Risk
+Supplement,248,13.64,311,69,Spring,Cool & Dry,363.61,33.0,57.0,6,9,18.2,Low Risk
+Syrup,29,8.53,318,72,Winter,Room Temperature,434.44,21.4,72.1,21,0,3.4,Low Risk
+Antihypertensive,232,13.75,515,49,Summer,Cool & Dry,445.53,39.2,40.7,11,3,16.9,Low Risk
+Antibiotic,373,12.41,556,27,Spring,Refrigerated,17.66,28.9,51.3,17,8,30.1,Low Risk
+Syrup,477,3.91,495,7,Summer,Cool & Dry,335.65,20.3,34.1,1,9,122.0,Low Risk
+Supplement,91,2.51,257,74,Winter,Cool & Dry,221.78,23.0,40.0,18,5,36.3,Low Risk
+Painkiller,127,13.26,284,69,Monsoon,Room Temperature,8.22,32.4,65.3,5,7,9.6,Low Risk
+Antipyretic,313,10.86,246,63,Monsoon,Refrigerated,172.68,34.6,78.3,22,5,28.8,Low Risk
+Antifungal,320,11.16,287,81,Winter,Room Temperature,173.8,25.9,63.7,9,0,28.7,Low Risk
+Antacid,389,2.13,120,7,Summer,Room Temperature,382.71,41.2,87.3,15,3,182.6,High Risk
+Antipyretic,134,13.49,87,66,Winter,Cool & Dry,474.18,16.3,50.1,12,5,9.9,Medium Risk
+Antihypertensive,212,13.4,483,69,Winter,Cool & Dry,226.26,33.3,69.7,12,4,15.8,Low Risk
+Antibiotic,299,6.12,302,49,Summer,Cool & Dry,357.53,35.8,53.6,23,4,48.9,Low Risk
+Painkiller,118,13.33,397,38,Winter,Refrigerated,324.44,25.5,62.8,20,7,8.9,Low Risk
+Syrup,205,15.83,626,54,Monsoon,Cool & Dry,461.61,15.2,87.3,10,4,13.0,Low Risk
+Antipyretic,217,5.29,561,73,Summer,Room Temperature,144.7,23.1,89.1,17,0,41.0,Low Risk
+Painkiller,449,2.38,491,55,Monsoon,Cool & Dry,137.31,15.1,89.6,1,8,188.7,Low Risk
+Supplement,411,14.91,343,41,Monsoon,Refrigerated,214.55,15.1,89.0,14,4,27.6,Low Risk
+Antacid,89,8.79,595,29,Summer,Room Temperature,225.91,29.9,89.7,21,4,10.1,Low Risk
+Antacid,212,1.51,22,18,Summer,Room Temperature,330.5,25.9,32.4,7,0,140.4,High Risk
+Antipyretic,254,16.39,263,52,Summer,Cool & Dry,94.51,37.8,31.7,0,5,15.5,Low Risk
+Vitamin,375,10.0,193,81,Summer,Cool & Dry,403.48,18.4,43.8,8,7,37.5,Low Risk
+Antipyretic,145,6.6,540,34,Summer,Cool & Dry,237.82,40.8,33.3,5,8,22.0,Low Risk
+Antipyretic,112,10.69,400,15,Monsoon,Cool & Dry,78.02,39.9,77.6,15,8,10.5,Low Risk
+Vitamin,275,0.74,435,24,Winter,Cool & Dry,138.05,16.3,56.1,3,5,371.6,Medium Risk
+Antifungal,67,16.88,403,57,Spring,Room Temperature,227.4,24.4,83.6,23,6,4.0,Low Risk
+Antihypertensive,275,4.49,216,32,Monsoon,Refrigerated,69.9,37.6,69.9,10,7,61.2,Low Risk
+Vitamin,223,9.44,555,29,Winter,Refrigerated,70.5,40.8,83.5,17,8,23.6,Low Risk
+Painkiller,472,3.52,442,68,Winter,Room Temperature,372.05,36.1,32.4,22,3,134.1,Low Risk
+Painkiller,434,4.84,141,45,Winter,Room Temperature,404.93,25.1,80.6,20,2,89.7,Low Risk
+Antipyretic,205,9.37,692,61,Monsoon,Refrigerated,303.92,30.1,87.9,10,9,21.9,Low Risk
+Painkiller,489,9.94,335,42,Winter,Refrigerated,270.05,26.4,39.3,23,6,49.2,Low Risk
+Supplement,496,15.78,529,26,Monsoon,Cool & Dry,480.93,37.2,33.9,17,0,31.4,Low Risk
+Antibiotic,162,4.68,343,75,Spring,Room Temperature,484.78,29.4,48.2,4,8,34.6,Low Risk
+Painkiller,39,0.66,539,62,Summer,Cool & Dry,13.85,28.4,69.5,7,3,59.1,Low Risk
+Antidiabetic,375,8.25,595,50,Monsoon,Refrigerated,148.6,16.3,62.3,0,3,45.5,Low Risk
+Antifungal,282,19.48,336,88,Monsoon,Room Temperature,11.64,37.2,85.8,11,3,14.5,Low Risk
+Antifungal,102,6.27,398,58,Spring,Room Temperature,160.1,38.6,79.7,10,0,16.3,Low Risk
+Antipyretic,439,19.93,662,16,Spring,Room Temperature,497.24,40.3,70.7,21,6,22.0,Low Risk
+Vitamin,340,12.32,421,63,Winter,Room Temperature,73.83,32.0,76.9,10,9,27.6,Low Risk
+Antipyretic,262,1.89,491,68,Monsoon,Room Temperature,21.66,31.5,50.0,9,3,138.6,Low Risk
+Antibiotic,323,8.74,704,42,Summer,Room Temperature,153.84,33.9,49.5,1,0,37.0,Low Risk
+Antacid,406,6.3,85,85,Monsoon,Refrigerated,177.09,30.4,79.9,2,7,64.4,Medium Risk
+Antifungal,76,15.27,677,87,Monsoon,Room Temperature,55.46,18.2,54.4,6,5,5.0,Low Risk
+Syrup,484,6.62,121,63,Summer,Room Temperature,291.66,22.7,48.8,23,2,73.1,Low Risk
+Vitamin,147,14.43,576,78,Spring,Refrigerated,317.33,25.2,82.5,21,7,10.2,Low Risk
+Painkiller,152,9.46,16,28,Winter,Refrigerated,203.84,21.5,69.9,18,6,16.1,High Risk
+Antipyretic,223,12.62,521,17,Summer,Cool & Dry,392.34,34.0,43.5,5,5,17.7,Low Risk
+Antacid,427,9.14,319,24,Winter,Room Temperature,62.01,36.4,59.3,1,1,46.7,Low Risk
+Syrup,270,1.97,442,39,Monsoon,Refrigerated,204.21,41.3,83.9,14,7,137.1,Low Risk
+Supplement,471,0.97,415,35,Monsoon,Room Temperature,118.08,35.4,45.4,18,9,485.6,Medium Risk
+Antidiabetic,31,10.08,143,23,Winter,Refrigerated,308.7,37.3,79.5,1,1,3.1,Low Risk
+Syrup,58,17.64,187,42,Spring,Cool & Dry,133.22,38.3,42.2,19,7,3.3,Low Risk
+Supplement,138,5.36,35,16,Spring,Room Temperature,300.91,21.0,54.3,14,3,25.7,Medium Risk
+Antifungal,413,17.48,173,20,Spring,Cool & Dry,380.76,32.3,53.8,21,0,23.6,Low Risk
+Vitamin,26,19.43,103,61,Spring,Room Temperature,214.13,15.2,52.2,8,3,1.3,Low Risk
+Antibiotic,210,2.85,504,37,Summer,Refrigerated,482.1,23.6,89.1,16,0,73.7,Low Risk
+Antibiotic,192,10.6,445,28,Spring,Cool & Dry,156.64,36.0,64.7,4,8,18.1,Low Risk
+Supplement,228,8.04,707,32,Monsoon,Cool & Dry,475.82,22.7,80.2,19,9,28.4,Low Risk
+Antidiabetic,53,6.14,164,40,Winter,Cool & Dry,13.32,32.4,81.1,1,1,8.6,Low Risk
+Supplement,390,17.31,306,15,Winter,Refrigerated,249.16,36.7,72.9,21,1,22.5,Low Risk
+Antihypertensive,404,13.61,58,30,Winter,Cool & Dry,324.34,21.3,82.6,8,7,29.7,Medium Risk
+Antacid,133,13.68,570,17,Spring,Room Temperature,256.08,41.9,72.5,20,9,9.7,Low Risk
+Antihypertensive,213,5.16,229,75,Monsoon,Cool & Dry,451.66,31.2,54.0,14,9,41.3,Low Risk
+Painkiller,428,12.22,608,44,Winter,Room Temperature,67.73,29.9,44.0,10,7,35.0,Low Risk
+Antibiotic,475,15.55,304,27,Summer,Room Temperature,136.42,24.2,72.1,1,2,30.5,Low Risk
+Antifungal,58,15.28,40,44,Spring,Room Temperature,396.17,19.3,38.3,16,9,3.8,Medium Risk
+Supplement,452,14.91,54,26,Summer,Cool & Dry,398.57,22.3,43.5,17,9,30.3,Medium Risk
+Vitamin,23,19.22,473,54,Winter,Room Temperature,210.98,36.8,45.0,4,4,1.2,Low Risk
+Antacid,16,18.09,138,16,Winter,Room Temperature,324.06,40.2,46.0,23,0,0.9,Low Risk
+Antihypertensive,422,7.41,544,22,Spring,Refrigerated,455.62,25.8,34.7,14,7,57.0,Low Risk
+Antipyretic,275,1.38,687,37,Monsoon,Cool & Dry,290.99,29.5,58.4,2,7,199.3,Low Risk
+Antibiotic,391,18.86,148,73,Spring,Refrigerated,423.91,37.6,62.9,6,0,20.7,Low Risk
+Syrup,368,11.27,166,71,Monsoon,Cool & Dry,175.14,40.8,37.3,2,8,32.7,Low Risk
+Antihypertensive,430,5.9,691,48,Monsoon,Room Temperature,129.84,26.7,53.9,17,8,72.9,Low Risk
+Antipyretic,49,1.57,702,54,Spring,Cool & Dry,52.79,32.3,44.0,6,3,31.2,Low Risk
+Vitamin,211,13.8,185,44,Summer,Cool & Dry,143.26,23.7,77.4,15,8,15.3,Low Risk
+Supplement,232,3.63,267,38,Monsoon,Cool & Dry,490.93,20.1,55.1,10,0,63.9,Low Risk
+Antidiabetic,248,7.96,363,28,Spring,Room Temperature,230.68,25.3,78.4,11,7,31.2,Low Risk
+Antihypertensive,323,11.65,139,14,Monsoon,Refrigerated,358.04,31.1,62.3,12,9,27.7,Low Risk
+Painkiller,113,15.23,121,66,Spring,Refrigerated,371.23,41.2,81.6,12,8,7.4,Low Risk
+Antipyretic,84,4.16,348,76,Summer,Room Temperature,348.34,19.7,44.8,13,8,20.2,Low Risk
+Supplement,122,6.83,494,31,Monsoon,Cool & Dry,232.11,21.6,68.4,23,0,17.9,Low Risk
+Antipyretic,40,8.52,153,21,Summer,Refrigerated,68.5,41.7,53.5,4,3,4.7,Low Risk
+Vitamin,401,5.34,285,50,Spring,Room Temperature,336.83,26.5,50.8,6,9,75.1,Low Risk
+Syrup,317,11.46,323,52,Summer,Room Temperature,420.33,15.2,60.8,2,4,27.7,Low Risk
+Antipyretic,78,10.03,438,65,Winter,Refrigerated,97.09,24.8,46.5,19,7,7.8,Low Risk
+Painkiller,276,17.78,193,28,Summer,Room Temperature,292.26,29.5,75.1,12,3,15.5,Low Risk
+Antihypertensive,485,11.53,205,49,Spring,Cool & Dry,456.86,30.3,81.8,12,1,42.1,Low Risk
+Antibiotic,214,13.43,311,67,Monsoon,Refrigerated,422.61,35.4,59.0,12,1,15.9,Low Risk
+Antidiabetic,51,8.94,678,10,Summer,Refrigerated,159.11,29.0,31.4,5,6,5.7,Low Risk
+Vitamin,310,17.84,288,84,Spring,Room Temperature,59.34,30.3,70.8,14,9,17.4,Low Risk
+Vitamin,134,6.34,478,66,Summer,Refrigerated,474.69,41.9,53.2,0,3,21.1,Low Risk
+Antibiotic,92,9.98,424,45,Monsoon,Refrigerated,398.87,39.2,74.3,21,8,9.2,Low Risk
+Antacid,40,9.83,649,37,Monsoon,Cool & Dry,128.59,22.5,49.8,4,1,4.1,Low Risk
+Painkiller,85,5.5,424,30,Monsoon,Refrigerated,362.51,25.2,75.2,23,2,15.5,Low Risk
+Syrup,356,0.66,417,44,Monsoon,Cool & Dry,29.56,15.4,41.2,2,6,539.4,High Risk
+Painkiller,316,7.12,396,38,Spring,Room Temperature,224.81,33.5,65.6,12,3,44.4,Low Risk
+Antihypertensive,390,2.81,77,13,Summer,Room Temperature,314.38,39.2,86.3,18,9,138.8,High Risk
+Antihypertensive,129,13.84,482,19,Summer,Refrigerated,478.49,19.0,54.5,15,2,9.3,Low Risk
+Antifungal,381,1.79,316,27,Spring,Refrigerated,74.55,40.5,45.0,2,4,212.8,Low Risk
+Antacid,451,10.11,10,35,Monsoon,Cool & Dry,159.03,19.7,34.0,13,8,44.6,High Risk
+Antifungal,316,14.09,197,71,Summer,Refrigerated,427.31,16.7,80.8,3,6,22.4,Low Risk
+Painkiller,49,3.46,202,67,Winter,Room Temperature,150.49,25.9,85.4,20,1,14.2,Low Risk
+Antidiabetic,70,16.03,264,43,Monsoon,Cool & Dry,245.1,22.4,46.1,14,2,4.4,Low Risk
+Antihypertensive,489,19.8,36,19,Spring,Room Temperature,63.61,25.5,65.8,7,0,24.7,Medium Risk
+Antacid,157,4.67,207,65,Monsoon,Room Temperature,98.3,20.7,37.9,18,4,33.6,Low Risk
+Antifungal,173,17.4,661,27,Monsoon,Refrigerated,140.85,26.5,64.3,23,9,9.9,Low Risk
+Vitamin,137,11.29,102,45,Monsoon,Cool & Dry,129.91,25.4,52.8,9,5,12.1,Low Risk
+Supplement,273,7.67,398,68,Monsoon,Cool & Dry,401.79,34.0,50.1,9,6,35.6,Low Risk
+Vitamin,110,4.91,117,47,Monsoon,Room Temperature,214.31,16.6,82.0,14,7,22.4,Low Risk
+Antacid,185,12.11,171,79,Monsoon,Room Temperature,124.13,20.8,66.2,16,9,15.3,Low Risk
+Antibiotic,257,18.88,218,20,Monsoon,Refrigerated,211.33,20.5,64.4,16,7,13.6,Low Risk
+Antibiotic,485,2.56,93,29,Monsoon,Cool & Dry,77.94,28.8,43.6,14,5,189.5,High Risk
+Antifungal,237,11.05,339,37,Monsoon,Cool & Dry,428.94,30.6,45.2,12,6,21.4,Low Risk
+Supplement,269,8.22,510,75,Summer,Refrigerated,446.81,27.1,80.2,4,4,32.7,Low Risk
+Antipyretic,93,7.63,349,65,Summer,Cool & Dry,468.49,33.2,40.6,21,8,12.2,Low Risk
+Antibiotic,86,7.87,220,84,Spring,Cool & Dry,64.1,18.5,77.3,0,3,10.9,Low Risk
+Antifungal,181,16.2,407,29,Monsoon,Cool & Dry,475.42,22.3,36.6,20,2,11.2,Low Risk
+Vitamin,186,2.63,78,78,Winter,Refrigerated,124.2,35.5,74.2,22,4,70.7,Medium Risk
+Antihypertensive,26,17.12,389,89,Monsoon,Cool & Dry,337.37,35.2,43.5,0,2,1.5,Low Risk
+Antibiotic,270,13.5,49,19,Monsoon,Room Temperature,131.92,31.3,82.5,8,7,20.0,Medium Risk
+Supplement,79,12.31,17,87,Winter,Refrigerated,154.68,25.9,76.4,11,5,6.4,High Risk
+Antibiotic,428,11.77,188,65,Winter,Room Temperature,30.01,36.9,52.3,9,8,36.4,Low Risk
+Antipyretic,363,3.19,615,10,Winter,Refrigerated,467.96,39.9,63.4,3,1,113.8,Low Risk
+Syrup,193,4.63,554,36,Spring,Refrigerated,137.58,15.9,66.6,18,6,41.7,Low Risk
+Supplement,137,5.13,621,7,Winter,Cool & Dry,275.72,18.2,56.0,23,1,26.7,Low Risk
+Painkiller,486,16.24,256,23,Winter,Cool & Dry,242.21,34.5,80.5,1,6,29.9,Low Risk
+Antipyretic,56,14.7,58,77,Spring,Cool & Dry,392.9,19.1,51.1,9,4,3.8,Medium Risk
+Antihypertensive,225,16.96,404,20,Winter,Refrigerated,122.62,16.8,35.3,7,1,13.3,Low Risk
+Antihypertensive,450,1.29,156,31,Summer,Refrigerated,176.52,22.4,51.7,16,5,348.8,High Risk
+Antipyretic,219,7.16,23,15,Spring,Refrigerated,219.94,30.0,46.8,4,2,30.6,High Risk
+Syrup,282,4.39,80,12,Summer,Refrigerated,169.85,30.8,37.0,9,5,64.2,Medium Risk
+Antibiotic,466,13.73,344,76,Spring,Room Temperature,153.61,27.0,60.6,11,3,33.9,Low Risk
+Vitamin,41,1.83,670,14,Summer,Refrigerated,140.99,33.9,38.0,4,1,22.4,Low Risk
+Antifungal,95,8.21,277,21,Summer,Cool & Dry,371.06,23.1,68.8,12,2,11.6,Low Risk
+Antifungal,197,14.83,100,20,Summer,Room Temperature,101.66,24.1,36.1,13,3,13.3,Low Risk
+Antifungal,480,3.36,507,74,Monsoon,Cool & Dry,203.99,34.0,59.4,6,8,142.9,Low Risk
+Antifungal,305,11.75,292,84,Spring,Cool & Dry,308.88,24.9,61.3,22,5,26.0,Low Risk
+Antifungal,193,8.67,342,29,Spring,Refrigerated,156.1,20.8,36.8,9,8,22.3,Low Risk
+Antipyretic,470,17.06,441,15,Monsoon,Room Temperature,113.4,30.9,38.9,16,1,27.5,Low Risk
+Painkiller,480,15.3,713,66,Winter,Refrigerated,239.13,27.6,65.9,0,6,31.4,Low Risk
+Antidiabetic,412,13.07,180,48,Winter,Cool & Dry,417.6,39.5,54.8,2,8,31.5,Low Risk
+Antifungal,417,1.82,282,70,Spring,Cool & Dry,214.27,39.1,52.7,8,6,229.1,Medium Risk
+Antifungal,476,11.87,233,69,Monsoon,Cool & Dry,117.95,24.2,55.4,17,2,40.1,Low Risk
+Syrup,309,4.57,641,53,Spring,Room Temperature,28.02,28.1,85.7,10,3,67.6,Low Risk
+Antibiotic,158,6.28,630,61,Monsoon,Refrigerated,434.64,24.1,68.7,8,1,25.2,Low Risk
+Vitamin,29,3.92,543,17,Summer,Refrigerated,147.55,30.9,73.9,2,4,7.4,Low Risk
+Antihypertensive,243,5.59,130,35,Summer,Cool & Dry,482.43,39.1,32.9,21,8,43.5,Low Risk
+Supplement,207,3.55,729,50,Monsoon,Refrigerated,201.47,17.6,49.5,20,9,58.3,Low Risk
+Antipyretic,488,8.51,386,10,Summer,Cool & Dry,397.49,28.8,89.7,22,9,57.3,Low Risk
+Supplement,50,17.78,19,70,Monsoon,Room Temperature,157.85,37.6,87.8,8,1,2.8,High Risk
+Antidiabetic,203,7.04,533,86,Winter,Refrigerated,278.07,35.4,60.1,15,0,28.8,Low Risk
+Antacid,325,16.95,539,61,Summer,Cool & Dry,306.22,18.4,57.0,13,9,19.2,Low Risk
+Vitamin,436,11.78,285,63,Winter,Refrigerated,425.04,23.1,84.6,22,2,37.0,Low Risk
+Supplement,434,14.72,326,48,Monsoon,Room Temperature,229.93,30.4,82.4,1,3,29.5,Low Risk
+Supplement,223,2.1,309,75,Winter,Room Temperature,24.02,29.1,83.2,16,4,106.2,Low Risk
+Antipyretic,378,7.74,453,43,Spring,Room Temperature,382.93,22.9,42.6,9,5,48.8,Low Risk
+Antihypertensive,163,3.81,318,64,Summer,Room Temperature,362.71,36.9,54.6,16,6,42.8,Low Risk
+Antifungal,138,9.06,481,42,Summer,Room Temperature,74.88,23.7,41.2,18,9,15.2,Low Risk
+Antifungal,200,6.5,201,70,Monsoon,Refrigerated,421.07,20.5,33.0,8,3,30.8,Low Risk
+Antihypertensive,134,13.33,702,85,Summer,Cool & Dry,407.09,40.0,34.7,22,5,10.1,Low Risk
+Antibiotic,304,1.5,714,85,Summer,Refrigerated,434.06,38.0,76.8,13,9,202.7,Low Risk
+Antifungal,150,16.73,451,75,Spring,Refrigerated,275.2,20.3,69.2,19,6,9.0,Low Risk
+Painkiller,100,1.13,323,41,Summer,Room Temperature,11.57,41.4,46.7,15,5,88.5,Low Risk
+Antipyretic,387,11.72,675,39,Summer,Cool & Dry,392.11,21.2,42.8,2,4,33.0,Low Risk
+Painkiller,494,6.41,134,69,Summer,Room Temperature,300.98,28.6,38.8,3,1,77.1,Low Risk
+Supplement,134,15.45,252,27,Summer,Room Temperature,468.22,41.3,47.4,1,8,8.7,Low Risk
+Antihypertensive,443,16.62,23,63,Monsoon,Refrigerated,208.72,38.4,75.3,18,0,26.7,High Risk
+Antibiotic,22,12.35,28,18,Spring,Refrigerated,350.75,23.0,33.8,17,8,1.8,High Risk
+Antihypertensive,125,14.64,715,31,Summer,Refrigerated,340.11,19.2,48.9,18,7,8.5,Low Risk
+Antipyretic,210,6.97,514,9,Winter,Room Temperature,99.42,36.8,53.9,6,7,30.1,Low Risk
+Supplement,444,13.15,658,31,Winter,Refrigerated,421.78,34.0,76.0,0,4,33.8,Low Risk
+Antipyretic,164,6.5,443,43,Spring,Cool & Dry,165.33,28.7,34.4,20,3,25.2,Low Risk
+Supplement,34,2.68,432,56,Monsoon,Cool & Dry,473.19,18.3,82.3,0,4,12.7,Low Risk
+Antacid,77,5.48,590,88,Spring,Refrigerated,311.92,29.6,71.3,14,8,14.1,Low Risk
+Antacid,338,18.62,51,26,Monsoon,Room Temperature,167.89,31.6,88.9,9,8,18.2,Medium Risk
+Antidiabetic,353,7.43,707,10,Monsoon,Refrigerated,362.4,20.4,43.1,20,6,47.5,Low Risk
+Vitamin,293,2.92,383,49,Spring,Refrigerated,406.8,19.2,66.9,4,4,100.3,Low Risk
+Antidiabetic,440,2.81,65,36,Spring,Cool & Dry,475.2,33.5,49.1,18,2,156.6,High Risk
+Antihypertensive,322,1.81,672,8,Spring,Cool & Dry,179.67,26.9,71.0,8,7,177.9,Low Risk
+Antipyretic,23,11.05,661,81,Winter,Refrigerated,67.65,22.4,58.1,22,5,2.1,Low Risk
+Supplement,426,13.81,560,88,Summer,Room Temperature,366.6,28.9,67.5,1,2,30.8,Low Risk
+Painkiller,401,6.05,121,52,Summer,Room Temperature,289.67,20.2,70.3,16,4,66.3,Low Risk
+Supplement,184,0.82,226,45,Spring,Room Temperature,83.02,36.1,31.0,5,3,224.4,Medium Risk
+Syrup,269,9.59,445,76,Winter,Refrigerated,210.15,31.6,64.3,10,2,28.1,Low Risk
+Antifungal,287,13.62,445,82,Monsoon,Cool & Dry,25.78,33.5,34.7,16,4,21.1,Low Risk
+Antibiotic,223,3.14,137,74,Winter,Cool & Dry,20.39,26.7,88.6,15,8,71.0,Low Risk
+Vitamin,317,4.99,215,31,Monsoon,Refrigerated,262.41,21.9,59.8,16,5,63.5,Low Risk
+Supplement,54,11.72,713,24,Winter,Cool & Dry,41.83,35.9,50.9,5,6,4.6,Low Risk
+Antihypertensive,201,16.1,725,39,Summer,Refrigerated,360.92,40.9,79.3,9,0,12.5,Low Risk
+Antifungal,281,1.58,407,46,Monsoon,Refrigerated,21.82,21.5,62.6,3,4,177.8,Low Risk
+Antifungal,139,7.38,167,78,Winter,Room Temperature,92.83,26.4,30.6,17,7,18.8,Low Risk
+Vitamin,180,10.54,366,82,Winter,Room Temperature,471.36,31.1,81.1,21,9,17.1,Low Risk
+Supplement,120,12.19,306,74,Summer,Room Temperature,487.77,21.9,67.7,18,2,9.8,Low Risk
+Antibiotic,150,19.58,667,23,Monsoon,Refrigerated,411.96,20.9,75.3,1,9,7.7,Low Risk
+Syrup,491,15.21,705,33,Spring,Refrigerated,323.54,19.2,60.9,17,6,32.3,Low Risk
+Antacid,201,4.98,685,19,Spring,Refrigerated,62.62,32.5,49.1,22,7,40.4,Low Risk
+Supplement,378,14.74,10,17,Monsoon,Room Temperature,115.37,28.6,41.1,7,1,25.6,High Risk
+Antihypertensive,111,12.11,104,80,Spring,Cool & Dry,466.58,25.1,74.6,11,9,9.2,Low Risk
+Antidiabetic,236,15.96,225,32,Spring,Room Temperature,331.1,36.6,61.5,21,8,14.8,Low Risk
+Syrup,329,8.84,642,15,Summer,Cool & Dry,81.51,20.4,55.1,9,8,37.2,Low Risk
+Painkiller,153,11.56,461,67,Spring,Refrigerated,14.04,21.5,84.7,11,1,13.2,Low Risk
+Antidiabetic,197,14.75,195,51,Winter,Room Temperature,250.86,40.0,41.0,10,8,13.4,Low Risk
+Antihypertensive,138,3.57,536,75,Spring,Room Temperature,303.84,31.7,74.6,22,6,38.7,Low Risk
+Antihypertensive,131,10.67,291,70,Winter,Room Temperature,270.47,29.8,63.4,6,4,12.3,Low Risk
+Syrup,47,3.86,87,58,Spring,Room Temperature,35.28,24.6,83.0,2,4,12.2,Medium Risk
+Antidiabetic,157,5.8,159,44,Monsoon,Cool & Dry,137.33,35.3,43.9,1,4,27.1,Low Risk
+Syrup,314,8.59,346,36,Monsoon,Cool & Dry,233.82,32.9,69.9,15,1,36.6,Low Risk
+Antibiotic,170,1.83,598,22,Monsoon,Refrigerated,433.73,25.2,59.9,11,2,92.9,Low Risk
+Syrup,342,16.12,327,87,Winter,Cool & Dry,114.6,35.9,75.2,16,6,21.2,Low Risk
+Antibiotic,465,7.17,413,23,Summer,Room Temperature,39.15,27.3,82.7,22,7,64.9,Low Risk
+Supplement,315,13.0,393,35,Spring,Refrigerated,253.88,23.7,77.2,12,5,24.2,Low Risk
+Antifungal,235,13.65,451,89,Spring,Room Temperature,310.05,40.9,41.4,17,8,17.2,Low Risk
+Antacid,277,19.18,532,89,Monsoon,Room Temperature,251.76,29.7,37.5,8,6,14.4,Low Risk
+Supplement,325,6.97,610,32,Monsoon,Room Temperature,117.62,33.7,44.8,18,4,46.6,Low Risk
+Antacid,144,13.16,277,29,Summer,Room Temperature,197.38,25.1,56.0,18,3,10.9,Low Risk
+Antacid,27,17.96,263,40,Summer,Room Temperature,424.23,29.0,59.0,8,8,1.5,Low Risk
+Supplement,64,0.53,265,59,Winter,Refrigerated,77.97,41.1,31.6,21,2,120.8,Low Risk
+Antidiabetic,457,6.4,412,79,Spring,Room Temperature,484.77,17.7,85.9,13,8,71.4,Low Risk
+Antibiotic,21,8.26,506,43,Monsoon,Room Temperature,294.39,29.9,53.2,2,5,2.5,Low Risk
+Antibiotic,452,7.38,453,55,Spring,Cool & Dry,411.35,41.5,34.4,8,1,61.2,Low Risk
+Vitamin,278,1.48,51,80,Summer,Room Temperature,456.33,20.6,73.5,15,7,187.8,High Risk
+Antacid,126,18.75,551,21,Winter,Room Temperature,32.12,39.5,35.1,14,2,6.7,Low Risk
+Antipyretic,154,19.5,555,9,Summer,Refrigerated,128.87,16.9,47.2,19,9,7.9,Low Risk
+Vitamin,350,5.9,107,56,Spring,Refrigerated,163.84,41.3,52.8,20,6,59.3,Low Risk
+Supplement,492,7.04,178,60,Summer,Refrigerated,364.46,18.6,44.7,2,8,69.9,Low Risk
+Vitamin,468,14.2,575,75,Spring,Cool & Dry,273.89,33.5,36.2,3,8,33.0,Low Risk
+Painkiller,311,2.22,406,44,Spring,Refrigerated,417.1,25.8,56.6,0,8,140.1,Low Risk
+Painkiller,428,3.0,653,75,Winter,Refrigerated,324.29,16.4,66.7,20,3,142.7,Low Risk
+Supplement,58,9.95,342,89,Winter,Refrigerated,57.69,31.2,47.8,5,8,5.8,Low Risk
+Antibiotic,363,19.48,391,15,Winter,Room Temperature,449.25,26.6,61.4,13,4,18.6,Low Risk
+Vitamin,333,14.17,282,39,Spring,Room Temperature,226.8,19.0,45.5,22,5,23.5,Low Risk
+Antibiotic,133,9.45,130,37,Summer,Cool & Dry,200.73,20.1,45.7,21,4,14.1,Low Risk
+Antifungal,277,2.25,138,79,Spring,Room Temperature,318.89,34.5,47.2,7,5,123.1,Medium Risk
+Antidiabetic,125,6.84,90,74,Summer,Refrigerated,109.84,19.7,64.4,9,4,18.3,Low Risk
+Antihypertensive,396,16.85,613,42,Winter,Room Temperature,338.09,36.1,39.1,6,2,23.5,Low Risk
+Antibiotic,188,6.4,225,25,Spring,Refrigerated,347.48,19.3,38.3,9,9,29.4,Low Risk
+Antibiotic,319,16.21,52,89,Winter,Room Temperature,446.84,27.1,53.6,7,3,19.7,Medium Risk
+Painkiller,410,18.02,117,25,Summer,Cool & Dry,129.54,19.5,36.6,10,7,22.8,Low Risk
+Painkiller,322,12.14,219,54,Spring,Refrigerated,251.3,34.5,48.8,9,0,26.5,Low Risk
+Antidiabetic,225,4.1,80,23,Summer,Refrigerated,412.11,17.8,40.0,11,8,54.9,Medium Risk
+Antacid,14,7.93,546,21,Winter,Room Temperature,464.76,37.3,62.3,20,0,1.8,Low Risk
+Painkiller,498,17.72,398,87,Spring,Room Temperature,41.16,40.0,59.3,22,0,28.1,Low Risk
+Antihypertensive,254,7.49,611,65,Summer,Cool & Dry,201.48,20.6,32.1,13,0,33.9,Low Risk
+Antihypertensive,430,19.75,306,89,Spring,Refrigerated,263.58,28.3,64.4,6,8,21.8,Low Risk
+Antifungal,249,13.36,665,88,Summer,Refrigerated,387.22,33.5,59.1,16,0,18.6,Low Risk
+Antihypertensive,148,1.64,691,62,Monsoon,Refrigerated,59.92,37.0,65.5,13,1,90.2,Low Risk
+Antipyretic,173,4.31,555,85,Spring,Room Temperature,255.49,17.6,86.9,0,7,40.1,Low Risk
+Antibiotic,418,17.39,163,77,Monsoon,Room Temperature,328.12,28.0,64.9,7,4,24.0,Low Risk
+Antibiotic,373,19.95,470,62,Summer,Refrigerated,157.74,20.8,77.2,21,2,18.7,Low Risk
+Antibiotic,43,7.2,112,32,Winter,Refrigerated,275.53,36.3,41.9,9,3,6.0,Low Risk
+Painkiller,151,18.8,180,55,Monsoon,Cool & Dry,194.25,34.2,69.1,11,0,8.0,Low Risk
+Supplement,388,16.37,78,39,Winter,Cool & Dry,285.32,24.4,40.1,17,5,23.7,Medium Risk
+Painkiller,139,5.32,27,10,Summer,Cool & Dry,177.27,35.9,63.1,15,2,26.1,High Risk
+Vitamin,219,17.43,435,30,Spring,Room Temperature,234.07,22.3,88.7,9,7,12.6,Low Risk
+Painkiller,468,15.29,51,69,Monsoon,Room Temperature,466.9,38.6,83.9,8,9,30.6,Medium Risk
+Vitamin,405,0.96,88,61,Spring,Cool & Dry,372.62,39.1,60.2,5,1,421.9,High Risk
+Syrup,304,10.67,563,84,Summer,Room Temperature,338.21,35.1,71.8,5,5,28.5,Low Risk
+Antihypertensive,283,18.72,11,39,Monsoon,Refrigerated,355.19,39.7,56.3,17,5,15.1,High Risk
+Vitamin,128,9.28,576,29,Monsoon,Cool & Dry,279.69,40.7,30.7,16,0,13.8,Low Risk
+Antipyretic,299,10.63,610,38,Winter,Room Temperature,158.7,33.4,72.3,21,4,28.1,Low Risk
+Antipyretic,139,8.57,377,40,Summer,Cool & Dry,155.35,27.0,71.1,20,3,16.2,Low Risk
+Antacid,116,12.07,545,51,Spring,Cool & Dry,343.12,34.6,50.9,15,5,9.6,Low Risk
+Painkiller,269,16.94,455,67,Summer,Refrigerated,14.91,36.2,36.9,19,8,15.9,Low Risk
+Antibiotic,161,14.59,298,45,Monsoon,Refrigerated,298.88,25.6,85.9,0,9,11.0,Low Risk
+Supplement,105,2.49,92,63,Winter,Refrigerated,314.48,21.2,52.2,9,0,42.2,Low Risk
+Vitamin,297,11.78,315,15,Winter,Cool & Dry,291.79,25.2,57.8,15,0,25.2,Low Risk
+Vitamin,113,2.2,136,16,Spring,Refrigerated,249.84,38.5,53.8,9,8,51.4,Low Risk
+Antidiabetic,50,12.43,451,82,Winter,Cool & Dry,106.21,40.8,85.4,12,8,4.0,Low Risk
+Supplement,495,9.44,246,70,Spring,Cool & Dry,130.69,35.6,49.6,5,8,52.4,Low Risk
+Antipyretic,172,3.65,634,29,Summer,Cool & Dry,58.39,21.8,40.7,14,1,47.1,Low Risk
+Antipyretic,45,15.78,625,63,Winter,Refrigerated,40.37,21.8,46.2,9,9,2.9,Low Risk
+Antidiabetic,414,2.13,666,41,Monsoon,Cool & Dry,35.75,34.0,46.9,22,6,194.4,Low Risk
+Antipyretic,314,10.25,342,19,Spring,Refrigerated,272.45,25.4,61.6,17,1,30.6,Low Risk
+Antihypertensive,118,7.69,321,61,Spring,Cool & Dry,449.58,33.5,71.8,12,6,15.3,Low Risk
+Antifungal,60,12.27,82,21,Summer,Room Temperature,391.36,33.7,32.3,6,7,4.9,Medium Risk
+Painkiller,246,7.81,38,87,Monsoon,Refrigerated,415.45,40.6,86.1,18,9,31.5,Medium Risk
+Antipyretic,72,8.74,443,80,Summer,Cool & Dry,359.69,41.2,43.3,18,2,8.2,Low Risk
+Antidiabetic,84,1.31,301,70,Winter,Refrigerated,60.26,37.0,67.3,21,0,64.1,Low Risk
+Antacid,361,2.3,347,18,Summer,Refrigerated,230.46,40.5,78.5,19,1,157.0,Low Risk
+Syrup,495,2.34,114,74,Winter,Room Temperature,348.92,34.3,35.5,22,6,211.5,High Risk
+Syrup,431,16.78,323,49,Spring,Refrigerated,418.16,34.6,53.3,3,4,25.7,Low Risk
+Syrup,197,11.4,66,11,Monsoon,Refrigerated,340.54,39.5,89.4,20,2,17.3,Medium Risk
+Vitamin,496,12.35,96,63,Summer,Refrigerated,216.57,19.7,31.4,8,8,40.2,Low Risk
+Painkiller,293,19.79,531,66,Summer,Refrigerated,147.12,24.2,60.1,21,8,14.8,Low Risk
+Antibiotic,368,2.0,268,82,Monsoon,Refrigerated,466.39,37.8,81.8,19,0,184.0,Low Risk
+Antifungal,268,17.48,66,20,Summer,Cool & Dry,81.04,33.1,63.1,21,5,15.3,Medium Risk
+Supplement,88,5.39,74,85,Summer,Room Temperature,324.75,20.6,59.6,20,7,16.3,Medium Risk
+Antacid,259,16.19,209,75,Spring,Refrigerated,264.6,21.0,36.5,4,5,16.0,Low Risk
+Antibiotic,169,16.24,422,77,Winter,Refrigerated,140.49,40.3,42.5,23,9,10.4,Low Risk
+Antacid,32,6.87,590,12,Winter,Cool & Dry,233.58,29.7,71.5,1,0,4.7,Low Risk
+Antibiotic,75,4.64,13,43,Summer,Refrigerated,235.64,21.9,46.3,10,1,16.2,High Risk
+Antifungal,260,4.3,173,33,Summer,Room Temperature,401.5,41.6,51.1,11,9,60.5,Low Risk
+Supplement,423,11.92,366,64,Monsoon,Cool & Dry,400.44,33.6,75.1,9,3,35.5,Low Risk
+Antidiabetic,435,16.21,655,89,Spring,Cool & Dry,484.81,25.1,78.7,7,0,26.8,Low Risk
+Supplement,61,7.99,582,45,Summer,Cool & Dry,121.64,23.7,47.3,1,0,7.6,Low Risk
+Painkiller,403,8.68,688,76,Monsoon,Room Temperature,159.0,23.0,80.8,23,5,46.4,Low Risk
+Supplement,351,1.47,618,24,Summer,Cool & Dry,65.13,20.6,83.5,21,4,238.8,Low Risk
+Vitamin,203,2.14,359,71,Spring,Room Temperature,349.79,15.2,57.9,17,1,94.9,Low Risk
+Antacid,129,8.23,729,83,Monsoon,Cool & Dry,25.4,17.1,71.5,13,3,15.7,Low Risk
+Antibiotic,21,13.11,10,44,Winter,Room Temperature,220.56,29.8,42.7,15,2,1.6,High Risk
+Antifungal,309,16.79,696,38,Summer,Refrigerated,429.46,30.9,88.5,17,9,18.4,Low Risk
+Vitamin,383,15.09,570,37,Spring,Cool & Dry,220.04,22.0,42.4,21,7,25.4,Low Risk
+Antidiabetic,51,19.05,134,82,Monsoon,Cool & Dry,410.11,41.3,61.7,5,1,2.7,Low Risk
+Antibiotic,183,16.23,228,76,Summer,Cool & Dry,116.92,31.7,32.9,9,6,11.3,Low Risk
+Antihypertensive,129,3.56,129,70,Summer,Cool & Dry,123.6,17.2,74.6,3,4,36.2,Low Risk
+Supplement,133,8.0,177,21,Spring,Refrigerated,90.36,34.7,85.3,18,0,16.6,Low Risk
+Antidiabetic,118,19.77,270,50,Summer,Cool & Dry,333.85,18.4,31.8,15,5,6.0,Low Risk
+Syrup,130,6.41,319,23,Monsoon,Cool & Dry,204.61,20.3,81.8,3,8,20.3,Low Risk
+Antifungal,406,8.05,515,27,Winter,Room Temperature,154.29,38.9,52.3,19,0,50.4,Low Risk
+Supplement,183,11.11,570,65,Winter,Refrigerated,100.8,19.8,33.5,4,9,16.5,Low Risk
+Antidiabetic,334,2.01,290,49,Monsoon,Cool & Dry,185.32,38.9,81.9,15,3,166.2,Low Risk
+Antihypertensive,475,13.5,122,78,Winter,Room Temperature,489.4,35.0,37.6,3,1,35.2,Low Risk
+Antifungal,163,15.14,438,52,Monsoon,Room Temperature,373.36,16.3,54.1,12,3,10.8,Low Risk
+Antibiotic,378,2.41,264,67,Spring,Refrigerated,19.1,35.5,86.1,15,2,156.8,Low Risk
+Antifungal,53,17.27,94,85,Winter,Cool & Dry,409.3,38.0,44.0,4,1,3.1,Low Risk
+Vitamin,81,5.06,669,61,Spring,Refrigerated,152.7,31.3,61.5,16,3,16.0,Low Risk
+Syrup,440,7.12,238,75,Summer,Room Temperature,178.3,41.6,42.3,19,5,61.8,Low Risk
+Syrup,95,0.93,683,44,Summer,Refrigerated,175.11,19.1,80.2,18,5,102.2,Low Risk
+Vitamin,236,19.42,19,14,Spring,Refrigerated,155.6,32.1,36.7,17,3,12.2,High Risk
+Antipyretic,276,8.52,511,72,Spring,Room Temperature,24.25,33.3,68.0,4,0,32.4,Low Risk
+Antibiotic,386,6.59,395,9,Spring,Refrigerated,124.33,21.2,49.5,2,5,58.6,Low Risk
+Antibiotic,236,5.12,679,44,Summer,Refrigerated,192.53,18.7,39.5,19,2,46.1,Low Risk
+Vitamin,437,17.99,615,25,Monsoon,Room Temperature,479.58,27.3,55.0,14,9,24.3,Low Risk
+Antihypertensive,341,13.81,615,64,Summer,Cool & Dry,68.02,33.3,61.9,1,2,24.7,Low Risk
+Antihypertensive,95,8.13,90,81,Spring,Refrigerated,164.54,36.1,43.2,0,1,11.7,Low Risk
+Antipyretic,85,19.33,593,81,Spring,Room Temperature,286.68,23.5,83.5,12,7,4.4,Low Risk
+Antipyretic,427,10.2,480,53,Summer,Cool & Dry,219.92,36.1,70.1,5,7,41.9,Low Risk
+Painkiller,118,8.25,358,70,Monsoon,Room Temperature,485.63,23.5,49.6,3,2,14.3,Low Risk
+Antifungal,373,12.42,650,67,Summer,Refrigerated,282.75,16.8,62.0,18,0,30.0,Low Risk
+Vitamin,359,17.86,685,85,Spring,Room Temperature,181.35,34.8,67.9,16,5,20.1,Low Risk
+Supplement,323,2.5,228,12,Winter,Refrigerated,337.7,27.6,71.4,12,3,129.2,Low Risk
+Antibiotic,377,5.39,214,37,Monsoon,Room Temperature,268.02,39.7,71.8,13,6,69.9,Low Risk
+Antacid,346,4.37,313,37,Summer,Refrigerated,219.86,26.5,69.9,22,5,79.2,Low Risk
+Antifungal,292,8.16,480,68,Winter,Refrigerated,174.96,24.1,84.7,8,6,35.8,Low Risk
+Antifungal,88,12.23,557,80,Winter,Room Temperature,438.19,17.7,88.9,19,3,7.2,Low Risk
+Antacid,329,12.66,385,29,Summer,Refrigerated,487.66,16.8,70.6,7,4,26.0,Low Risk
+Antidiabetic,397,11.06,27,37,Monsoon,Cool & Dry,139.41,19.4,56.0,5,2,35.9,High Risk
+Antacid,251,12.69,451,52,Winter,Room Temperature,495.76,20.8,74.3,1,5,19.8,Low Risk
+Syrup,290,8.16,396,49,Winter,Refrigerated,375.13,25.5,63.6,3,3,35.5,Low Risk
+Antidiabetic,408,7.8,228,54,Monsoon,Room Temperature,243.36,28.1,83.7,5,0,52.3,Low Risk
+Antidiabetic,285,11.52,180,41,Summer,Cool & Dry,211.05,24.3,61.5,16,3,24.7,Low Risk
+Antipyretic,254,9.12,620,50,Spring,Cool & Dry,26.88,31.2,39.3,21,2,27.9,Low Risk
+Antihypertensive,220,7.08,469,50,Spring,Refrigerated,171.21,20.2,65.3,8,7,31.1,Low Risk
+Antibiotic,187,13.66,386,83,Summer,Cool & Dry,76.93,33.5,64.4,7,2,13.7,Low Risk
+Antidiabetic,293,2.15,286,64,Spring,Room Temperature,318.87,15.5,37.7,15,0,136.3,Low Risk
+Antipyretic,51,6.9,58,32,Summer,Room Temperature,106.5,34.7,74.5,4,4,7.4,Medium Risk
+Antipyretic,186,15.7,183,16,Summer,Refrigerated,234.24,40.4,75.9,6,9,11.8,Low Risk
+Syrup,407,7.43,195,23,Summer,Room Temperature,468.26,18.9,39.2,15,5,54.8,Low Risk
+Antacid,77,12.67,477,66,Winter,Cool & Dry,285.64,33.6,85.8,2,0,6.1,Low Risk
+Antihypertensive,140,14.91,709,57,Winter,Refrigerated,287.83,18.2,83.3,2,7,9.4,Low Risk
+Antidiabetic,23,8.17,207,9,Spring,Cool & Dry,426.35,22.1,87.4,12,1,2.8,Low Risk
+Antihypertensive,277,13.4,315,45,Summer,Room Temperature,220.74,28.5,50.7,14,9,20.7,Low Risk
+Antibiotic,275,4.18,317,23,Summer,Refrigerated,318.33,38.4,35.7,16,8,65.8,Low Risk
+Antidiabetic,37,11.16,234,34,Winter,Cool & Dry,30.98,20.4,47.6,3,6,3.3,Low Risk
+Supplement,290,1.53,341,17,Winter,Cool & Dry,372.12,21.8,51.9,8,7,189.5,Low Risk
+Painkiller,256,11.2,280,16,Winter,Refrigerated,442.14,31.9,44.2,0,4,22.9,Low Risk
+Antifungal,409,19.82,235,89,Winter,Room Temperature,72.44,26.8,62.0,4,7,20.6,Low Risk
+Syrup,148,9.68,722,37,Winter,Room Temperature,100.77,40.9,79.8,1,5,15.3,Low Risk
+Antidiabetic,295,19.27,103,69,Winter,Refrigerated,304.03,23.9,71.4,16,2,15.3,Low Risk
+Antacid,370,1.71,334,18,Spring,Cool & Dry,496.65,32.3,55.9,6,4,216.4,Low Risk
+Vitamin,226,13.09,181,70,Winter,Refrigerated,210.31,34.2,87.4,4,3,17.3,Low Risk
+Antacid,393,15.69,519,45,Summer,Cool & Dry,363.68,36.7,82.4,18,5,25.0,Low Risk
+Antihypertensive,406,14.51,636,58,Monsoon,Room Temperature,407.51,30.4,31.7,5,3,28.0,Low Risk
+Supplement,294,19.4,306,53,Winter,Refrigerated,52.15,26.4,85.8,6,4,15.2,Low Risk
+Antifungal,495,13.4,238,27,Monsoon,Room Temperature,96.02,27.8,37.0,0,7,36.9,Low Risk
+Painkiller,347,13.17,114,42,Spring,Refrigerated,367.02,18.3,39.2,7,1,26.3,Low Risk
+Vitamin,14,17.57,590,63,Monsoon,Cool & Dry,380.66,17.8,55.5,4,3,0.8,Low Risk
+Vitamin,401,18.41,700,88,Monsoon,Room Temperature,12.53,24.0,38.0,0,8,21.8,Low Risk
+Vitamin,136,13.69,587,19,Monsoon,Cool & Dry,246.91,35.7,81.3,6,6,9.9,Low Risk
+Syrup,475,9.46,351,65,Summer,Refrigerated,72.77,28.8,31.2,21,9,50.2,Low Risk
+Syrup,109,4.06,214,28,Monsoon,Room Temperature,324.03,15.5,39.8,18,9,26.8,Low Risk
+Painkiller,433,5.87,188,68,Monsoon,Refrigerated,5.54,38.5,66.6,12,8,73.8,Low Risk
+Supplement,273,13.71,27,12,Monsoon,Cool & Dry,270.77,39.1,32.1,10,2,19.9,High Risk
+Antifungal,122,11.06,543,66,Summer,Refrigerated,471.9,28.4,85.2,14,1,11.0,Low Risk
+Supplement,111,5.43,278,79,Monsoon,Room Temperature,479.2,35.4,86.2,18,7,20.4,Low Risk
+Painkiller,54,8.24,398,16,Spring,Refrigerated,493.9,27.5,56.1,11,2,6.6,Low Risk
+Antihypertensive,398,7.02,455,61,Summer,Refrigerated,69.34,17.7,54.3,10,8,56.7,Low Risk
+Antihypertensive,269,9.74,149,49,Monsoon,Room Temperature,155.17,16.1,33.4,5,5,27.6,Low Risk
+Antipyretic,312,5.12,278,59,Summer,Cool & Dry,39.54,41.4,36.6,18,6,60.9,Low Risk
+Antibiotic,121,3.37,716,70,Winter,Room Temperature,87.17,39.2,67.1,6,1,35.9,Low Risk
+Supplement,434,17.68,179,36,Summer,Room Temperature,444.93,24.3,70.8,23,9,24.5,Low Risk
+Antacid,311,13.06,188,30,Spring,Cool & Dry,120.98,34.9,54.9,4,0,23.8,Low Risk
+Antibiotic,149,19.66,706,70,Monsoon,Cool & Dry,48.43,23.3,58.6,5,2,7.6,Low Risk
+Supplement,333,6.23,495,49,Winter,Cool & Dry,257.46,16.5,31.9,16,0,53.5,Low Risk
+Antihypertensive,431,13.43,668,85,Spring,Cool & Dry,492.97,37.9,67.0,9,8,32.1,Low Risk
+Vitamin,116,19.91,80,30,Spring,Refrigerated,426.37,28.7,46.5,4,1,5.8,Medium Risk
+Vitamin,300,5.79,12,20,Monsoon,Room Temperature,287.27,37.6,70.2,0,9,51.8,High Risk
+Vitamin,492,7.73,349,39,Monsoon,Cool & Dry,362.84,38.3,45.4,15,2,63.6,Low Risk
+Antidiabetic,83,11.37,371,37,Winter,Refrigerated,209.67,28.1,81.5,21,3,7.3,Low Risk
+Antacid,390,17.97,245,72,Spring,Cool & Dry,413.52,33.0,69.2,15,5,21.7,Low Risk
+Antipyretic,456,4.31,137,37,Monsoon,Cool & Dry,257.84,18.2,55.0,22,8,105.8,Medium Risk
+Antipyretic,187,13.35,570,58,Summer,Refrigerated,335.63,20.4,79.8,9,7,14.0,Low Risk
+Antifungal,484,12.8,457,49,Spring,Cool & Dry,313.47,15.7,78.1,16,0,37.8,Low Risk
+Antibiotic,378,1.48,518,74,Summer,Cool & Dry,345.87,22.4,66.3,3,3,255.4,Low Risk
+Syrup,347,14.72,556,48,Summer,Room Temperature,212.44,29.3,80.3,9,8,23.6,Low Risk
+Painkiller,440,4.12,539,29,Winter,Refrigerated,274.67,21.4,74.6,11,4,106.8,Low Risk
+Vitamin,30,19.24,434,9,Summer,Refrigerated,251.82,33.0,75.7,5,3,1.6,Low Risk
+Antifungal,206,4.98,584,35,Monsoon,Cool & Dry,205.53,31.9,30.9,12,6,41.4,Low Risk
+Antipyretic,483,3.1,38,54,Spring,Refrigerated,195.14,20.6,86.6,4,3,155.8,High Risk
+Antihypertensive,499,4.33,141,55,Monsoon,Room Temperature,249.45,18.9,87.6,13,2,115.2,Medium Risk
+Syrup,392,3.31,429,15,Winter,Refrigerated,26.66,20.8,60.8,23,5,118.4,Low Risk
+Antifungal,490,3.24,186,52,Summer,Refrigerated,334.77,19.1,61.3,23,2,151.2,Medium Risk
+Antibiotic,77,11.5,703,81,Winter,Refrigerated,220.23,36.5,75.4,9,3,6.7,Low Risk
+Antifungal,329,13.02,618,56,Spring,Refrigerated,27.24,27.8,65.2,10,2,25.3,Low Risk
+Supplement,460,14.76,456,67,Summer,Room Temperature,189.3,25.5,35.1,22,1,31.2,Low Risk
+Syrup,438,19.63,692,45,Winter,Refrigerated,47.94,21.6,66.4,7,4,22.3,Low Risk
+Antidiabetic,143,10.73,155,56,Summer,Cool & Dry,83.59,18.5,73.7,7,0,13.3,Low Risk
+Antacid,277,4.8,34,86,Summer,Cool & Dry,397.12,19.0,41.4,13,6,57.7,High Risk
+Supplement,174,16.84,235,35,Summer,Room Temperature,20.15,33.1,38.4,11,8,10.3,Low Risk
+Syrup,239,11.43,419,76,Winter,Cool & Dry,109.58,15.5,40.4,14,0,20.9,Low Risk
+Antidiabetic,158,9.36,139,37,Summer,Room Temperature,445.28,20.1,50.3,16,0,16.9,Low Risk
+Antipyretic,487,4.6,542,85,Winter,Room Temperature,360.91,36.9,39.1,23,4,105.9,Low Risk
+Antacid,172,1.71,625,71,Winter,Refrigerated,446.44,19.9,65.8,19,3,100.6,Low Risk
+Supplement,121,10.62,206,86,Winter,Refrigerated,87.73,22.3,40.8,18,4,11.4,Low Risk
+Antipyretic,119,8.86,591,21,Summer,Cool & Dry,233.93,40.8,48.2,4,1,13.4,Low Risk
+Antidiabetic,473,8.6,656,39,Summer,Refrigerated,93.95,24.2,62.9,6,6,55.0,Low Risk
+Vitamin,90,19.95,224,89,Summer,Refrigerated,183.57,15.5,38.0,10,8,4.5,Low Risk
+Antihypertensive,157,8.37,724,79,Monsoon,Refrigerated,487.07,16.8,81.8,4,7,18.8,Low Risk
+Supplement,113,9.94,23,52,Summer,Room Temperature,353.24,40.0,85.9,21,7,11.4,High Risk
+Antibiotic,426,7.35,396,37,Spring,Room Temperature,311.88,21.6,76.9,16,3,58.0,Low Risk
+Antacid,438,13.47,218,23,Monsoon,Cool & Dry,136.92,23.4,51.0,15,1,32.5,Low Risk
+Antibiotic,175,19.9,91,73,Monsoon,Room Temperature,495.24,16.8,46.5,6,1,8.8,Low Risk
+Antifungal,408,5.74,110,37,Winter,Refrigerated,23.78,19.8,83.3,10,1,71.1,Low Risk
+Antihypertensive,39,5.97,675,18,Summer,Cool & Dry,71.66,20.8,69.2,2,0,6.5,Low Risk
+Supplement,235,12.93,496,54,Spring,Room Temperature,405.62,18.2,64.2,19,9,18.2,Low Risk
+Antihypertensive,384,15.71,142,43,Monsoon,Room Temperature,259.59,25.5,35.0,7,6,24.4,Low Risk
+Syrup,168,19.95,34,8,Summer,Cool & Dry,9.88,37.7,68.4,1,8,8.4,Medium Risk
+Antipyretic,352,18.72,687,37,Winter,Cool & Dry,345.98,32.6,41.4,0,7,18.8,Low Risk
+Antifungal,460,10.18,729,47,Summer,Refrigerated,367.39,37.1,49.5,1,5,45.2,Low Risk
+Antibiotic,320,12.64,309,22,Summer,Cool & Dry,418.26,17.1,47.0,23,2,25.3,Low Risk
+Antibiotic,460,14.86,489,43,Winter,Room Temperature,33.5,21.8,66.5,15,3,31.0,Low Risk
+Antibiotic,198,7.46,452,25,Summer,Cool & Dry,56.11,23.8,85.3,1,4,26.5,Low Risk
+Painkiller,428,12.99,703,84,Monsoon,Room Temperature,245.97,23.8,49.0,23,8,32.9,Low Risk
+Supplement,476,6.98,175,10,Summer,Room Temperature,358.16,41.7,59.9,18,7,68.2,Low Risk
+Supplement,12,13.64,535,30,Monsoon,Room Temperature,302.07,17.5,44.7,6,9,0.9,Low Risk
+Syrup,267,11.5,67,25,Winter,Refrigerated,159.27,25.9,49.2,5,8,23.2,Medium Risk
+Antifungal,55,4.72,320,64,Summer,Room Temperature,410.47,18.8,46.4,0,6,11.7,Low Risk
+Antidiabetic,35,18.96,248,82,Monsoon,Room Temperature,410.64,17.7,31.0,18,1,1.8,Low Risk
+Antacid,259,7.09,38,63,Spring,Refrigerated,161.86,15.9,77.9,20,5,36.5,Medium Risk
+Antihypertensive,138,7.14,284,9,Spring,Cool & Dry,429.86,16.8,71.3,22,6,19.3,Low Risk
+Syrup,484,7.78,687,30,Winter,Cool & Dry,429.0,40.1,48.7,7,7,62.2,Low Risk
+Painkiller,200,3.23,572,49,Winter,Refrigerated,464.92,19.0,87.0,14,7,61.9,Low Risk
+Antacid,51,16.98,247,71,Monsoon,Room Temperature,478.14,24.0,85.2,8,1,3.0,Low Risk
+Syrup,364,11.11,646,56,Winter,Room Temperature,291.93,26.6,49.0,8,9,32.8,Low Risk
+Antifungal,171,1.95,595,32,Spring,Room Temperature,147.13,17.6,37.8,16,0,87.7,Low Risk
+Supplement,271,8.94,683,34,Winter,Refrigerated,97.93,25.9,57.9,19,2,30.3,Low Risk
+Painkiller,460,15.71,545,32,Monsoon,Room Temperature,168.33,20.5,32.5,7,4,29.3,Low Risk
+Vitamin,170,15.42,209,58,Monsoon,Room Temperature,401.39,41.6,38.5,22,6,11.0,Low Risk
+Antidiabetic,392,17.78,159,40,Summer,Refrigerated,224.04,20.6,86.2,7,1,22.0,Low Risk
+Antibiotic,400,13.31,91,66,Monsoon,Room Temperature,458.95,37.4,77.1,13,9,30.1,Low Risk
+Painkiller,319,13.93,303,72,Winter,Refrigerated,274.08,26.3,84.7,3,4,22.9,Low Risk
+Antibiotic,426,11.77,266,53,Spring,Cool & Dry,431.0,22.6,70.1,16,7,36.2,Low Risk
+Supplement,191,15.26,624,8,Monsoon,Room Temperature,449.45,17.5,67.5,14,7,12.5,Low Risk
+Antidiabetic,277,19.56,280,16,Spring,Refrigerated,69.67,26.8,52.9,7,2,14.2,Low Risk
+Antipyretic,84,17.48,531,22,Spring,Refrigerated,26.35,23.9,73.1,8,2,4.8,Low Risk
+Antibiotic,101,19.7,510,36,Spring,Cool & Dry,241.66,36.0,72.1,19,5,5.1,Low Risk
+Supplement,375,5.84,28,21,Spring,Refrigerated,202.11,40.9,74.2,21,6,64.2,High Risk
+Painkiller,44,7.89,560,28,Summer,Cool & Dry,286.69,38.4,61.3,8,3,5.6,Low Risk
+Antidiabetic,455,11.97,402,83,Winter,Cool & Dry,174.72,18.3,52.9,2,0,38.0,Low Risk
+Antipyretic,477,15.77,343,76,Winter,Refrigerated,457.65,34.4,65.9,11,7,30.2,Low Risk
+Painkiller,169,17.86,218,88,Monsoon,Refrigerated,162.64,23.9,85.0,12,5,9.5,Low Risk
+Antifungal,336,1.92,560,87,Spring,Cool & Dry,327.77,23.6,32.1,9,6,175.0,Low Risk
+Syrup,347,5.5,682,85,Monsoon,Refrigerated,485.1,18.7,46.7,20,1,63.1,Low Risk
+Antifungal,466,3.12,626,85,Monsoon,Cool & Dry,62.72,34.7,86.0,22,9,149.4,Low Risk
+Antipyretic,229,2.33,435,87,Summer,Cool & Dry,270.13,37.6,44.8,0,5,98.3,Low Risk
+Antidiabetic,260,4.69,719,82,Monsoon,Refrigerated,483.17,38.8,34.6,13,0,55.4,Low Risk
+Antihypertensive,450,2.3,593,72,Spring,Room Temperature,496.85,41.9,87.5,4,2,195.7,Low Risk
+Antacid,154,7.42,469,73,Summer,Cool & Dry,478.15,34.1,57.2,6,5,20.8,Low Risk
+Antifungal,349,11.22,381,31,Winter,Cool & Dry,202.92,18.5,63.9,7,4,31.1,Low Risk
+Painkiller,293,4.75,671,89,Winter,Room Temperature,412.27,33.9,63.4,17,8,61.7,Low Risk
+Antibiotic,471,12.64,114,31,Winter,Cool & Dry,133.32,33.1,67.8,21,7,37.3,Low Risk
+Antibiotic,99,7.96,625,29,Spring,Room Temperature,383.49,34.3,44.7,19,3,12.4,Low Risk
+Antidiabetic,265,4.04,159,84,Monsoon,Room Temperature,481.18,38.5,51.3,3,5,65.6,Low Risk
+Supplement,446,1.14,470,53,Winter,Room Temperature,324.89,39.6,56.5,21,3,391.2,Medium Risk
+Antibiotic,439,12.47,473,45,Monsoon,Room Temperature,259.47,15.9,65.4,2,4,35.2,Low Risk
+Painkiller,223,4.03,515,75,Monsoon,Refrigerated,153.6,39.5,73.9,5,4,55.3,Low Risk
+Antipyretic,425,12.24,18,39,Spring,Room Temperature,115.26,18.8,58.2,19,8,34.7,High Risk
+Vitamin,350,10.1,456,53,Winter,Room Temperature,220.96,40.2,67.4,16,5,34.7,Low Risk
+Antihypertensive,93,3.04,198,16,Winter,Cool & Dry,116.2,30.1,80.6,19,1,30.6,Low Risk
+Antipyretic,151,12.39,72,48,Summer,Room Temperature,146.01,34.6,48.1,14,3,12.2,Medium Risk
+Painkiller,230,5.08,99,43,Spring,Room Temperature,358.16,26.8,62.4,17,6,45.3,Low Risk
+Syrup,250,4.59,139,45,Spring,Room Temperature,140.14,28.8,49.6,18,3,54.5,Low Risk
+Syrup,371,13.7,158,77,Monsoon,Cool & Dry,56.35,30.4,84.7,10,0,27.1,Low Risk
+Antidiabetic,400,16.17,54,41,Spring,Cool & Dry,34.64,17.1,70.2,15,4,24.7,Medium Risk
+Antacid,64,19.41,104,26,Winter,Room Temperature,91.73,30.2,63.9,13,4,3.3,Low Risk
+Painkiller,187,0.77,438,34,Monsoon,Cool & Dry,125.46,20.1,75.6,3,4,242.9,Low Risk
+Syrup,164,8.81,550,21,Winter,Refrigerated,14.18,17.1,72.8,16,8,18.6,Low Risk
+Painkiller,484,11.87,75,32,Winter,Cool & Dry,59.08,33.0,68.9,23,3,40.8,Medium Risk
+Painkiller,96,0.96,198,85,Winter,Cool & Dry,330.51,18.9,63.2,11,0,100.0,Low Risk
+Supplement,489,7.48,452,62,Monsoon,Cool & Dry,472.41,28.4,83.3,20,8,65.4,Low Risk
+Supplement,199,13.75,435,10,Winter,Refrigerated,443.01,32.3,45.9,20,9,14.5,Low Risk
+Painkiller,199,19.17,675,70,Monsoon,Room Temperature,95.55,30.3,40.3,23,1,10.4,Low Risk
+Antipyretic,293,13.64,208,17,Winter,Room Temperature,34.37,39.0,79.9,20,0,21.5,Low Risk
+Syrup,441,18.13,73,7,Winter,Cool & Dry,186.17,16.3,51.8,2,9,24.3,Medium Risk
+Antifungal,414,14.68,524,61,Spring,Room Temperature,54.12,31.7,40.5,20,4,28.2,Low Risk
+Antihypertensive,416,12.1,495,17,Summer,Cool & Dry,224.64,17.7,51.1,1,2,34.4,Low Risk
+Supplement,72,1.39,338,86,Spring,Cool & Dry,210.95,31.6,52.5,4,2,51.8,Low Risk
+Painkiller,407,14.82,168,77,Summer,Cool & Dry,37.24,36.2,77.4,15,5,27.5,Low Risk
+Antipyretic,30,1.54,595,66,Summer,Room Temperature,17.38,25.6,36.4,6,3,19.5,Low Risk
+Antifungal,433,8.52,477,80,Winter,Room Temperature,354.88,18.0,43.9,17,5,50.8,Low Risk
+Antipyretic,425,6.18,332,27,Monsoon,Refrigerated,235.24,33.4,70.4,8,9,68.8,Low Risk
+Vitamin,171,11.5,660,89,Spring,Refrigerated,400.25,29.3,76.3,12,4,14.9,Low Risk
+Antipyretic,315,3.05,29,68,Summer,Room Temperature,352.24,16.2,32.8,5,4,103.3,High Risk
+Supplement,367,11.62,219,64,Summer,Cool & Dry,226.52,22.6,83.8,14,3,31.6,Low Risk
+Antibiotic,108,7.18,537,72,Summer,Cool & Dry,329.31,42.0,42.7,12,3,15.0,Low Risk
+Antifungal,128,17.66,276,59,Monsoon,Room Temperature,265.74,15.7,50.3,21,3,7.2,Low Risk
+Antipyretic,256,8.88,687,86,Spring,Cool & Dry,484.37,29.8,88.4,14,0,28.8,Low Risk
+Antibiotic,474,7.23,618,59,Monsoon,Refrigerated,171.52,33.2,82.9,13,7,65.6,Low Risk
+Vitamin,441,10.3,268,60,Spring,Refrigerated,451.59,35.5,74.0,11,5,42.8,Low Risk
+Antipyretic,222,14.1,608,38,Monsoon,Refrigerated,325.6,23.7,48.9,16,2,15.7,Low Risk
+Antidiabetic,363,13.61,123,39,Monsoon,Cool & Dry,353.14,20.4,32.7,16,6,26.7,Low Risk
+Antidiabetic,362,4.62,347,64,Monsoon,Cool & Dry,333.86,18.7,85.0,11,8,78.4,Low Risk
+Supplement,258,13.5,322,43,Monsoon,Room Temperature,265.57,24.1,66.2,10,8,19.1,Low Risk
+Antacid,345,15.96,709,49,Summer,Room Temperature,177.27,30.0,38.8,10,9,21.6,Low Risk
+Antipyretic,77,7.52,68,55,Summer,Cool & Dry,325.35,23.7,74.1,18,3,10.2,Medium Risk
+Supplement,273,19.94,78,66,Monsoon,Refrigerated,309.89,41.4,43.0,12,3,13.7,Medium Risk
+Antibiotic,82,10.67,608,27,Monsoon,Refrigerated,13.37,16.5,73.5,23,0,7.7,Low Risk
+Antibiotic,128,17.17,303,12,Winter,Cool & Dry,262.97,36.2,50.8,2,3,7.5,Low Risk
+Antibiotic,437,7.23,538,36,Winter,Room Temperature,447.44,19.3,68.3,8,8,60.4,Low Risk
+Painkiller,338,13.27,63,26,Summer,Cool & Dry,430.88,20.0,43.0,20,9,25.5,Medium Risk
+Antidiabetic,115,3.65,624,61,Summer,Refrigerated,77.95,24.5,66.9,23,5,31.5,Low Risk
+Antidiabetic,166,13.61,170,12,Winter,Room Temperature,199.26,34.8,84.6,22,6,12.2,Low Risk
+Antibiotic,176,5.03,717,88,Winter,Cool & Dry,319.55,19.8,84.3,12,4,35.0,Low Risk
+Antidiabetic,314,7.34,352,12,Spring,Room Temperature,163.91,33.5,55.4,1,8,42.8,Low Risk
+Supplement,108,14.03,501,75,Monsoon,Cool & Dry,240.43,31.6,76.7,17,0,7.7,Low Risk
+Vitamin,91,10.95,264,16,Monsoon,Refrigerated,27.3,28.9,59.9,10,7,8.3,Low Risk
+Antihypertensive,95,6.09,68,79,Winter,Cool & Dry,243.47,32.0,67.5,15,2,15.6,Medium Risk
+Antipyretic,122,9.76,153,79,Winter,Refrigerated,195.05,23.4,65.8,18,3,12.5,Low Risk
+Antihypertensive,163,5.86,274,44,Spring,Refrigerated,235.56,39.3,62.9,14,0,27.8,Low Risk
+Antidiabetic,66,19.47,223,68,Spring,Room Temperature,153.97,17.9,37.9,5,3,3.4,Low Risk
+Antidiabetic,364,18.19,61,59,Winter,Refrigerated,217.51,33.3,67.1,7,2,20.0,Medium Risk
+Antidiabetic,470,6.54,574,23,Monsoon,Refrigerated,262.51,36.1,89.6,7,5,71.9,Low Risk
+Painkiller,483,14.43,640,75,Winter,Cool & Dry,228.61,16.8,51.0,23,0,33.5,Low Risk
+Syrup,57,11.53,216,43,Monsoon,Refrigerated,62.97,34.7,71.7,3,1,4.9,Low Risk
+Antacid,74,19.85,378,75,Summer,Room Temperature,86.33,17.8,71.1,7,1,3.7,Low Risk
+Antipyretic,433,13.99,102,83,Winter,Refrigerated,368.56,41.3,34.6,2,8,31.0,Low Risk
+Supplement,127,18.32,396,89,Summer,Refrigerated,342.91,38.2,62.6,5,3,6.9,Low Risk
+Antacid,205,16.24,621,29,Summer,Refrigerated,258.46,34.6,42.0,10,4,12.6,Low Risk
+Painkiller,474,9.12,417,41,Monsoon,Room Temperature,146.66,33.2,46.3,21,9,52.0,Low Risk
+Syrup,354,1.6,247,36,Monsoon,Cool & Dry,131.43,30.6,89.1,5,0,221.2,Medium Risk
+Antifungal,40,1.26,583,29,Monsoon,Room Temperature,37.27,31.6,39.2,8,1,31.7,Low Risk
+Syrup,146,14.08,99,49,Summer,Room Temperature,360.05,22.7,48.8,21,2,10.4,Low Risk
+Antifungal,115,0.78,611,88,Spring,Cool & Dry,16.07,17.9,64.4,14,8,147.4,Low Risk
+Vitamin,361,15.8,631,86,Monsoon,Refrigerated,43.41,15.6,36.8,8,9,22.8,Low Risk
+Antipyretic,185,5.14,648,65,Spring,Cool & Dry,340.87,34.2,64.6,5,0,36.0,Low Risk
+Antidiabetic,142,2.71,177,68,Summer,Refrigerated,394.34,32.3,80.5,13,2,52.4,Low Risk
+Syrup,182,5.84,588,41,Monsoon,Room Temperature,185.65,16.1,58.0,9,6,31.2,Low Risk
+Antidiabetic,22,3.81,284,48,Monsoon,Refrigerated,44.76,28.0,30.2,18,1,5.8,Low Risk
+Supplement,95,2.03,106,54,Winter,Cool & Dry,445.96,38.3,83.7,22,2,46.8,Low Risk
+Antipyretic,181,16.58,425,14,Winter,Room Temperature,143.63,31.9,46.3,7,6,10.9,Low Risk
+Antifungal,358,19.54,626,60,Summer,Room Temperature,315.09,37.0,86.2,22,6,18.3,Low Risk
+Antibiotic,82,4.63,528,55,Winter,Room Temperature,340.17,39.7,76.9,9,3,17.7,Low Risk
+Painkiller,389,14.05,615,39,Monsoon,Cool & Dry,79.87,21.9,73.1,14,1,27.7,Low Risk
+Antifungal,56,4.44,66,55,Summer,Refrigerated,246.92,17.1,69.2,21,4,12.6,Medium Risk
+Antibiotic,110,9.63,64,75,Spring,Room Temperature,243.1,21.7,44.9,20,9,11.4,Medium Risk
+Antibiotic,279,14.71,627,72,Spring,Refrigerated,339.22,26.8,68.5,3,8,19.0,Low Risk
+Antifungal,265,5.79,547,49,Monsoon,Room Temperature,162.09,28.4,78.1,7,9,45.8,Low Risk
+Antipyretic,153,17.25,431,7,Spring,Room Temperature,408.2,37.7,36.3,1,7,8.9,Low Risk
+Vitamin,257,10.11,401,64,Spring,Room Temperature,232.87,40.2,53.4,8,2,25.4,Low Risk
+Antipyretic,372,15.13,393,48,Monsoon,Cool & Dry,404.42,22.9,47.5,9,8,24.6,Low Risk
+Antacid,414,14.99,599,52,Monsoon,Cool & Dry,82.85,34.3,79.7,3,5,27.6,Low Risk
+Supplement,63,12.52,316,37,Monsoon,Room Temperature,470.92,39.0,30.8,7,6,5.0,Low Risk
+Antibiotic,317,12.81,361,80,Spring,Room Temperature,144.38,30.1,82.9,13,6,24.7,Low Risk
+Vitamin,385,10.88,427,53,Monsoon,Cool & Dry,372.93,33.7,84.1,9,4,35.4,Low Risk
+Antibiotic,178,3.95,81,17,Monsoon,Cool & Dry,236.72,17.0,71.9,18,2,45.1,Medium Risk
+Antidiabetic,140,8.34,443,20,Monsoon,Cool & Dry,467.6,34.7,70.7,19,8,16.8,Low Risk
+Antidiabetic,176,19.34,611,21,Spring,Refrigerated,186.73,30.3,52.7,22,1,9.1,Low Risk
+Antifungal,156,16.21,635,21,Winter,Cool & Dry,312.38,30.7,30.6,17,3,9.6,Low Risk
+Antibiotic,318,2.0,543,68,Monsoon,Refrigerated,131.71,24.5,54.2,21,8,159.0,Low Risk
+Painkiller,267,2.31,138,59,Summer,Room Temperature,330.79,17.5,63.1,1,8,115.6,Medium Risk
+Antifungal,222,18.46,343,14,Winter,Cool & Dry,46.5,31.3,65.0,13,9,12.0,Low Risk
+Syrup,250,19.04,30,69,Spring,Refrigerated,155.79,34.8,42.8,23,2,13.1,Medium Risk
+Supplement,101,10.37,706,34,Spring,Room Temperature,414.56,16.0,39.1,9,6,9.7,Low Risk
+Antacid,314,8.46,135,78,Winter,Room Temperature,308.3,35.2,88.5,9,0,37.1,Low Risk
+Painkiller,97,2.65,93,53,Spring,Room Temperature,15.14,36.5,33.7,5,2,36.6,Low Risk
+Syrup,486,6.01,221,48,Summer,Refrigerated,434.55,35.9,43.5,5,2,80.9,Low Risk
+Antacid,437,14.41,708,62,Spring,Refrigerated,399.59,37.8,72.9,15,3,30.3,Low Risk
+Antipyretic,292,4.12,60,38,Summer,Cool & Dry,76.7,17.3,66.1,11,0,70.9,Medium Risk
+Antacid,476,9.79,407,69,Summer,Cool & Dry,186.29,29.0,79.9,23,0,48.6,Low Risk
+Antihypertensive,377,16.07,597,36,Spring,Refrigerated,131.79,25.7,33.7,7,4,23.5,Low Risk
+Antihypertensive,312,12.12,706,26,Spring,Refrigerated,387.51,19.1,69.8,14,7,25.7,Low Risk
+Antidiabetic,456,5.05,558,77,Summer,Room Temperature,100.22,38.6,64.3,14,4,90.3,Low Risk
+Antidiabetic,424,10.52,139,27,Spring,Room Temperature,353.68,23.0,74.0,17,2,40.3,Low Risk
+Antifungal,323,16.15,114,49,Winter,Cool & Dry,145.24,33.1,79.6,18,1,20.0,Low Risk
+Vitamin,167,13.94,99,13,Monsoon,Room Temperature,462.23,16.0,84.8,16,0,12.0,Low Risk
+Supplement,394,17.5,269,75,Summer,Cool & Dry,98.13,21.8,87.3,6,2,22.5,Low Risk
+Syrup,146,18.23,380,8,Winter,Room Temperature,63.84,36.2,47.1,12,6,8.0,Low Risk
+Antihypertensive,385,19.38,361,23,Winter,Refrigerated,227.38,25.0,38.6,6,9,19.9,Low Risk
+Antipyretic,173,8.45,150,72,Monsoon,Cool & Dry,445.0,24.8,43.4,17,2,20.5,Low Risk
+Antihypertensive,432,10.42,78,33,Spring,Room Temperature,210.79,38.0,72.3,22,5,41.5,Medium Risk
+Antihypertensive,359,15.75,693,85,Monsoon,Room Temperature,211.59,29.3,60.6,17,7,22.8,Low Risk
+Antacid,429,14.71,221,88,Monsoon,Room Temperature,299.3,34.0,54.0,21,6,29.2,Low Risk
+Syrup,451,2.0,23,85,Monsoon,Refrigerated,146.97,20.4,59.5,1,0,225.5,High Risk
+Antacid,420,7.41,223,29,Monsoon,Refrigerated,38.26,17.2,89.4,20,3,56.7,Low Risk
+Antacid,165,15.03,463,22,Winter,Room Temperature,141.11,22.1,51.2,10,0,11.0,Low Risk
+Antibiotic,110,3.29,262,25,Monsoon,Cool & Dry,6.57,29.5,43.8,21,5,33.4,Low Risk
+Antipyretic,44,19.68,524,46,Monsoon,Room Temperature,222.79,37.2,42.7,1,3,2.2,Low Risk
+Supplement,205,3.88,90,59,Winter,Cool & Dry,206.83,30.4,78.7,3,0,52.8,Low Risk
+Antifungal,155,17.4,468,41,Spring,Room Temperature,457.94,27.2,63.7,1,1,8.9,Low Risk
+Antifungal,56,17.96,213,16,Winter,Room Temperature,12.76,27.8,70.6,23,8,3.1,Low Risk
+Antipyretic,389,0.72,163,31,Summer,Refrigerated,162.1,26.8,33.9,16,8,540.3,High Risk
+Antifungal,266,3.68,310,46,Spring,Cool & Dry,199.97,38.0,55.4,2,5,72.3,Low Risk
+Antacid,159,15.57,344,46,Winter,Room Temperature,291.85,19.1,53.8,3,5,10.2,Low Risk
+Supplement,396,17.08,625,85,Winter,Room Temperature,412.87,39.0,85.0,3,2,23.2,Low Risk
+Antibiotic,415,3.73,166,14,Monsoon,Refrigerated,457.8,15.5,38.8,18,0,111.3,Low Risk
+Supplement,475,8.49,27,51,Winter,Refrigerated,302.09,36.4,60.2,10,0,55.9,High Risk
+Supplement,93,19.63,577,20,Monsoon,Room Temperature,86.94,34.8,71.9,2,0,4.7,Low Risk
+Supplement,93,1.04,225,40,Winter,Refrigerated,160.14,29.3,72.4,9,1,89.4,Low Risk
+Antipyretic,409,17.02,455,76,Monsoon,Cool & Dry,345.03,29.6,84.6,15,4,24.0,Low Risk
+Syrup,120,18.21,279,55,Spring,Cool & Dry,452.64,32.7,87.6,5,3,6.6,Low Risk
+Antifungal,350,2.97,123,55,Monsoon,Room Temperature,171.09,25.7,42.2,1,2,117.8,Medium Risk
+Antifungal,76,15.76,431,60,Spring,Cool & Dry,385.2,39.3,85.9,23,6,4.8,Low Risk
+Antihypertensive,137,8.69,79,82,Summer,Refrigerated,206.64,30.1,51.6,3,5,15.8,Medium Risk
+Antacid,443,1.61,118,61,Monsoon,Cool & Dry,346.29,27.0,72.3,2,6,275.2,High Risk
+Vitamin,493,11.55,595,31,Monsoon,Room Temperature,189.28,30.6,39.0,0,8,42.7,Low Risk
+Antihypertensive,434,17.37,41,64,Spring,Cool & Dry,29.04,37.0,62.3,19,7,25.0,Medium Risk
+Painkiller,143,8.54,247,76,Spring,Refrigerated,171.65,18.3,43.7,12,0,16.7,Low Risk
+Antihypertensive,22,5.6,533,9,Spring,Room Temperature,113.54,40.0,60.7,19,4,3.9,Low Risk
+Antibiotic,384,18.26,127,80,Winter,Room Temperature,125.19,34.0,43.3,21,7,21.0,Low Risk
+Antipyretic,171,1.18,324,28,Winter,Cool & Dry,474.84,18.0,83.0,9,6,144.9,Low Risk
+Antihypertensive,269,8.64,25,33,Monsoon,Refrigerated,216.57,40.4,41.5,10,9,31.1,High Risk
+Supplement,52,7.08,612,8,Spring,Refrigerated,268.78,26.7,54.6,16,7,7.3,Low Risk
+Antipyretic,212,10.71,524,49,Spring,Room Temperature,16.97,20.0,62.4,9,9,19.8,Low Risk
+Antidiabetic,167,7.82,119,59,Winter,Room Temperature,95.95,19.3,40.8,17,6,21.4,Low Risk
+Antidiabetic,139,6.54,583,16,Winter,Room Temperature,401.2,40.5,44.8,11,0,21.3,Low Risk
+Supplement,115,15.58,370,26,Winter,Refrigerated,474.2,37.6,42.1,22,6,7.4,Low Risk
+Vitamin,362,9.71,10,31,Spring,Room Temperature,44.47,20.1,86.9,16,9,37.3,High Risk
+Antipyretic,421,17.01,40,67,Spring,Cool & Dry,96.71,27.1,34.7,15,9,24.8,Medium Risk
+Supplement,233,16.58,621,13,Monsoon,Cool & Dry,412.26,22.2,78.2,5,2,14.1,Low Risk
+Antibiotic,488,3.6,260,34,Spring,Cool & Dry,443.98,18.5,43.3,5,7,135.6,Low Risk
+Antacid,224,10.11,262,31,Spring,Room Temperature,171.71,21.6,31.6,6,4,22.2,Low Risk
+Antifungal,368,0.69,710,74,Winter,Refrigerated,68.01,18.1,69.4,16,5,533.3,Medium Risk
+Antibiotic,395,3.76,419,60,Monsoon,Refrigerated,253.64,15.1,63.9,5,5,105.1,Low Risk
+Antidiabetic,56,8.78,423,63,Summer,Refrigerated,155.66,22.5,64.5,3,0,6.4,Low Risk
+Antibiotic,141,4.52,447,14,Monsoon,Refrigerated,298.1,16.3,50.1,15,3,31.2,Low Risk
+Antifungal,496,6.31,193,86,Winter,Refrigerated,15.14,23.6,50.6,0,7,78.6,Low Risk
+Syrup,214,4.96,579,74,Monsoon,Cool & Dry,291.35,29.2,87.4,1,5,43.1,Low Risk
+Painkiller,142,15.57,718,25,Spring,Room Temperature,463.45,32.5,66.4,10,8,9.1,Low Risk
+Painkiller,192,10.18,296,52,Spring,Refrigerated,164.61,32.6,83.4,7,4,18.9,Low Risk
+Antacid,76,5.72,381,39,Monsoon,Refrigerated,386.12,18.7,77.0,5,1,13.3,Low Risk
+Supplement,452,6.28,497,78,Spring,Refrigerated,291.47,16.5,46.7,4,9,72.0,Low Risk
+Vitamin,158,1.97,102,31,Monsoon,Cool & Dry,375.87,34.0,64.5,12,9,80.2,Medium Risk
+Painkiller,445,14.24,235,46,Monsoon,Refrigerated,463.47,35.0,73.1,11,9,31.2,Low Risk
+Antifungal,165,14.27,330,31,Winter,Cool & Dry,300.21,39.9,62.8,17,4,11.6,Low Risk
+Supplement,160,18.96,411,11,Monsoon,Room Temperature,249.83,17.0,36.2,1,2,8.4,Low Risk
+Antacid,34,15.86,420,53,Winter,Room Temperature,12.7,30.6,43.0,18,6,2.1,Low Risk
+Supplement,180,7.95,422,89,Spring,Refrigerated,368.33,38.3,63.0,9,4,22.6,Low Risk
+Syrup,236,18.1,629,37,Summer,Refrigerated,433.59,23.9,33.1,1,7,13.0,Low Risk
+Vitamin,229,11.49,293,11,Winter,Refrigerated,365.28,16.3,53.9,0,3,19.9,Low Risk
+Antipyretic,163,5.42,475,33,Winter,Room Temperature,498.79,21.6,44.1,18,8,30.1,Low Risk
+Antihypertensive,76,16.49,77,84,Monsoon,Cool & Dry,247.4,36.2,48.2,23,6,4.6,Medium Risk
+Painkiller,258,16.65,470,67,Monsoon,Room Temperature,125.89,25.9,60.2,19,8,15.5,Low Risk
+Antidiabetic,160,18.76,331,52,Monsoon,Room Temperature,219.32,41.4,51.4,7,1,8.5,Low Risk
+Painkiller,169,11.81,434,88,Monsoon,Room Temperature,444.65,40.9,33.6,18,0,14.3,Low Risk
+Antibiotic,197,9.96,387,36,Spring,Refrigerated,287.14,22.9,54.1,9,5,19.8,Low Risk
+Antihypertensive,82,7.18,637,50,Monsoon,Room Temperature,132.12,34.7,67.6,9,3,11.4,Low Risk
+Vitamin,357,18.58,201,65,Winter,Cool & Dry,472.79,16.1,89.7,23,8,19.2,Low Risk
+Antihypertensive,88,15.32,532,32,Summer,Room Temperature,206.63,20.7,36.9,11,7,5.7,Low Risk
+Vitamin,99,4.78,401,68,Monsoon,Refrigerated,431.34,38.6,84.6,3,9,20.7,Low Risk
+Antifungal,145,1.06,574,24,Winter,Room Temperature,335.84,25.8,72.8,21,7,136.8,Low Risk
+Antihypertensive,85,5.91,428,76,Monsoon,Room Temperature,130.6,23.4,63.6,19,3,14.4,Low Risk
+Syrup,415,3.62,367,57,Winter,Room Temperature,466.25,35.6,45.9,2,9,114.6,Low Risk
+Antacid,300,9.55,637,22,Winter,Cool & Dry,422.26,26.6,69.0,0,0,31.4,Low Risk
+Syrup,426,3.36,541,22,Spring,Room Temperature,140.48,29.9,76.1,4,1,126.8,Low Risk
+Antidiabetic,246,6.41,511,32,Summer,Cool & Dry,469.97,39.4,87.1,7,7,38.4,Low Risk
+Antidiabetic,91,16.17,189,23,Spring,Refrigerated,192.53,17.3,42.2,13,7,5.6,Low Risk
+Antihypertensive,429,19.35,336,25,Winter,Cool & Dry,233.16,38.0,35.4,7,7,22.2,Low Risk
+Supplement,492,13.44,176,71,Winter,Cool & Dry,51.26,38.9,68.8,2,6,36.6,Low Risk
+Antibiotic,26,11.28,65,66,Winter,Refrigerated,250.9,16.1,71.9,23,0,2.3,Medium Risk
+Antipyretic,200,14.83,472,81,Summer,Room Temperature,65.56,24.9,30.5,10,4,13.5,Low Risk
+Syrup,199,16.47,425,50,Summer,Cool & Dry,193.54,23.0,85.7,23,6,12.1,Low Risk
+Antacid,96,3.5,216,82,Summer,Room Temperature,488.53,23.1,32.3,9,2,27.4,Low Risk
+Antibiotic,50,5.46,549,7,Winter,Refrigerated,444.02,25.5,51.9,5,2,9.2,Low Risk
+Antibiotic,475,3.25,31,24,Summer,Refrigerated,21.97,28.8,59.6,20,2,146.2,High Risk
+Syrup,158,6.1,441,29,Spring,Refrigerated,363.0,17.4,74.5,2,3,25.9,Low Risk
+Antacid,75,14.3,602,25,Summer,Cool & Dry,262.02,20.3,57.0,4,9,5.2,Low Risk
+Vitamin,399,1.38,530,87,Monsoon,Cool & Dry,479.27,37.6,40.5,17,7,289.1,Low Risk
+Antacid,351,0.88,279,25,Summer,Cool & Dry,301.86,26.4,69.2,12,3,398.9,High Risk
+Painkiller,472,16.38,569,76,Spring,Refrigerated,215.19,41.2,90.0,22,3,28.8,Low Risk
+Antifungal,451,19.53,591,41,Monsoon,Cool & Dry,222.26,30.5,80.2,12,5,23.1,Low Risk
+Painkiller,101,8.26,493,87,Summer,Refrigerated,217.51,29.8,42.1,0,7,12.2,Low Risk
+Supplement,284,8.35,547,46,Winter,Cool & Dry,163.03,16.7,52.6,18,1,34.0,Low Risk
+Antibiotic,265,10.23,198,64,Spring,Cool & Dry,154.78,39.3,88.2,15,4,25.9,Low Risk
+Antidiabetic,416,1.99,706,56,Spring,Refrigerated,351.27,29.1,49.8,1,4,209.0,Low Risk
+Antifungal,444,6.86,320,26,Spring,Room Temperature,131.03,28.7,89.8,21,6,64.7,Low Risk
+Antidiabetic,403,11.95,206,40,Monsoon,Cool & Dry,161.79,23.5,68.2,14,4,33.7,Low Risk
+Vitamin,458,19.18,174,35,Monsoon,Cool & Dry,187.05,41.8,36.6,3,4,23.9,Low Risk
+Antifungal,130,7.75,710,15,Monsoon,Cool & Dry,418.34,15.8,51.3,15,6,16.8,Low Risk
+Antihypertensive,430,17.24,221,26,Monsoon,Room Temperature,333.22,17.6,88.9,16,7,24.9,Low Risk
+Antibiotic,205,10.87,224,11,Spring,Refrigerated,325.82,16.8,83.7,3,1,18.9,Low Risk
+Antifungal,445,1.87,382,69,Spring,Room Temperature,138.41,24.7,54.7,14,9,238.0,Low Risk
+Vitamin,347,18.82,579,23,Winter,Room Temperature,180.95,35.9,68.0,16,8,18.4,Low Risk
+Vitamin,219,11.36,89,60,Spring,Refrigerated,70.33,25.7,65.2,5,7,19.3,Medium Risk
+Antibiotic,143,19.63,448,27,Winter,Refrigerated,454.87,15.9,56.5,22,5,7.3,Low Risk
+Antacid,276,17.17,577,46,Monsoon,Refrigerated,208.72,21.7,71.0,8,7,16.1,Low Risk
+Vitamin,443,18.92,347,45,Winter,Room Temperature,301.72,26.7,79.6,3,9,23.4,Low Risk
+Antipyretic,363,8.34,501,55,Winter,Refrigerated,188.11,33.5,84.7,17,5,43.5,Low Risk
+Vitamin,454,12.33,695,87,Monsoon,Room Temperature,6.08,37.2,54.6,8,0,36.8,Low Risk
+Painkiller,433,3.64,676,87,Summer,Cool & Dry,322.59,19.6,68.5,22,9,119.0,Low Risk
+Antifungal,127,15.08,401,37,Monsoon,Cool & Dry,300.97,37.2,74.2,5,9,8.4,Low Risk
+Antacid,461,17.0,270,53,Spring,Refrigerated,223.77,16.0,38.0,0,0,27.1,Low Risk
+Antipyretic,207,4.76,97,54,Monsoon,Room Temperature,162.71,16.3,36.9,12,7,43.5,Low Risk
+Antidiabetic,264,12.78,721,31,Spring,Room Temperature,211.34,30.2,51.0,18,1,20.7,Low Risk
+Antifungal,373,15.81,366,42,Winter,Refrigerated,282.3,22.1,64.6,4,5,23.6,Low Risk
+Syrup,489,19.32,274,83,Winter,Room Temperature,248.58,16.4,80.7,19,6,25.3,Low Risk
+Antipyretic,312,5.68,396,47,Winter,Cool & Dry,165.2,15.5,69.6,11,6,54.9,Low Risk
+Antidiabetic,66,6.65,142,53,Monsoon,Room Temperature,194.15,22.2,36.4,19,3,9.9,Low Risk
+Vitamin,370,13.68,22,68,Spring,Cool & Dry,392.13,33.2,52.4,1,4,27.0,High Risk
+Antidiabetic,286,3.17,411,16,Winter,Refrigerated,481.03,31.9,46.1,3,9,90.2,Low Risk
+Antihypertensive,156,11.97,181,38,Monsoon,Refrigerated,231.9,33.2,73.1,23,4,13.0,Low Risk
+Antihypertensive,223,11.94,322,42,Monsoon,Cool & Dry,257.48,24.7,89.0,1,2,18.7,Low Risk
+Antihypertensive,135,10.37,603,64,Spring,Room Temperature,116.06,20.1,42.5,17,2,13.0,Low Risk
+Syrup,240,19.93,586,79,Winter,Room Temperature,354.12,19.1,63.3,11,5,12.0,Low Risk
+Syrup,395,4.76,165,21,Summer,Room Temperature,249.9,39.5,69.1,4,2,83.0,Low Risk
+Antidiabetic,353,8.94,436,7,Summer,Room Temperature,187.15,22.8,55.9,11,1,39.5,Low Risk
+Antidiabetic,263,6.01,552,59,Spring,Refrigerated,242.73,33.6,85.6,11,5,43.8,Low Risk
+Antibiotic,384,11.35,126,74,Winter,Room Temperature,382.45,22.7,77.5,10,8,33.8,Low Risk
+Antacid,261,2.99,180,77,Spring,Cool & Dry,271.6,29.0,88.7,18,4,87.3,Low Risk
+Painkiller,444,7.34,538,64,Winter,Cool & Dry,27.79,37.3,54.0,1,6,60.5,Low Risk
+Antifungal,47,8.07,282,60,Summer,Room Temperature,487.91,15.8,34.7,20,3,5.8,Low Risk
+Antihypertensive,179,6.96,488,15,Spring,Room Temperature,355.82,40.5,79.0,13,4,25.7,Low Risk
+Supplement,328,7.76,486,27,Summer,Cool & Dry,116.35,29.4,81.6,15,0,42.3,Low Risk
+Antibiotic,187,4.54,578,45,Spring,Refrigerated,261.81,36.7,83.8,11,1,41.2,Low Risk
+Vitamin,459,1.67,102,29,Monsoon,Cool & Dry,281.16,34.9,73.5,10,3,274.9,High Risk
+Painkiller,484,10.26,265,62,Winter,Cool & Dry,55.44,16.3,44.6,6,3,47.2,Low Risk
+Antifungal,357,4.95,713,60,Winter,Room Temperature,31.72,36.4,78.0,4,7,72.1,Low Risk
+Vitamin,278,3.16,132,64,Spring,Refrigerated,457.27,23.8,50.7,19,8,88.0,Low Risk
+Antipyretic,48,0.77,258,27,Spring,Room Temperature,355.47,37.0,85.6,4,2,62.3,Low Risk
+Antifungal,261,2.07,541,62,Summer,Refrigerated,16.53,26.4,53.9,21,4,126.1,Low Risk
+Antibiotic,58,17.72,702,14,Spring,Room Temperature,389.84,23.8,61.4,19,4,3.3,Low Risk
+Vitamin,408,5.21,14,70,Spring,Room Temperature,310.56,23.7,41.5,19,4,78.3,High Risk
+Antipyretic,10,4.88,687,64,Spring,Cool & Dry,14.3,19.6,62.3,19,5,2.0,Low Risk
+Antacid,204,2.81,520,78,Monsoon,Room Temperature,405.04,39.4,82.8,2,6,72.6,Low Risk
+Antifungal,51,3.76,175,56,Summer,Cool & Dry,79.17,18.5,61.5,2,5,13.6,Low Risk
+Syrup,50,13.75,501,29,Monsoon,Room Temperature,116.66,27.0,50.7,19,5,3.6,Low Risk
+Vitamin,117,5.31,402,83,Spring,Refrigerated,263.3,35.6,72.6,20,1,22.0,Low Risk
+Antifungal,221,16.44,603,72,Spring,Cool & Dry,40.48,30.1,85.5,10,7,13.4,Low Risk
+Vitamin,343,16.76,236,36,Spring,Refrigerated,65.17,27.8,36.9,19,1,20.5,Low Risk
+Antipyretic,409,6.35,231,67,Summer,Refrigerated,355.54,41.6,63.2,1,5,64.4,Low Risk
+Antihypertensive,317,8.3,142,36,Monsoon,Refrigerated,381.89,23.3,54.5,1,9,38.2,Low Risk
+Antacid,415,9.55,241,61,Spring,Room Temperature,283.73,28.2,65.6,19,2,43.5,Low Risk
+Antacid,39,17.78,240,77,Winter,Refrigerated,371.15,26.6,83.5,1,2,2.2,Low Risk
+Painkiller,427,8.15,433,80,Monsoon,Room Temperature,200.42,41.4,62.2,15,3,52.4,Low Risk
+Syrup,306,6.87,246,49,Summer,Refrigerated,56.49,25.1,86.0,23,3,44.5,Low Risk
+Antihypertensive,163,13.09,548,39,Monsoon,Room Temperature,414.83,35.3,53.5,2,7,12.5,Low Risk
+Antibiotic,447,19.58,378,33,Summer,Refrigerated,98.39,17.2,77.1,17,0,22.8,Low Risk
+Supplement,353,5.06,365,8,Spring,Room Temperature,177.08,15.9,57.6,1,3,69.8,Low Risk
+Antibiotic,366,10.75,646,65,Summer,Cool & Dry,418.23,33.5,77.7,12,8,34.0,Low Risk
+Antihypertensive,444,19.62,346,64,Spring,Cool & Dry,396.13,39.5,32.2,14,2,22.6,Low Risk
+Antihypertensive,416,1.66,463,81,Spring,Room Temperature,254.8,27.3,69.8,16,7,250.6,Low Risk
+Antifungal,141,4.03,697,29,Spring,Room Temperature,141.15,32.1,82.7,9,8,35.0,Low Risk
+Antifungal,151,14.33,48,55,Monsoon,Cool & Dry,450.82,39.2,88.0,15,1,10.5,Medium Risk
+Antipyretic,130,11.12,577,30,Monsoon,Cool & Dry,483.2,39.7,56.6,16,0,11.7,Low Risk
+Vitamin,441,1.8,97,9,Monsoon,Room Temperature,171.09,25.4,31.0,4,4,245.0,High Risk
+Antifungal,85,3.83,172,70,Spring,Room Temperature,146.53,33.8,80.1,22,3,22.2,Low Risk
+Painkiller,169,13.15,531,86,Monsoon,Cool & Dry,307.6,15.8,50.2,6,5,12.9,Low Risk
+Painkiller,480,10.62,59,86,Monsoon,Refrigerated,197.94,15.8,66.5,17,0,45.2,Medium Risk
+Antacid,412,12.06,637,48,Spring,Room Temperature,63.21,22.0,63.1,11,2,34.2,Low Risk
+Supplement,199,2.36,55,22,Spring,Room Temperature,320.08,29.7,74.3,16,1,84.3,High Risk
+Painkiller,150,4.81,620,77,Summer,Room Temperature,340.93,36.7,45.5,17,5,31.2,Low Risk
+Antibiotic,436,9.19,431,35,Monsoon,Room Temperature,270.78,30.5,80.5,13,3,47.4,Low Risk
+Vitamin,50,16.77,155,48,Winter,Refrigerated,255.45,36.9,85.2,16,1,3.0,Low Risk
+Vitamin,241,18.17,301,79,Monsoon,Cool & Dry,477.98,24.2,88.7,7,0,13.3,Low Risk
+Antihypertensive,224,11.35,367,16,Spring,Room Temperature,253.93,39.1,49.5,5,9,19.7,Low Risk
+Antidiabetic,311,18.67,667,88,Summer,Room Temperature,214.03,25.4,57.1,7,4,16.7,Low Risk
+Antibiotic,32,11.2,464,73,Summer,Refrigerated,385.44,36.2,40.8,0,0,2.9,Low Risk
+Vitamin,418,18.95,91,82,Spring,Room Temperature,423.44,24.6,61.9,3,0,22.1,Low Risk
+Antipyretic,435,0.91,345,87,Summer,Cool & Dry,192.19,18.4,61.7,9,3,478.0,High Risk
+Vitamin,491,5.4,566,60,Summer,Cool & Dry,166.29,24.1,42.6,5,0,90.9,Low Risk
+Antidiabetic,197,15.75,337,80,Summer,Refrigerated,320.29,17.8,67.6,23,1,12.5,Low Risk
+Vitamin,301,4.45,140,87,Spring,Room Temperature,194.62,17.1,86.7,5,5,67.6,Low Risk
+Painkiller,170,11.79,260,18,Winter,Refrigerated,288.65,34.5,38.4,9,9,14.4,Low Risk
+Vitamin,480,16.31,188,31,Winter,Refrigerated,233.61,17.8,37.6,15,7,29.4,Low Risk
+Painkiller,107,18.79,483,54,Summer,Refrigerated,129.95,22.4,88.5,11,6,5.7,Low Risk
+Antifungal,182,13.87,126,62,Spring,Room Temperature,43.43,27.7,56.0,21,7,13.1,Low Risk
+Vitamin,68,16.28,160,83,Spring,Refrigerated,57.84,22.9,77.7,6,0,4.2,Low Risk
+Syrup,381,10.01,374,63,Summer,Room Temperature,387.12,27.4,63.9,9,2,38.1,Low Risk
+Painkiller,193,12.19,150,33,Spring,Room Temperature,202.21,25.1,57.7,3,7,15.8,Low Risk
+Antifungal,273,7.42,624,84,Monsoon,Cool & Dry,84.18,19.3,32.1,17,5,36.8,Low Risk
+Antifungal,379,16.88,721,22,Winter,Cool & Dry,297.8,40.3,50.1,12,9,22.5,Low Risk
+Antidiabetic,474,18.34,666,9,Winter,Room Temperature,194.38,40.1,46.6,14,6,25.8,Low Risk
+Antibiotic,156,13.09,619,67,Spring,Room Temperature,201.41,36.6,61.6,16,3,11.9,Low Risk
+Antibiotic,337,18.8,366,33,Winter,Refrigerated,255.65,38.8,58.4,21,0,17.9,Low Risk
+Antacid,98,3.92,488,86,Winter,Room Temperature,495.18,19.6,36.9,8,7,25.0,Low Risk
+Antibiotic,122,4.41,149,86,Winter,Cool & Dry,279.15,15.0,62.7,17,1,27.7,Low Risk
+Antipyretic,374,5.66,25,71,Winter,Room Temperature,250.88,40.4,83.9,10,7,66.1,High Risk
+Antidiabetic,132,11.29,332,70,Spring,Room Temperature,321.52,25.1,71.9,19,1,11.7,Low Risk
+Antacid,298,16.15,208,59,Winter,Room Temperature,162.19,15.0,53.1,17,0,18.5,Low Risk
+Painkiller,470,18.81,603,56,Winter,Room Temperature,345.31,33.5,73.0,17,5,25.0,Low Risk
+Antibiotic,222,3.61,132,65,Monsoon,Cool & Dry,166.99,36.4,81.6,12,3,61.5,Low Risk
+Antihypertensive,384,9.45,697,39,Winter,Cool & Dry,408.78,30.3,55.1,6,7,40.6,Low Risk
+Antidiabetic,328,12.6,203,39,Summer,Room Temperature,131.92,17.7,59.1,19,4,26.0,Low Risk
+Syrup,55,16.57,396,21,Spring,Room Temperature,472.78,19.8,50.9,20,5,3.3,Low Risk
+Antidiabetic,26,1.61,518,74,Summer,Cool & Dry,452.8,40.5,68.9,14,7,16.1,Low Risk
+Antacid,469,13.31,472,69,Winter,Room Temperature,58.53,26.3,30.8,3,7,35.2,Low Risk
+Antidiabetic,269,11.25,338,76,Winter,Cool & Dry,413.75,37.4,85.1,16,9,23.9,Low Risk
+Antacid,453,16.74,648,16,Spring,Cool & Dry,86.2,36.1,51.3,21,3,27.1,Low Risk
+Antidiabetic,412,8.95,553,31,Summer,Refrigerated,447.72,25.3,36.7,10,5,46.0,Low Risk
+Antifungal,84,19.17,252,47,Spring,Room Temperature,53.94,25.6,58.2,8,4,4.4,Low Risk
+Syrup,114,4.0,691,15,Summer,Room Temperature,390.65,37.6,76.2,22,0,28.5,Low Risk
+Painkiller,83,3.25,682,88,Summer,Refrigerated,280.14,38.4,46.9,5,4,25.5,Low Risk
+Syrup,423,6.6,680,77,Monsoon,Refrigerated,373.56,25.5,37.4,20,6,64.1,Low Risk
+Antifungal,263,4.22,648,78,Summer,Refrigerated,199.26,30.7,47.9,5,1,62.3,Low Risk
+Syrup,68,0.99,584,22,Summer,Refrigerated,178.29,31.3,55.1,9,9,68.7,Low Risk
+Syrup,485,5.93,455,27,Winter,Cool & Dry,298.53,16.9,59.6,17,9,81.8,Low Risk
+Syrup,369,17.1,580,74,Monsoon,Room Temperature,450.86,35.8,83.9,16,2,21.6,Low Risk
+Antibiotic,472,14.44,76,59,Monsoon,Room Temperature,485.42,22.6,37.0,16,3,32.7,Medium Risk
+Vitamin,32,11.04,25,9,Monsoon,Room Temperature,169.48,23.0,87.4,2,7,2.9,High Risk
+Painkiller,71,18.06,335,84,Spring,Room Temperature,424.55,30.3,43.9,20,1,3.9,Low Risk
+Antipyretic,118,11.84,583,47,Monsoon,Refrigerated,172.14,31.2,47.7,3,9,10.0,Low Risk
+Supplement,73,18.72,125,26,Summer,Refrigerated,116.6,39.5,52.7,5,2,3.9,Low Risk
+Painkiller,56,0.93,483,30,Winter,Refrigerated,68.61,21.7,68.3,7,1,60.2,Low Risk
+Syrup,338,11.69,565,49,Summer,Cool & Dry,111.81,20.7,56.8,0,7,28.9,Low Risk
+Painkiller,119,1.87,502,77,Winter,Cool & Dry,85.2,37.0,65.8,10,0,63.6,Low Risk
+Antidiabetic,107,1.89,376,75,Summer,Refrigerated,324.17,21.6,43.5,11,0,56.6,Low Risk
+Supplement,167,7.29,361,72,Spring,Cool & Dry,453.52,26.0,34.4,1,1,22.9,Low Risk
+Antibiotic,39,19.41,83,50,Winter,Refrigerated,385.87,17.7,37.6,0,3,2.0,Medium Risk
+Antihypertensive,372,14.44,110,81,Summer,Refrigerated,490.55,23.8,62.1,11,1,25.8,Low Risk
+Antibiotic,370,13.59,298,63,Spring,Refrigerated,258.65,24.6,35.3,20,7,27.2,Low Risk
+Antibiotic,412,4.79,241,42,Monsoon,Refrigerated,84.72,32.1,32.7,10,4,86.0,Low Risk
+Vitamin,389,12.34,308,89,Summer,Room Temperature,354.15,31.9,49.5,8,7,31.5,Low Risk
+Antihypertensive,267,10.85,424,80,Summer,Refrigerated,416.64,38.6,50.3,14,6,24.6,Low Risk
+Antihypertensive,340,10.83,497,32,Summer,Room Temperature,17.6,33.3,68.1,1,0,31.4,Low Risk
+Antibiotic,126,14.79,367,48,Winter,Refrigerated,299.76,25.0,40.3,15,3,8.5,Low Risk
+Antibiotic,101,11.7,334,12,Summer,Refrigerated,339.15,27.9,42.9,14,1,8.6,Low Risk
+Antibiotic,383,1.29,41,56,Monsoon,Cool & Dry,132.54,16.6,69.4,6,3,296.9,High Risk
+Antihypertensive,136,10.26,604,60,Monsoon,Room Temperature,76.83,40.7,41.3,18,4,13.3,Low Risk
+Antifungal,274,11.46,250,9,Monsoon,Room Temperature,256.63,40.0,72.7,5,8,23.9,Low Risk
+Supplement,492,14.89,619,28,Monsoon,Refrigerated,323.16,33.6,67.9,21,4,33.0,Low Risk
+Painkiller,223,3.28,691,15,Summer,Room Temperature,226.22,28.1,66.9,18,2,68.0,Low Risk
+Antifungal,242,9.03,592,60,Winter,Cool & Dry,259.67,21.5,84.1,4,1,26.8,Low Risk
+Antidiabetic,453,15.78,110,84,Summer,Room Temperature,404.01,23.4,55.7,16,9,28.7,Low Risk
+Antifungal,72,10.46,220,15,Winter,Refrigerated,242.97,29.3,51.4,22,7,6.9,Low Risk
+Supplement,75,15.31,378,78,Summer,Cool & Dry,271.99,27.8,50.6,14,3,4.9,Low Risk
+Antihypertensive,212,3.55,13,71,Monsoon,Room Temperature,377.3,35.6,85.5,6,4,59.7,High Risk
+Antidiabetic,62,8.88,552,45,Winter,Cool & Dry,84.39,23.2,87.6,17,5,7.0,Low Risk
+Antipyretic,297,11.99,209,45,Summer,Cool & Dry,126.77,29.6,76.5,5,5,24.8,Low Risk
+Antihypertensive,11,3.91,230,38,Spring,Room Temperature,178.14,24.7,84.2,19,0,2.8,Low Risk
+Antidiabetic,267,14.0,374,88,Spring,Room Temperature,13.65,26.0,70.4,0,4,19.1,Low Risk
+Antihypertensive,452,12.94,685,30,Spring,Refrigerated,482.74,25.9,41.6,11,8,34.9,Low Risk
+Supplement,230,1.98,129,17,Spring,Refrigerated,274.25,22.7,70.8,23,2,116.2,Medium Risk
+Antidiabetic,408,19.56,481,66,Spring,Cool & Dry,310.93,16.9,64.5,21,2,20.9,Low Risk
+Antidiabetic,364,0.71,205,9,Winter,Refrigerated,29.03,41.3,41.6,17,7,512.7,High Risk
+Painkiller,14,8.21,174,59,Monsoon,Cool & Dry,180.03,18.2,37.0,2,6,1.7,Low Risk
+Antipyretic,249,5.78,539,46,Monsoon,Room Temperature,32.51,31.2,32.7,20,7,43.1,Low Risk
+Vitamin,153,9.43,107,53,Summer,Room Temperature,467.02,17.9,34.5,9,5,16.2,Low Risk
+Antacid,136,17.25,183,40,Spring,Cool & Dry,185.68,36.4,59.6,0,9,7.9,Low Risk
+Syrup,407,18.71,629,68,Monsoon,Cool & Dry,61.84,40.2,40.6,0,5,21.8,Low Risk
+Syrup,451,17.02,376,24,Winter,Refrigerated,257.0,29.1,48.5,12,0,26.5,Low Risk
+Supplement,311,16.44,560,15,Summer,Cool & Dry,107.98,33.5,39.3,8,0,18.9,Low Risk
+Antipyretic,278,17.87,673,18,Monsoon,Refrigerated,448.45,31.1,72.0,18,7,15.6,Low Risk
+Painkiller,84,1.71,437,72,Monsoon,Refrigerated,339.57,31.7,70.3,15,0,49.1,Low Risk
+Antifungal,234,2.81,128,68,Winter,Refrigerated,278.26,22.3,52.5,10,7,83.3,Low Risk
+Vitamin,135,8.51,376,81,Spring,Cool & Dry,88.2,28.4,66.3,15,6,15.9,Low Risk
+Antipyretic,334,4.53,669,71,Summer,Cool & Dry,236.59,32.7,39.8,13,8,73.7,Low Risk
+Vitamin,444,18.69,295,64,Spring,Room Temperature,151.15,25.8,56.6,16,9,23.8,Low Risk
+Antipyretic,291,3.68,52,17,Spring,Refrigerated,397.54,25.1,62.0,8,1,79.1,High Risk
+Antifungal,396,7.57,61,25,Summer,Room Temperature,179.75,35.7,39.8,15,5,52.3,Medium Risk
+Antifungal,388,17.66,473,27,Spring,Refrigerated,419.33,22.1,51.4,8,1,22.0,Low Risk
+Syrup,385,8.64,189,84,Winter,Refrigerated,372.5,30.5,83.9,21,8,44.6,Low Risk
+Vitamin,81,2.08,245,34,Summer,Refrigerated,75.57,21.1,46.7,13,9,38.9,Low Risk
+Antifungal,266,16.18,547,89,Monsoon,Refrigerated,403.6,18.7,66.0,4,2,16.4,Low Risk
+Antifungal,418,14.96,414,68,Monsoon,Cool & Dry,208.57,38.0,42.8,17,0,27.9,Low Risk
+Painkiller,445,18.9,327,89,Summer,Cool & Dry,384.63,20.4,73.8,15,6,23.5,Low Risk
+Antihypertensive,454,15.98,132,69,Spring,Refrigerated,321.77,34.8,54.5,7,8,28.4,Low Risk
+Painkiller,72,7.93,492,64,Monsoon,Room Temperature,431.06,24.3,59.1,2,4,9.1,Low Risk
+Syrup,59,18.37,171,39,Winter,Refrigerated,37.13,16.6,82.2,5,3,3.2,Low Risk
+Painkiller,283,5.39,108,62,Summer,Cool & Dry,290.38,16.6,46.1,14,5,52.5,Low Risk
+Antihypertensive,252,3.52,154,39,Monsoon,Refrigerated,174.79,19.0,59.1,11,5,71.6,Low Risk
+Antifungal,482,14.79,310,16,Winter,Room Temperature,409.81,20.0,55.9,19,5,32.6,Low Risk
+Syrup,236,9.35,154,42,Summer,Room Temperature,324.65,29.3,49.0,14,6,25.2,Low Risk
+Antibiotic,393,3.43,411,34,Winter,Room Temperature,439.19,37.9,89.4,22,0,114.6,Low Risk
+Supplement,421,9.04,26,8,Summer,Refrigerated,179.07,33.8,60.7,6,4,46.6,High Risk
+Antidiabetic,482,10.54,531,79,Winter,Room Temperature,37.63,23.3,30.9,22,5,45.7,Low Risk
+Antidiabetic,430,5.56,702,77,Summer,Room Temperature,214.23,40.2,54.3,5,1,77.3,Low Risk
+Antihypertensive,345,1.81,391,73,Monsoon,Refrigerated,232.63,28.4,83.0,9,4,190.6,Low Risk
+Antidiabetic,52,15.3,619,14,Spring,Cool & Dry,423.32,34.9,57.9,18,3,3.4,Low Risk
+Vitamin,116,12.91,598,28,Spring,Cool & Dry,237.79,17.3,59.6,21,3,9.0,Low Risk
+Vitamin,195,15.41,25,23,Summer,Room Temperature,52.5,34.5,67.5,13,6,12.7,High Risk
+Antipyretic,374,9.12,41,19,Monsoon,Refrigerated,26.29,18.5,72.3,14,6,41.0,Medium Risk
+Antacid,143,19.62,683,27,Summer,Refrigerated,181.9,29.3,60.2,14,0,7.3,Low Risk
+Antacid,126,11.19,229,12,Spring,Room Temperature,363.73,28.3,65.1,19,3,11.3,Low Risk
+Antacid,347,1.28,618,36,Monsoon,Refrigerated,372.79,23.3,51.3,1,2,271.1,Low Risk
+Painkiller,174,2.75,21,80,Summer,Cool & Dry,55.47,16.5,65.8,9,7,63.3,High Risk
+Antifungal,279,13.51,64,40,Spring,Refrigerated,489.66,29.5,65.6,6,7,20.7,Medium Risk
+Antihypertensive,326,9.77,333,22,Summer,Cool & Dry,22.2,28.5,51.2,3,3,33.4,Low Risk
+Antidiabetic,440,18.7,288,74,Winter,Room Temperature,130.14,39.9,49.9,3,7,23.5,Low Risk
+Antihypertensive,463,4.89,606,38,Monsoon,Room Temperature,297.84,36.8,65.5,6,8,94.7,Low Risk
+Antidiabetic,65,19.91,48,89,Spring,Room Temperature,119.12,29.7,41.4,1,8,3.3,Medium Risk
+Antifungal,238,10.31,538,55,Winter,Cool & Dry,210.28,15.4,32.9,0,9,23.1,Low Risk
+Antipyretic,109,6.28,699,10,Summer,Room Temperature,223.71,38.1,82.0,21,3,17.4,Low Risk
+Vitamin,93,7.28,588,58,Summer,Cool & Dry,385.63,31.1,64.2,3,7,12.8,Low Risk
+Painkiller,11,2.47,487,43,Summer,Refrigerated,330.65,19.3,43.8,14,0,4.5,Low Risk
+Antihypertensive,263,9.92,202,20,Spring,Refrigerated,62.43,41.3,49.1,15,8,26.5,Low Risk
+Painkiller,391,2.95,397,75,Summer,Room Temperature,449.04,19.9,86.3,8,2,132.5,Low Risk
+Antipyretic,378,18.64,111,56,Summer,Cool & Dry,165.31,20.0,34.4,8,4,20.3,Low Risk
+Antacid,63,2.0,709,88,Summer,Refrigerated,146.4,24.8,46.2,16,1,31.5,Low Risk
+Antihypertensive,432,4.91,93,68,Summer,Cool & Dry,183.63,27.9,58.7,15,0,88.0,Medium Risk
+Syrup,207,8.02,706,86,Spring,Cool & Dry,351.11,25.1,84.6,6,6,25.8,Low Risk
+Vitamin,161,2.06,717,23,Spring,Room Temperature,170.88,39.5,57.3,5,8,78.2,Low Risk
+Painkiller,481,18.47,345,38,Monsoon,Refrigerated,133.96,22.5,88.7,13,0,26.0,Low Risk
+Antifungal,359,5.76,267,85,Monsoon,Refrigerated,491.9,38.1,54.8,16,6,62.3,Low Risk
+Antibiotic,207,4.69,419,81,Summer,Room Temperature,205.55,30.2,70.0,20,0,44.1,Low Risk
+Antipyretic,178,0.8,705,82,Spring,Cool & Dry,405.0,35.7,54.3,23,2,222.5,Low Risk
+Supplement,272,6.01,621,13,Summer,Room Temperature,222.63,36.9,32.4,23,0,45.3,Low Risk
+Syrup,320,0.84,711,12,Summer,Room Temperature,44.42,15.9,64.5,4,1,381.0,Low Risk
+Antifungal,134,11.04,240,7,Winter,Room Temperature,363.48,31.5,83.7,9,3,12.1,Low Risk
+Antipyretic,459,2.57,101,73,Summer,Cool & Dry,82.57,27.9,31.3,9,0,178.6,High Risk
+Antibiotic,96,13.59,375,58,Winter,Refrigerated,211.61,15.5,70.7,11,8,7.1,Low Risk
+Antibiotic,356,14.51,449,75,Spring,Room Temperature,159.68,32.1,78.6,6,0,24.5,Low Risk
+Antacid,362,5.98,382,21,Monsoon,Cool & Dry,85.51,34.6,38.0,11,3,60.5,Low Risk
+Antifungal,188,3.69,574,10,Winter,Room Temperature,129.81,41.1,54.1,19,2,50.9,Low Risk
+Antihypertensive,454,3.55,593,23,Monsoon,Room Temperature,366.95,26.7,74.3,12,2,127.9,Low Risk
+Antipyretic,68,4.27,239,74,Summer,Refrigerated,130.75,32.6,44.5,10,6,15.9,Low Risk
+Supplement,75,2.55,130,89,Summer,Cool & Dry,130.31,25.9,49.3,23,3,29.4,Low Risk
+Antihypertensive,363,19.29,672,67,Summer,Cool & Dry,237.7,25.8,53.7,2,1,18.8,Low Risk
+Syrup,166,2.85,691,8,Winter,Room Temperature,94.4,20.8,86.1,14,2,58.2,Low Risk
+Antacid,70,12.64,256,74,Winter,Room Temperature,119.97,33.8,83.4,20,7,5.5,Low Risk
+Antipyretic,222,14.11,323,76,Winter,Cool & Dry,31.41,27.4,69.2,2,4,15.7,Low Risk
+Vitamin,36,9.7,183,67,Spring,Cool & Dry,367.72,41.8,86.1,9,2,3.7,Low Risk
+Antihypertensive,230,0.53,599,84,Monsoon,Cool & Dry,341.59,16.4,57.7,0,2,434.0,Medium Risk
+Supplement,139,6.65,584,36,Winter,Room Temperature,464.41,33.5,72.2,18,7,20.9,Low Risk
+Antibiotic,347,19.15,706,81,Spring,Refrigerated,301.85,26.9,50.6,15,0,18.1,Low Risk
+Vitamin,263,1.8,307,61,Monsoon,Cool & Dry,328.14,17.7,40.1,16,3,146.1,Low Risk
+Syrup,97,8.17,350,88,Summer,Room Temperature,364.67,39.4,32.7,16,4,11.9,Low Risk
+Syrup,152,5.88,511,28,Summer,Cool & Dry,163.43,31.0,60.8,19,5,25.9,Low Risk
+Antipyretic,402,11.64,271,16,Summer,Room Temperature,346.88,26.1,34.4,1,9,34.5,Low Risk
+Vitamin,330,2.61,334,65,Spring,Cool & Dry,339.42,20.8,40.9,22,4,126.4,Low Risk
+Antacid,346,12.11,213,76,Summer,Cool & Dry,447.9,16.7,50.8,17,6,28.6,Low Risk
+Antifungal,173,6.77,257,18,Monsoon,Refrigerated,173.85,22.8,30.9,18,3,25.6,Low Risk
+Antidiabetic,29,11.82,215,71,Winter,Cool & Dry,276.73,26.4,54.6,4,2,2.5,Low Risk
+Painkiller,387,5.44,58,14,Winter,Refrigerated,485.45,37.9,86.3,16,7,71.1,High Risk
+Vitamin,220,7.71,464,32,Monsoon,Cool & Dry,243.53,21.3,80.9,2,9,28.5,Low Risk
+Painkiller,269,6.84,152,62,Summer,Refrigerated,375.54,32.8,82.8,10,3,39.3,Low Risk
+Syrup,34,17.55,567,42,Summer,Cool & Dry,381.59,38.3,44.0,19,0,1.9,Low Risk
+Supplement,494,6.66,197,42,Winter,Refrigerated,402.95,40.3,47.3,19,3,74.2,Low Risk
+Painkiller,147,5.8,597,12,Spring,Cool & Dry,131.87,19.3,52.5,18,0,25.3,Low Risk
+Antidiabetic,241,14.24,670,61,Spring,Refrigerated,407.17,30.6,80.7,3,8,16.9,Low Risk
+Antipyretic,159,19.38,517,83,Monsoon,Refrigerated,200.65,26.2,45.9,14,1,8.2,Low Risk
+Syrup,475,14.09,316,72,Summer,Cool & Dry,200.0,15.2,55.8,13,8,33.7,Low Risk
+Supplement,51,3.45,109,83,Monsoon,Refrigerated,381.72,39.2,55.6,6,6,14.8,Low Risk
+Syrup,409,12.81,478,45,Spring,Refrigerated,289.11,40.8,56.4,1,9,31.9,Low Risk
+Antibiotic,170,3.37,643,70,Monsoon,Cool & Dry,105.13,33.8,66.3,2,1,50.4,Low Risk
+Syrup,148,4.5,563,8,Winter,Room Temperature,180.13,18.5,74.4,0,2,32.9,Low Risk
+Antidiabetic,169,6.02,565,58,Spring,Refrigerated,403.95,16.6,78.8,23,3,28.1,Low Risk
+Antidiabetic,417,4.11,618,45,Winter,Refrigerated,109.24,41.0,86.5,13,8,101.5,Low Risk
+Antifungal,323,19.22,646,19,Monsoon,Cool & Dry,115.83,32.1,86.3,8,1,16.8,Low Risk
+Antipyretic,344,0.89,515,67,Summer,Room Temperature,499.55,30.1,44.8,13,7,386.5,Medium Risk
+Vitamin,12,15.72,358,51,Winter,Refrigerated,376.82,17.3,42.1,22,6,0.8,Low Risk
+Antipyretic,227,11.67,37,53,Summer,Room Temperature,371.18,29.7,64.1,15,0,19.5,Medium Risk
+Antacid,181,14.39,556,24,Summer,Room Temperature,481.66,26.4,82.1,23,5,12.6,Low Risk
+Vitamin,417,18.69,689,73,Summer,Room Temperature,233.59,29.0,59.9,5,9,22.3,Low Risk
+Antihypertensive,414,5.25,664,58,Monsoon,Cool & Dry,39.53,19.3,85.1,17,7,78.9,Low Risk
+Supplement,297,16.55,629,15,Spring,Refrigerated,40.85,25.6,66.6,9,1,17.9,Low Risk
+Antibiotic,352,6.84,651,16,Spring,Cool & Dry,418.02,23.3,42.2,21,8,51.5,Low Risk
+Antidiabetic,277,1.49,196,26,Summer,Refrigerated,14.56,40.3,83.5,6,9,185.9,Medium Risk
+Antipyretic,28,1.44,121,88,Monsoon,Cool & Dry,291.57,27.2,87.9,12,3,19.4,Low Risk
+Painkiller,110,12.83,129,37,Summer,Refrigerated,152.29,37.1,79.1,8,9,8.6,Low Risk
+Antihypertensive,187,17.04,19,33,Spring,Cool & Dry,126.2,40.0,62.5,7,7,11.0,High Risk
+Antibiotic,373,5.68,218,67,Winter,Refrigerated,380.59,19.6,57.3,3,2,65.7,Low Risk
+Painkiller,210,4.58,726,83,Monsoon,Cool & Dry,207.89,37.6,61.6,14,5,45.9,Low Risk
+Antibiotic,269,16.86,667,64,Summer,Cool & Dry,407.84,23.6,51.6,4,9,16.0,Low Risk
+Antibiotic,237,11.88,551,72,Monsoon,Refrigerated,462.08,25.4,55.4,12,5,19.9,Low Risk
+Syrup,438,11.38,708,23,Spring,Room Temperature,349.42,21.9,38.7,9,6,38.5,Low Risk
+Antibiotic,129,11.9,365,66,Summer,Refrigerated,214.4,16.4,82.8,4,7,10.8,Low Risk
+Painkiller,182,15.45,593,25,Monsoon,Cool & Dry,165.98,18.4,47.6,1,3,11.8,Low Risk
+Antacid,314,11.87,597,38,Monsoon,Cool & Dry,324.67,41.3,60.5,3,2,26.5,Low Risk
+Antipyretic,300,11.61,68,84,Winter,Room Temperature,171.82,27.9,30.0,23,5,25.8,Medium Risk
+Antibiotic,339,19.37,123,67,Monsoon,Room Temperature,389.41,35.3,70.5,14,8,17.5,Low Risk
+Antibiotic,374,2.18,628,9,Summer,Refrigerated,362.84,40.5,62.4,6,7,171.6,Low Risk
+Vitamin,402,6.98,537,34,Winter,Room Temperature,117.61,24.4,85.1,4,3,57.6,Low Risk
+Vitamin,265,18.97,41,30,Winter,Room Temperature,466.05,36.0,55.5,14,3,14.0,Medium Risk
+Antihypertensive,127,2.28,38,25,Spring,Cool & Dry,295.75,18.4,71.5,0,5,55.7,High Risk
+Syrup,334,14.63,538,54,Spring,Room Temperature,21.15,27.0,55.3,23,7,22.8,Low Risk
+Syrup,406,15.85,389,39,Monsoon,Refrigerated,151.83,32.6,59.5,19,1,25.6,Low Risk
+Antacid,198,16.21,212,11,Summer,Room Temperature,172.38,20.0,80.3,5,1,12.2,Low Risk
+Supplement,284,12.14,207,54,Spring,Room Temperature,131.71,30.3,62.1,2,3,23.4,Low Risk
+Antipyretic,109,2.35,230,21,Winter,Cool & Dry,75.82,39.0,48.4,12,8,46.4,Low Risk
+Antipyretic,374,10.36,109,34,Monsoon,Refrigerated,271.56,20.9,47.5,2,3,36.1,Low Risk
+Antibiotic,135,18.07,719,30,Summer,Cool & Dry,221.38,34.5,33.1,0,9,7.5,Low Risk
+Antacid,378,5.01,556,58,Monsoon,Refrigerated,291.83,23.1,48.9,9,4,75.4,Low Risk
+Antifungal,284,18.68,488,30,Winter,Refrigerated,468.1,32.7,36.6,5,6,15.2,Low Risk
+Antidiabetic,463,12.81,611,41,Spring,Refrigerated,193.39,32.8,85.3,21,3,36.1,Low Risk
+Antifungal,65,16.27,170,31,Summer,Room Temperature,282.55,22.4,61.8,17,0,4.0,Low Risk
+Antidiabetic,247,9.13,192,68,Monsoon,Room Temperature,368.06,24.9,40.3,20,5,27.1,Low Risk
+Syrup,362,8.62,396,29,Winter,Room Temperature,311.85,29.0,67.2,12,7,42.0,Low Risk
+Syrup,122,17.32,200,86,Winter,Refrigerated,307.73,19.5,53.2,12,8,7.0,Low Risk
+Syrup,440,1.27,223,55,Spring,Refrigerated,179.06,24.9,63.6,6,4,346.5,High Risk
+Antifungal,356,0.82,384,57,Spring,Refrigerated,421.78,30.4,84.3,5,2,434.1,Medium Risk
+Antibiotic,110,3.95,658,74,Spring,Cool & Dry,79.79,31.4,47.8,9,1,27.8,Low Risk
+Antifungal,43,14.82,10,14,Monsoon,Cool & Dry,334.8,33.7,48.0,21,2,2.9,High Risk
+Syrup,147,13.15,568,78,Summer,Cool & Dry,437.37,32.6,65.2,9,4,11.2,Low Risk
+Antidiabetic,409,14.61,153,85,Monsoon,Cool & Dry,158.22,38.7,47.3,6,0,28.0,Low Risk
+Antifungal,453,13.3,378,71,Monsoon,Cool & Dry,58.24,23.6,47.1,11,9,34.1,Low Risk
+Antipyretic,201,17.36,174,54,Spring,Refrigerated,256.07,23.6,58.9,21,3,11.6,Low Risk
+Syrup,231,16.39,453,65,Spring,Room Temperature,62.62,24.2,37.2,12,7,14.1,Low Risk
+Antihypertensive,324,4.2,568,56,Winter,Room Temperature,6.75,38.1,36.3,13,7,77.1,Low Risk
+Supplement,487,15.33,693,36,Monsoon,Room Temperature,57.82,25.8,31.1,3,4,31.8,Low Risk
+Antihypertensive,223,15.75,542,26,Monsoon,Refrigerated,294.38,21.9,35.6,2,2,14.2,Low Risk
+Syrup,288,1.78,486,20,Monsoon,Room Temperature,187.42,29.2,73.5,5,0,161.8,Low Risk
+Syrup,116,18.21,246,56,Spring,Cool & Dry,9.99,39.8,33.9,16,7,6.4,Low Risk
+Supplement,225,17.04,261,74,Winter,Cool & Dry,346.49,17.1,80.5,16,4,13.2,Low Risk
+Antibiotic,323,18.61,91,19,Spring,Cool & Dry,435.5,37.1,45.4,11,7,17.4,Low Risk
+Antacid,421,13.16,26,89,Summer,Cool & Dry,439.35,39.1,40.9,6,2,32.0,High Risk
+Supplement,351,18.01,523,44,Spring,Refrigerated,249.32,38.5,88.3,10,4,19.5,Low Risk
+Antidiabetic,155,13.59,148,19,Monsoon,Cool & Dry,445.97,19.7,30.5,9,3,11.4,Low Risk
+Syrup,274,8.35,113,50,Spring,Refrigerated,297.87,29.8,62.4,19,2,32.8,Low Risk
+Syrup,123,12.73,28,34,Summer,Cool & Dry,219.63,30.5,86.6,6,7,9.7,High Risk
+Antipyretic,248,19.23,141,17,Summer,Refrigerated,372.74,30.2,56.7,12,3,12.9,Low Risk
+Antifungal,282,9.21,47,41,Summer,Cool & Dry,235.82,16.0,33.7,12,2,30.6,Medium Risk
+Syrup,79,12.17,590,13,Spring,Room Temperature,76.82,40.3,59.2,19,5,6.5,Low Risk
+Antidiabetic,448,2.84,507,87,Spring,Cool & Dry,362.32,20.3,31.8,1,7,157.7,Low Risk
+Painkiller,229,15.36,362,32,Winter,Refrigerated,37.18,20.5,51.2,11,5,14.9,Low Risk
+Supplement,397,14.03,23,31,Spring,Room Temperature,155.38,39.7,49.1,8,6,28.3,High Risk
+Antihypertensive,312,18.21,610,73,Spring,Refrigerated,456.06,30.6,34.0,10,1,17.1,Low Risk
+Supplement,474,13.3,271,49,Summer,Refrigerated,323.56,38.4,87.1,4,5,35.6,Low Risk
+Supplement,285,13.92,600,32,Winter,Room Temperature,498.99,17.3,37.2,6,5,20.5,Low Risk
+Antifungal,282,8.94,438,8,Winter,Refrigerated,250.28,32.2,45.1,3,7,31.5,Low Risk
+Antibiotic,366,8.85,79,61,Summer,Cool & Dry,298.59,22.8,85.6,12,0,41.4,Medium Risk
+Vitamin,497,5.78,208,88,Monsoon,Room Temperature,306.3,32.2,83.9,7,6,86.0,Low Risk
+Antacid,28,19.08,387,53,Winter,Room Temperature,108.14,33.3,60.9,23,6,1.5,Low Risk
+Antifungal,446,13.34,389,64,Summer,Refrigerated,227.42,34.0,31.9,1,4,33.4,Low Risk
+Antihypertensive,463,6.62,244,81,Summer,Room Temperature,47.39,23.7,71.0,23,1,69.9,Low Risk
+Antifungal,115,14.29,374,67,Monsoon,Cool & Dry,179.8,36.0,56.3,9,0,8.0,Low Risk
+Antifungal,440,7.68,346,56,Summer,Room Temperature,374.63,30.0,50.7,18,6,57.3,Low Risk
+Painkiller,302,9.75,138,89,Summer,Refrigerated,249.82,27.7,75.3,0,6,31.0,Low Risk
+Painkiller,200,9.44,725,30,Monsoon,Cool & Dry,436.01,18.1,67.9,17,1,21.2,Low Risk
+Antibiotic,161,2.42,654,39,Monsoon,Room Temperature,492.31,38.4,34.4,19,2,66.5,Low Risk
+Antihypertensive,56,6.88,16,29,Monsoon,Refrigerated,75.59,31.1,72.2,9,8,8.1,High Risk
+Antacid,261,16.62,336,73,Summer,Refrigerated,327.34,21.3,78.1,3,4,15.7,Low Risk
+Syrup,400,1.26,530,77,Monsoon,Room Temperature,187.6,36.4,70.1,18,2,317.5,Low Risk
+Syrup,469,12.9,634,26,Spring,Cool & Dry,254.8,40.9,59.3,14,8,36.4,Low Risk
+Antacid,60,13.41,160,66,Monsoon,Room Temperature,302.01,37.9,73.4,12,9,4.5,Low Risk
+Antacid,276,9.88,213,86,Summer,Cool & Dry,446.18,35.1,62.1,21,2,27.9,Low Risk
+Antipyretic,227,19.81,118,77,Spring,Refrigerated,378.76,19.2,64.0,22,8,11.5,Low Risk
+Supplement,481,12.19,224,57,Winter,Room Temperature,329.95,29.7,81.3,23,9,39.5,Low Risk
+Supplement,151,5.57,512,36,Spring,Refrigerated,468.39,20.9,49.3,9,2,27.1,Low Risk
+Antifungal,238,4.47,66,58,Winter,Refrigerated,174.99,29.8,75.9,6,6,53.2,Medium Risk
+Antacid,63,3.85,371,83,Monsoon,Refrigerated,295.38,32.2,69.0,16,7,16.4,Low Risk
+Antipyretic,478,12.75,431,35,Monsoon,Refrigerated,194.08,34.8,63.9,23,7,37.5,Low Risk
+Antifungal,19,5.38,507,63,Spring,Refrigerated,335.27,41.6,64.2,10,5,3.5,Low Risk
+Antibiotic,106,15.43,282,40,Summer,Refrigerated,128.97,31.3,51.9,12,9,6.9,Low Risk
+Antidiabetic,225,18.08,79,71,Summer,Room Temperature,129.52,32.8,53.2,9,3,12.4,Medium Risk
+Antibiotic,420,15.65,51,69,Monsoon,Refrigerated,357.42,28.3,34.0,11,7,26.8,Medium Risk
+Antidiabetic,79,3.76,230,30,Winter,Cool & Dry,392.69,34.8,61.4,14,1,21.0,Low Risk
+Syrup,336,14.88,442,7,Summer,Cool & Dry,159.5,18.3,88.1,6,7,22.6,Low Risk
+Painkiller,59,10.56,12,79,Spring,Room Temperature,394.4,19.3,51.7,5,7,5.6,High Risk
+Antipyretic,46,7.54,219,80,Winter,Cool & Dry,28.46,30.3,58.8,15,2,6.1,Low Risk
+Vitamin,79,1.44,402,18,Monsoon,Room Temperature,396.64,30.9,59.4,21,0,54.9,Low Risk
+Antihypertensive,345,5.37,641,29,Monsoon,Refrigerated,84.39,39.3,47.5,6,4,64.2,Low Risk
+Antihypertensive,52,1.72,177,82,Winter,Room Temperature,219.46,41.4,57.3,3,9,30.2,Low Risk
+Antipyretic,325,17.23,496,73,Summer,Room Temperature,424.13,35.3,70.5,9,9,18.9,Low Risk
+Syrup,98,12.45,357,65,Monsoon,Refrigerated,470.36,22.1,51.7,19,3,7.9,Low Risk
+Vitamin,184,16.15,393,33,Winter,Refrigerated,309.81,17.9,65.1,21,0,11.4,Low Risk
+Antifungal,434,15.34,697,42,Winter,Refrigerated,454.3,21.6,86.0,6,4,28.3,Low Risk
+Antacid,17,18.45,236,16,Winter,Refrigerated,45.34,29.4,49.4,13,3,0.9,Low Risk
+Painkiller,84,4.8,392,42,Summer,Cool & Dry,385.2,22.1,39.9,7,8,17.5,Low Risk
+Vitamin,380,11.01,74,73,Spring,Cool & Dry,237.32,28.9,79.7,14,9,34.5,Medium Risk
+Antipyretic,213,2.95,604,16,Summer,Refrigerated,273.39,30.7,41.4,5,9,72.2,Low Risk
+Antibiotic,471,3.14,242,70,Spring,Refrigerated,23.96,32.2,66.7,8,4,150.0,Low Risk
+Antacid,338,18.96,695,44,Summer,Cool & Dry,385.85,36.3,56.6,11,6,17.8,Low Risk
+Antacid,138,9.98,286,79,Summer,Cool & Dry,34.81,25.1,70.2,1,6,13.8,Low Risk
+Antifungal,483,0.7,85,86,Monsoon,Refrigerated,346.03,37.5,62.9,0,4,690.0,High Risk
+Antifungal,385,0.87,667,60,Summer,Refrigerated,164.07,37.4,59.5,21,4,442.5,Low Risk
+Antacid,295,14.71,291,54,Monsoon,Cool & Dry,169.72,35.5,86.3,13,4,20.1,Low Risk
+Vitamin,228,11.88,400,46,Monsoon,Cool & Dry,354.16,29.8,81.5,19,8,19.2,Low Risk
+Painkiller,327,10.83,421,30,Monsoon,Cool & Dry,39.22,19.7,47.7,11,7,30.2,Low Risk
+Antipyretic,135,15.19,685,53,Spring,Cool & Dry,81.44,42.0,34.6,3,4,8.9,Low Risk
+Syrup,385,10.52,194,25,Winter,Refrigerated,305.58,21.9,71.3,1,2,36.6,Low Risk
+Supplement,110,19.63,336,56,Spring,Room Temperature,352.88,20.1,63.0,0,0,5.6,Low Risk
+Antibiotic,402,6.87,26,14,Winter,Cool & Dry,361.73,34.1,64.8,6,2,58.5,High Risk
+Antidiabetic,295,19.44,429,14,Summer,Room Temperature,451.58,25.6,42.4,21,4,15.2,Low Risk
+Supplement,81,15.09,627,55,Monsoon,Refrigerated,269.13,30.7,44.4,6,7,5.4,Low Risk
+Vitamin,67,7.89,620,60,Summer,Cool & Dry,184.4,36.4,56.8,5,1,8.5,Low Risk
+Antihypertensive,485,12.83,464,81,Summer,Room Temperature,134.92,27.0,52.0,8,0,37.8,Low Risk
+Antipyretic,334,13.36,259,64,Summer,Room Temperature,212.67,41.4,31.1,10,6,25.0,Low Risk
+Antihypertensive,208,9.38,110,35,Winter,Cool & Dry,91.48,23.7,87.1,3,5,22.2,Low Risk
+Antidiabetic,353,1.18,590,20,Monsoon,Cool & Dry,240.17,37.2,53.6,3,0,299.2,Low Risk
+Vitamin,257,8.35,418,61,Spring,Cool & Dry,247.2,33.4,85.0,18,6,30.8,Low Risk
+Antihypertensive,151,11.58,335,14,Winter,Refrigerated,82.18,20.2,64.3,7,1,13.0,Low Risk
+Antifungal,190,8.96,275,66,Spring,Cool & Dry,14.53,27.2,65.8,3,0,21.2,Low Risk
+Antibiotic,306,4.76,230,71,Winter,Cool & Dry,379.18,22.2,35.1,23,7,64.3,Low Risk
+Vitamin,23,8.06,721,71,Monsoon,Cool & Dry,198.96,39.3,45.8,11,7,2.9,Low Risk
+Antipyretic,209,15.14,238,86,Summer,Room Temperature,197.74,25.1,73.4,20,2,13.8,Low Risk
+Supplement,242,5.74,214,43,Winter,Cool & Dry,176.32,26.9,30.5,18,4,42.2,Low Risk
+Antihypertensive,251,9.5,729,23,Winter,Cool & Dry,484.5,15.9,75.7,12,1,26.4,Low Risk
+Painkiller,45,7.71,717,22,Spring,Refrigerated,476.57,26.9,48.6,9,0,5.8,Low Risk
+Syrup,424,0.6,605,22,Spring,Cool & Dry,33.07,36.6,41.2,0,3,706.7,Medium Risk
+Antidiabetic,325,14.9,699,26,Spring,Room Temperature,286.73,19.2,81.0,1,5,21.8,Low Risk
+Antidiabetic,95,3.03,53,80,Spring,Cool & Dry,82.17,41.5,47.6,22,1,31.4,Medium Risk
+Syrup,403,0.58,178,67,Winter,Refrigerated,433.06,41.9,69.2,23,0,694.8,High Risk
+Antipyretic,257,5.87,405,44,Winter,Cool & Dry,27.02,30.2,69.4,7,9,43.8,Low Risk
+Antihypertensive,433,0.99,381,9,Spring,Room Temperature,447.05,15.7,74.7,7,5,437.4,Medium Risk
+Syrup,161,4.0,377,13,Spring,Refrigerated,130.63,38.9,87.5,10,1,40.2,Low Risk
+Vitamin,163,10.36,71,48,Monsoon,Refrigerated,399.35,30.0,72.6,8,2,15.7,Medium Risk
+Syrup,267,13.28,533,65,Spring,Refrigerated,145.61,27.6,68.3,23,8,20.1,Low Risk
+Supplement,79,18.01,364,47,Monsoon,Cool & Dry,41.41,25.3,67.6,2,7,4.4,Low Risk
+Antifungal,19,12.5,158,16,Summer,Refrigerated,287.38,40.7,46.6,7,5,1.5,Low Risk
+Antihypertensive,386,1.09,353,79,Winter,Refrigerated,442.5,32.1,81.1,23,5,354.1,Medium Risk
+Antidiabetic,260,16.56,333,20,Winter,Cool & Dry,214.6,27.9,45.7,17,0,15.7,Low Risk
+Antipyretic,354,12.03,119,63,Spring,Refrigerated,230.41,30.8,72.0,20,1,29.4,Low Risk
+Antibiotic,183,4.43,164,85,Monsoon,Cool & Dry,134.65,33.3,68.3,18,6,41.3,Low Risk
+Vitamin,137,2.84,77,72,Monsoon,Room Temperature,133.32,41.3,71.6,11,0,48.2,Medium Risk
+Antipyretic,417,13.26,418,21,Summer,Room Temperature,71.01,22.7,85.3,23,8,31.4,Low Risk
+Antidiabetic,184,9.92,532,32,Spring,Cool & Dry,88.42,34.5,88.2,19,8,18.5,Low Risk
+Painkiller,343,1.72,547,14,Summer,Refrigerated,324.28,29.6,42.4,21,9,199.4,Low Risk
+Supplement,58,4.34,269,69,Winter,Refrigerated,450.43,32.2,44.7,12,6,13.4,Low Risk
+Antibiotic,436,10.05,687,57,Winter,Room Temperature,127.57,29.9,79.3,1,2,43.4,Low Risk
+Antihypertensive,380,7.42,78,38,Spring,Cool & Dry,474.41,23.4,72.7,19,8,51.2,Medium Risk
+Painkiller,171,2.45,473,69,Summer,Cool & Dry,151.87,22.5,41.8,13,0,69.8,Low Risk
+Antidiabetic,120,8.14,670,83,Winter,Room Temperature,410.66,39.0,85.2,1,3,14.7,Low Risk
+Painkiller,365,16.19,444,22,Monsoon,Cool & Dry,284.08,32.5,36.1,10,0,22.5,Low Risk
+Antibiotic,303,12.57,197,30,Summer,Refrigerated,206.53,20.1,82.9,11,4,24.1,Low Risk
+Vitamin,120,4.28,163,18,Summer,Room Temperature,45.76,27.4,70.3,10,6,28.0,Low Risk
+Vitamin,61,10.6,388,9,Winter,Room Temperature,455.21,40.5,81.7,18,7,5.8,Low Risk
+Antipyretic,176,4.57,209,66,Monsoon,Cool & Dry,490.88,37.0,42.6,4,6,38.5,Low Risk
+Antidiabetic,350,3.37,78,21,Spring,Cool & Dry,10.73,27.4,63.1,2,3,103.9,High Risk
+Vitamin,186,8.81,106,78,Monsoon,Refrigerated,411.43,26.2,59.9,5,3,21.1,Low Risk
+Antifungal,341,0.62,344,63,Summer,Room Temperature,313.17,37.2,79.4,15,6,550.0,High Risk
+Antifungal,156,15.78,569,19,Summer,Refrigerated,238.3,33.0,47.3,7,3,9.9,Low Risk
+Antipyretic,385,6.48,437,70,Monsoon,Room Temperature,400.54,39.1,68.8,9,6,59.4,Low Risk
+Antacid,441,16.06,542,39,Monsoon,Room Temperature,268.04,26.5,41.3,0,3,27.5,Low Risk
+Painkiller,148,5.03,690,84,Spring,Cool & Dry,73.53,22.6,67.7,14,7,29.4,Low Risk
+Antacid,298,4.83,80,73,Winter,Cool & Dry,243.84,33.5,73.5,1,7,61.7,Medium Risk
+Antifungal,322,7.21,187,64,Monsoon,Refrigerated,70.41,18.8,74.6,1,5,44.7,Low Risk
+Antihypertensive,396,5.63,539,23,Spring,Refrigerated,325.55,36.4,62.7,13,9,70.3,Low Risk
+Syrup,273,13.6,264,37,Winter,Refrigerated,359.6,23.7,84.4,14,6,20.1,Low Risk
+Antihypertensive,289,16.16,181,31,Spring,Refrigerated,262.66,34.4,34.3,15,4,17.9,Low Risk
+Syrup,21,11.36,276,8,Winter,Room Temperature,301.56,24.2,73.6,1,4,1.8,Low Risk
+Antifungal,215,3.67,238,15,Spring,Cool & Dry,482.89,38.3,59.0,15,4,58.6,Low Risk
+Antipyretic,192,14.33,544,82,Winter,Room Temperature,351.61,18.4,38.2,16,3,13.4,Low Risk
+Antifungal,222,16.85,523,11,Summer,Refrigerated,283.64,30.3,73.6,21,1,13.2,Low Risk
+Antacid,259,19.18,115,58,Spring,Cool & Dry,16.13,29.7,81.7,0,3,13.5,Low Risk
+Vitamin,26,16.5,651,52,Spring,Room Temperature,302.92,38.6,80.5,13,2,1.6,Low Risk
+Antidiabetic,167,17.3,681,22,Monsoon,Refrigerated,142.52,15.2,79.3,12,8,9.7,Low Risk
+Supplement,422,18.93,726,57,Summer,Refrigerated,497.8,29.1,33.3,2,1,22.3,Low Risk
+Antidiabetic,135,12.79,605,60,Monsoon,Room Temperature,499.69,16.7,57.3,15,0,10.6,Low Risk
+Antidiabetic,469,17.57,209,8,Spring,Cool & Dry,409.85,25.4,52.9,17,6,26.7,Low Risk
+Antacid,222,6.69,297,84,Spring,Room Temperature,203.12,38.0,62.8,1,4,33.2,Low Risk
+Antacid,389,12.46,166,48,Monsoon,Refrigerated,251.08,40.9,78.5,8,5,31.2,Low Risk
+Vitamin,91,14.38,292,59,Monsoon,Room Temperature,100.13,26.3,81.9,1,0,6.3,Low Risk
+Antibiotic,25,3.78,345,81,Spring,Room Temperature,28.57,22.1,55.9,10,6,6.6,Low Risk
+Supplement,336,16.9,525,16,Monsoon,Room Temperature,262.12,15.9,56.8,1,2,19.9,Low Risk
+Painkiller,297,9.43,200,75,Spring,Refrigerated,286.05,35.1,69.0,12,2,31.5,Low Risk
+Antacid,299,6.64,84,84,Summer,Room Temperature,414.05,32.5,42.1,20,1,45.0,Medium Risk
+Antacid,479,17.75,280,25,Winter,Refrigerated,69.71,39.3,49.0,9,7,27.0,Low Risk
+Painkiller,171,15.15,341,27,Spring,Cool & Dry,479.43,19.0,59.6,16,8,11.3,Low Risk
+Syrup,416,13.86,28,68,Spring,Cool & Dry,233.18,40.0,51.8,4,4,30.0,High Risk
+Vitamin,16,9.16,187,36,Spring,Cool & Dry,218.23,31.7,40.0,21,8,1.7,Low Risk
+Antibiotic,195,17.61,48,88,Spring,Refrigerated,100.04,23.4,72.0,17,4,11.1,Medium Risk
+Syrup,77,7.42,400,48,Monsoon,Room Temperature,172.84,16.2,47.2,15,0,10.4,Low Risk
+Antidiabetic,404,16.64,608,7,Monsoon,Refrigerated,213.32,17.0,85.6,12,6,24.3,Low Risk
+Antifungal,148,6.28,71,66,Summer,Room Temperature,474.23,17.7,58.9,3,1,23.6,Medium Risk
+Painkiller,108,6.81,586,35,Monsoon,Room Temperature,148.98,27.9,37.8,2,8,15.9,Low Risk
+Antihypertensive,388,11.57,454,82,Spring,Cool & Dry,373.45,41.1,83.0,10,7,33.5,Low Risk
+Vitamin,240,11.24,664,55,Summer,Refrigerated,380.73,20.4,66.9,22,3,21.4,Low Risk
+Vitamin,240,14.97,11,86,Summer,Refrigerated,335.26,27.9,44.0,18,2,16.0,High Risk
+Syrup,345,11.83,491,7,Spring,Cool & Dry,376.13,32.3,76.9,3,7,29.2,Low Risk
+Syrup,78,8.31,279,54,Summer,Refrigerated,228.75,22.2,71.8,23,1,9.4,Low Risk
+Syrup,343,1.2,295,40,Summer,Refrigerated,157.18,17.7,83.2,1,8,285.8,Medium Risk
+Syrup,145,13.32,292,39,Monsoon,Cool & Dry,103.46,22.5,44.6,2,0,10.9,Low Risk
+Antipyretic,123,7.48,35,36,Summer,Cool & Dry,407.39,22.7,57.9,22,9,16.4,Medium Risk
+Antidiabetic,346,14.28,164,11,Winter,Refrigerated,145.91,21.1,77.5,8,5,24.2,Low Risk
+Antidiabetic,105,6.42,110,78,Summer,Cool & Dry,242.34,37.5,77.8,3,5,16.4,Low Risk
+Antacid,156,5.19,94,25,Spring,Room Temperature,363.65,38.8,89.0,14,8,30.1,Low Risk
+Supplement,325,19.03,135,34,Monsoon,Refrigerated,188.22,20.6,60.6,22,6,17.1,Low Risk
+Antifungal,453,13.07,493,25,Spring,Cool & Dry,267.48,15.5,35.2,15,8,34.7,Low Risk
+Antidiabetic,329,1.11,178,45,Monsoon,Room Temperature,357.5,29.5,59.4,14,5,296.4,High Risk
+Antihypertensive,413,16.13,557,14,Summer,Refrigerated,332.2,27.2,44.5,5,5,25.6,Low Risk
+Syrup,341,5.78,264,58,Spring,Cool & Dry,33.99,18.1,62.2,13,6,59.0,Low Risk
+Supplement,278,18.33,546,50,Summer,Cool & Dry,176.48,29.9,50.4,6,2,15.2,Low Risk
+Antipyretic,182,19.04,652,26,Winter,Cool & Dry,469.19,30.6,37.8,17,8,9.6,Low Risk
+Antacid,116,4.37,22,79,Spring,Cool & Dry,8.01,28.7,52.9,10,2,26.5,High Risk
+Antihypertensive,28,11.19,631,14,Summer,Cool & Dry,474.68,30.5,81.6,8,5,2.5,Low Risk
+Antihypertensive,182,8.66,641,53,Monsoon,Room Temperature,46.89,17.6,57.3,16,4,21.0,Low Risk
+Antipyretic,414,14.61,565,64,Spring,Cool & Dry,326.51,41.8,89.0,6,6,28.3,Low Risk
+Vitamin,163,7.39,585,38,Monsoon,Refrigerated,142.14,31.5,50.2,11,1,22.1,Low Risk
+Antidiabetic,317,2.77,75,86,Monsoon,Room Temperature,474.74,15.7,88.0,8,2,114.4,High Risk
+Antidiabetic,228,1.81,507,43,Spring,Room Temperature,481.96,40.5,70.9,16,0,126.0,Low Risk
+Painkiller,356,17.09,447,26,Monsoon,Cool & Dry,414.07,27.4,50.1,6,8,20.8,Low Risk
+Painkiller,169,10.53,280,57,Summer,Room Temperature,153.18,20.6,64.8,21,9,16.0,Low Risk
+Painkiller,456,7.24,450,71,Monsoon,Room Temperature,405.15,25.7,74.1,6,3,63.0,Low Risk
+Antifungal,464,4.84,91,15,Monsoon,Room Temperature,150.48,28.1,78.4,19,2,95.9,Medium Risk
+Syrup,44,1.66,108,58,Spring,Refrigerated,440.07,18.7,32.3,6,1,26.5,Low Risk
+Antibiotic,488,9.12,627,26,Spring,Room Temperature,125.08,39.7,89.3,10,5,53.5,Low Risk
+Antibiotic,131,1.61,680,62,Monsoon,Room Temperature,401.0,41.1,78.9,15,0,81.4,Low Risk
+Antihypertensive,167,5.56,553,62,Summer,Cool & Dry,68.86,39.9,78.3,5,5,30.0,Low Risk
+Antacid,445,4.33,706,74,Winter,Refrigerated,364.84,16.7,61.6,7,7,102.8,Low Risk
+Syrup,119,9.81,609,45,Monsoon,Room Temperature,40.61,26.6,89.6,9,8,12.1,Low Risk
+Supplement,16,18.86,408,83,Summer,Refrigerated,243.64,30.4,78.0,11,5,0.8,Low Risk
+Antihypertensive,154,19.43,566,56,Summer,Room Temperature,136.57,33.5,37.6,14,5,7.9,Low Risk
+Antidiabetic,178,7.04,569,49,Monsoon,Room Temperature,191.54,19.4,72.9,19,4,25.3,Low Risk
+Antipyretic,328,2.11,46,64,Spring,Cool & Dry,96.2,36.4,83.4,15,6,155.5,High Risk
+Antihypertensive,21,5.22,225,15,Monsoon,Room Temperature,439.3,25.8,40.9,13,9,4.0,Low Risk
+Syrup,304,0.63,182,32,Spring,Cool & Dry,51.87,26.5,73.3,9,9,482.5,High Risk
+Antidiabetic,332,11.32,176,60,Winter,Refrigerated,90.74,27.1,77.1,1,8,29.3,Low Risk
+Supplement,48,11.9,96,84,Monsoon,Room Temperature,106.61,22.2,68.0,10,2,4.0,Low Risk
+Antifungal,152,3.71,149,40,Monsoon,Cool & Dry,384.91,19.1,57.2,15,5,41.0,Low Risk
+Antibiotic,44,4.8,126,72,Monsoon,Refrigerated,178.25,36.7,58.5,20,0,9.2,Low Risk
+Antifungal,173,14.58,243,87,Spring,Refrigerated,351.85,24.7,64.2,7,7,11.9,Low Risk
+Antifungal,330,19.83,610,64,Summer,Refrigerated,217.51,39.6,87.1,22,4,16.6,Low Risk
+Painkiller,50,15.49,601,63,Winter,Cool & Dry,23.4,21.2,62.0,14,1,3.2,Low Risk
+Antidiabetic,252,8.87,403,22,Summer,Refrigerated,484.14,36.4,67.5,18,6,28.4,Low Risk
+Syrup,363,14.78,178,17,Winter,Refrigerated,111.53,23.4,49.8,6,0,24.6,Low Risk
+Antibiotic,296,10.61,220,87,Summer,Cool & Dry,375.55,29.4,39.7,17,0,27.9,Low Risk
+Vitamin,151,16.51,459,36,Spring,Room Temperature,130.02,21.6,81.9,6,8,9.1,Low Risk
+Painkiller,335,2.93,456,76,Monsoon,Cool & Dry,92.9,31.7,71.1,13,4,114.3,Low Risk
+Antifungal,499,17.15,522,80,Winter,Room Temperature,125.42,33.2,48.0,16,0,29.1,Low Risk
+Antidiabetic,118,8.92,658,62,Winter,Refrigerated,44.77,27.4,72.8,9,8,13.2,Low Risk
+Antibiotic,450,6.6,352,7,Monsoon,Refrigerated,284.35,22.6,48.0,6,6,68.2,Low Risk
+Vitamin,126,8.15,444,12,Monsoon,Room Temperature,343.09,37.2,57.2,15,2,15.5,Low Risk
+Supplement,322,18.3,550,39,Summer,Room Temperature,352.64,29.3,48.7,1,0,17.6,Low Risk
+Vitamin,133,4.22,168,18,Spring,Room Temperature,317.08,24.9,35.2,1,1,31.5,Low Risk
+Painkiller,30,12.14,224,61,Winter,Room Temperature,291.09,25.5,31.6,18,0,2.5,Low Risk
+Antipyretic,289,2.55,231,47,Monsoon,Refrigerated,263.33,19.8,74.8,5,9,113.3,Low Risk
+Antipyretic,255,8.88,377,26,Summer,Refrigerated,118.89,23.8,45.0,15,5,28.7,Low Risk
+Supplement,465,2.21,292,47,Summer,Cool & Dry,217.94,25.5,51.9,17,3,210.4,Medium Risk
+Antibiotic,69,5.07,219,32,Monsoon,Refrigerated,6.32,34.4,83.3,21,4,13.6,Low Risk
+Antibiotic,87,13.76,597,87,Spring,Refrigerated,176.36,36.9,75.4,4,9,6.3,Low Risk
+Antipyretic,472,10.38,719,10,Monsoon,Room Temperature,225.51,27.1,50.9,0,6,45.5,Low Risk
+Syrup,227,11.69,462,18,Summer,Refrigerated,296.21,15.3,77.1,17,0,19.4,Low Risk
+Supplement,107,9.07,512,39,Spring,Refrigerated,164.01,31.5,35.9,5,8,11.8,Low Risk
+Antacid,251,2.06,135,52,Winter,Refrigerated,340.79,28.5,68.4,13,5,121.8,Medium Risk
+Antibiotic,186,16.43,698,12,Spring,Refrigerated,102.11,20.3,62.5,17,6,11.3,Low Risk
+Antibiotic,271,9.59,624,7,Spring,Cool & Dry,312.49,20.4,82.0,22,5,28.3,Low Risk
+Syrup,446,11.75,73,83,Monsoon,Cool & Dry,335.27,16.0,40.7,1,5,38.0,Medium Risk
+Supplement,195,14.0,535,77,Summer,Refrigerated,479.99,37.9,68.7,3,3,13.9,Low Risk
+Antipyretic,241,14.22,112,44,Spring,Cool & Dry,139.18,41.7,35.7,21,1,16.9,Low Risk
+Painkiller,474,1.56,700,57,Monsoon,Room Temperature,156.97,41.7,57.3,21,4,303.8,Low Risk
+Antihypertensive,199,17.58,547,17,Winter,Refrigerated,346.37,25.6,61.2,9,7,11.3,Low Risk
+Antihypertensive,318,1.7,180,71,Monsoon,Room Temperature,433.27,39.3,44.5,10,5,187.1,Medium Risk
+Antipyretic,162,5.01,528,39,Monsoon,Room Temperature,233.39,32.5,87.7,23,7,32.3,Low Risk
+Antidiabetic,93,13.69,258,50,Monsoon,Room Temperature,205.02,38.1,38.3,14,9,6.8,Low Risk
+Vitamin,253,15.97,106,20,Winter,Room Temperature,229.12,15.9,83.8,8,9,15.8,Low Risk
+Syrup,360,8.97,473,23,Monsoon,Room Temperature,75.65,37.2,85.2,5,9,40.1,Low Risk
+Antibiotic,211,10.95,95,76,Spring,Cool & Dry,41.16,23.2,64.2,17,6,19.3,Low Risk
+Antibiotic,121,6.68,113,15,Spring,Cool & Dry,242.91,25.0,37.5,10,0,18.1,Low Risk
+Antipyretic,62,8.44,360,28,Monsoon,Room Temperature,38.62,22.1,82.2,6,8,7.3,Low Risk
+Antihypertensive,287,5.37,628,60,Spring,Cool & Dry,349.54,26.7,79.0,4,2,53.4,Low Risk
+Antibiotic,307,13.57,238,8,Winter,Refrigerated,443.13,30.4,47.5,12,5,22.6,Low Risk
+Antipyretic,241,16.54,126,47,Monsoon,Refrigerated,263.74,41.2,44.8,11,8,14.6,Low Risk
+Antacid,324,5.33,170,22,Spring,Room Temperature,202.7,23.2,65.6,21,3,60.8,Low Risk
+Antidiabetic,46,8.49,225,63,Winter,Refrigerated,100.72,26.3,46.3,5,0,5.4,Low Risk
+Antifungal,156,5.56,223,53,Winter,Room Temperature,237.77,24.7,63.3,21,3,28.1,Low Risk
+Supplement,152,4.58,260,17,Spring,Refrigerated,365.24,20.7,38.8,22,1,33.2,Low Risk
+Antacid,29,18.1,309,80,Winter,Refrigerated,351.28,21.8,55.7,18,0,1.6,Low Risk
+Syrup,21,6.1,94,62,Winter,Room Temperature,216.09,25.2,66.3,2,9,3.4,Low Risk
+Antifungal,394,5.89,327,81,Winter,Cool & Dry,279.57,25.8,86.1,7,7,66.9,Low Risk
+Antacid,271,15.37,78,54,Monsoon,Cool & Dry,423.77,37.4,75.8,18,6,17.6,Medium Risk
+Antibiotic,64,3.9,512,71,Winter,Room Temperature,336.75,40.3,47.1,6,1,16.4,Low Risk
+Antidiabetic,64,8.09,452,84,Monsoon,Refrigerated,116.31,28.6,50.5,21,8,7.9,Low Risk
+Supplement,353,5.73,60,33,Summer,Refrigerated,309.49,15.6,54.1,7,4,61.6,Medium Risk
+Antipyretic,173,19.55,55,25,Summer,Room Temperature,125.29,33.7,57.3,1,8,8.8,Medium Risk
+Antibiotic,495,4.87,420,25,Monsoon,Refrigerated,129.19,22.8,86.2,4,6,101.6,Low Risk
+Antidiabetic,459,7.46,667,87,Spring,Cool & Dry,305.4,18.2,52.2,17,1,61.5,Low Risk
+Painkiller,48,8.29,131,78,Spring,Refrigerated,139.62,19.2,51.8,19,1,5.8,Low Risk
+Antidiabetic,498,11.24,116,57,Monsoon,Room Temperature,185.45,21.4,86.0,16,3,44.3,Low Risk
+Antihypertensive,471,8.86,450,63,Spring,Cool & Dry,49.36,39.2,52.5,5,4,53.2,Low Risk
+Antifungal,428,1.36,448,72,Summer,Cool & Dry,411.49,21.1,69.4,0,1,314.7,Medium Risk
+Painkiller,477,1.16,375,17,Spring,Refrigerated,327.49,17.9,40.2,16,2,411.2,Medium Risk
+Antifungal,176,2.35,403,16,Winter,Room Temperature,199.65,36.6,30.7,1,4,74.9,Low Risk
+Painkiller,247,7.66,101,67,Summer,Cool & Dry,154.86,26.5,49.9,13,5,32.2,Low Risk
+Antacid,319,9.88,515,35,Spring,Cool & Dry,146.0,40.2,55.3,7,2,32.3,Low Risk
+Vitamin,351,13.14,83,7,Winter,Refrigerated,65.27,40.4,75.3,22,5,26.7,Medium Risk
+Antipyretic,463,2.16,89,13,Winter,Room Temperature,14.19,25.3,53.4,17,0,214.4,High Risk
+Antifungal,317,14.72,25,31,Summer,Refrigerated,47.45,41.1,72.5,20,5,21.5,High Risk
+Vitamin,164,16.23,447,89,Spring,Room Temperature,365.53,39.1,54.3,3,3,10.1,Low Risk
+Syrup,203,13.99,287,88,Monsoon,Refrigerated,417.53,26.2,75.0,15,4,14.5,Low Risk
+Antidiabetic,96,2.48,139,13,Summer,Room Temperature,470.45,27.5,31.2,2,3,38.7,Low Risk
+Vitamin,160,6.16,606,17,Spring,Refrigerated,159.04,36.2,81.8,2,9,26.0,Low Risk
+Antidiabetic,431,10.87,305,68,Monsoon,Cool & Dry,187.29,33.7,36.7,10,9,39.7,Low Risk
+Supplement,492,18.43,372,50,Summer,Room Temperature,374.77,35.3,34.3,22,8,26.7,Low Risk
+Vitamin,386,9.57,82,41,Summer,Room Temperature,442.07,19.8,55.4,9,3,40.3,Medium Risk
+Antihypertensive,435,16.83,582,87,Monsoon,Refrigerated,134.44,18.0,65.6,2,3,25.8,Low Risk
+Antibiotic,139,4.13,449,43,Monsoon,Refrigerated,406.18,25.9,70.4,9,8,33.7,Low Risk
+Painkiller,122,12.09,614,30,Spring,Cool & Dry,328.55,17.8,70.3,14,5,10.1,Low Risk
+Syrup,346,19.22,635,46,Spring,Cool & Dry,475.8,17.0,67.3,9,0,18.0,Low Risk
+Painkiller,41,11.33,511,52,Spring,Refrigerated,114.89,37.1,72.7,5,0,3.6,Low Risk
+Syrup,21,9.13,480,37,Spring,Refrigerated,39.67,38.0,85.6,0,6,2.3,Low Risk
+Syrup,230,12.7,505,52,Summer,Refrigerated,227.55,31.6,43.2,10,3,18.1,Low Risk
+Vitamin,219,11.75,261,20,Spring,Cool & Dry,153.9,25.3,59.2,10,5,18.6,Low Risk
+Vitamin,363,8.23,635,25,Summer,Cool & Dry,68.26,31.0,36.0,3,7,44.1,Low Risk
+Painkiller,459,19.84,208,73,Winter,Room Temperature,426.15,25.4,50.2,23,9,23.1,Low Risk
+Antifungal,88,8.39,83,45,Summer,Refrigerated,129.24,40.8,76.4,15,4,10.5,Medium Risk
+Antipyretic,337,11.05,273,81,Monsoon,Room Temperature,496.16,40.0,69.0,13,2,30.5,Low Risk
+Antihypertensive,354,1.51,522,32,Spring,Room Temperature,116.28,19.4,59.1,22,0,234.4,Low Risk
+Antipyretic,372,18.01,690,69,Spring,Cool & Dry,440.44,32.5,83.2,5,0,20.7,Low Risk
+Antipyretic,297,4.24,393,50,Summer,Cool & Dry,66.04,38.7,75.5,0,2,70.0,Low Risk
+Antihypertensive,47,16.8,565,63,Winter,Refrigerated,192.21,32.1,56.6,12,4,2.8,Low Risk
+Antacid,383,14.4,198,83,Spring,Cool & Dry,135.66,18.1,75.5,5,6,26.6,Low Risk
+Antidiabetic,240,15.74,494,32,Winter,Room Temperature,143.15,15.7,39.8,13,4,15.2,Low Risk
+Painkiller,125,14.97,195,11,Spring,Room Temperature,465.59,34.9,80.3,1,1,8.4,Low Risk
+Antidiabetic,375,13.54,648,19,Spring,Room Temperature,103.51,15.2,40.2,4,8,27.7,Low Risk
+Vitamin,106,8.43,39,14,Summer,Cool & Dry,102.16,25.8,85.4,6,3,12.6,Medium Risk
+Antihypertensive,30,14.82,399,55,Summer,Cool & Dry,46.9,23.5,41.2,19,2,2.0,Low Risk
+Antihypertensive,352,18.84,371,44,Winter,Cool & Dry,357.47,18.0,53.7,5,7,18.7,Low Risk
+Supplement,410,4.33,729,20,Monsoon,Room Temperature,391.2,31.1,68.9,12,6,94.7,Low Risk
+Syrup,485,12.58,56,59,Winter,Refrigerated,354.9,23.9,88.9,23,8,38.6,Medium Risk
+Antacid,112,9.62,268,82,Monsoon,Room Temperature,14.45,24.4,83.1,16,0,11.6,Low Risk
+Antifungal,417,5.19,406,53,Summer,Refrigerated,380.25,27.3,87.0,10,4,80.3,Low Risk
+Supplement,241,19.81,382,9,Summer,Refrigerated,221.56,29.6,66.9,2,4,12.2,Low Risk
+Antifungal,46,16.7,59,9,Monsoon,Refrigerated,34.66,25.8,82.8,0,9,2.8,Medium Risk
+Painkiller,369,12.15,163,53,Winter,Refrigerated,313.2,25.6,45.6,10,8,30.4,Low Risk
+Antifungal,344,7.45,545,60,Monsoon,Room Temperature,319.24,20.5,53.5,2,4,46.2,Low Risk
+Painkiller,200,2.77,627,55,Spring,Refrigerated,375.98,39.9,67.8,22,2,72.2,Low Risk
+Antidiabetic,245,16.61,139,52,Winter,Refrigerated,293.96,26.3,52.0,7,3,14.8,Low Risk
+Supplement,158,8.36,552,52,Summer,Cool & Dry,313.13,32.8,89.9,10,8,18.9,Low Risk
+Antibiotic,459,10.02,584,28,Winter,Cool & Dry,84.25,33.8,63.7,16,0,45.8,Low Risk
+Antibiotic,171,13.36,115,66,Summer,Room Temperature,308.34,34.4,86.7,17,4,12.8,Low Risk
+Vitamin,255,2.18,262,86,Summer,Refrigerated,420.01,38.9,89.2,10,6,117.0,Low Risk
+Antibiotic,28,13.59,239,79,Spring,Cool & Dry,152.17,35.2,41.5,14,2,2.1,Low Risk
+Antidiabetic,33,13.14,292,42,Summer,Refrigerated,428.79,30.4,39.9,11,4,2.5,Low Risk
+Antibiotic,367,19.01,530,59,Monsoon,Refrigerated,359.03,23.8,35.2,2,7,19.3,Low Risk
+Supplement,334,15.17,596,79,Spring,Refrigerated,109.22,37.5,58.9,9,6,22.0,Low Risk
+Painkiller,358,19.01,92,13,Winter,Room Temperature,53.57,27.6,47.4,8,1,18.8,Low Risk
+Painkiller,485,13.06,589,67,Summer,Refrigerated,112.64,29.4,88.8,14,3,37.1,Low Risk
+Antipyretic,22,16.64,618,46,Monsoon,Cool & Dry,296.62,19.7,65.6,18,6,1.3,Low Risk
+Antihypertensive,282,4.08,251,71,Monsoon,Room Temperature,470.77,33.2,66.1,21,2,69.1,Low Risk
+Syrup,156,19.59,67,29,Summer,Refrigerated,300.34,24.8,67.7,22,2,8.0,Medium Risk
+Antidiabetic,434,1.85,82,12,Summer,Refrigerated,225.33,40.3,63.2,12,9,234.6,High Risk
+Antacid,410,12.83,319,34,Monsoon,Room Temperature,16.77,26.3,56.6,21,0,32.0,Low Risk
+Painkiller,192,5.57,424,87,Monsoon,Room Temperature,417.97,25.2,33.9,3,2,34.5,Low Risk
+Vitamin,183,8.21,686,11,Spring,Cool & Dry,371.06,41.1,63.8,17,8,22.3,Low Risk
+Antihypertensive,173,4.07,564,21,Monsoon,Cool & Dry,324.2,17.2,82.1,10,2,42.5,Low Risk
+Vitamin,141,4.48,315,47,Spring,Cool & Dry,37.87,31.7,46.7,15,0,31.5,Low Risk
+Supplement,163,1.85,144,77,Monsoon,Refrigerated,313.45,23.3,70.8,10,5,88.1,Low Risk
+Antidiabetic,438,8.65,619,58,Spring,Refrigerated,216.44,21.5,68.3,16,0,50.6,Low Risk
+Antipyretic,465,19.86,35,71,Spring,Cool & Dry,419.96,17.7,47.3,22,5,23.4,Medium Risk
+Vitamin,99,6.14,430,76,Monsoon,Refrigerated,343.82,40.0,42.8,0,3,16.1,Low Risk
+Vitamin,167,14.76,526,63,Summer,Cool & Dry,10.89,20.6,49.8,12,3,11.3,Low Risk
+Supplement,352,19.33,701,51,Summer,Refrigerated,393.88,15.4,60.4,11,1,18.2,Low Risk
+Painkiller,478,12.89,588,78,Spring,Refrigerated,314.84,30.9,53.2,10,0,37.1,Low Risk
+Syrup,417,0.52,11,25,Spring,Cool & Dry,396.79,32.2,37.5,10,1,801.9,High Risk
+Antibiotic,274,3.41,712,8,Winter,Refrigerated,31.44,34.4,74.3,15,8,80.4,Low Risk
+Antacid,127,11.2,124,14,Spring,Cool & Dry,318.37,15.2,79.8,1,3,11.3,Low Risk
+Antacid,493,3.3,329,35,Spring,Cool & Dry,288.08,41.9,33.0,23,6,149.4,Low Risk
+Syrup,145,9.28,75,39,Winter,Refrigerated,441.36,41.6,77.7,18,7,15.6,Medium Risk
+Syrup,480,18.67,167,36,Summer,Refrigerated,53.36,15.8,34.1,16,0,25.7,Low Risk
+Antihypertensive,32,6.48,332,37,Summer,Refrigerated,409.14,23.4,73.6,14,0,4.9,Low Risk
+Painkiller,60,8.33,706,36,Monsoon,Cool & Dry,247.72,31.7,74.4,9,2,7.2,Low Risk
+Supplement,92,9.7,412,41,Summer,Refrigerated,434.91,18.8,70.0,18,1,9.5,Low Risk
+Antifungal,129,17.36,108,71,Winter,Refrigerated,331.39,26.0,88.0,22,2,7.4,Low Risk
+Antidiabetic,66,7.01,399,77,Winter,Refrigerated,170.59,35.4,57.5,0,8,9.4,Low Risk
+Antihypertensive,463,3.51,118,23,Monsoon,Room Temperature,461.99,15.3,45.0,20,9,131.9,Medium Risk
+Supplement,268,4.56,60,85,Winter,Room Temperature,293.63,23.6,87.8,15,0,58.8,Medium Risk
+Antibiotic,12,15.89,152,59,Summer,Room Temperature,313.46,20.7,70.2,10,3,0.8,Low Risk
+Antipyretic,323,4.74,696,87,Spring,Cool & Dry,170.69,22.4,42.8,18,5,68.1,Low Risk
+Vitamin,270,3.63,640,43,Spring,Cool & Dry,399.37,33.9,44.1,19,3,74.4,Low Risk
+Painkiller,390,15.26,398,60,Winter,Cool & Dry,354.58,32.0,36.2,8,5,25.6,Low Risk
+Vitamin,402,16.97,405,21,Spring,Cool & Dry,103.72,24.5,40.0,12,6,23.7,Low Risk
+Syrup,111,12.3,692,81,Spring,Refrigerated,348.73,34.0,68.0,9,8,9.0,Low Risk
+Antihypertensive,159,7.5,13,54,Monsoon,Room Temperature,10.47,41.4,81.4,9,5,21.2,High Risk
+Antifungal,245,1.75,521,62,Monsoon,Room Temperature,76.35,23.2,53.5,4,9,140.0,Low Risk
+Antipyretic,220,15.62,66,80,Monsoon,Room Temperature,461.73,32.1,50.8,13,1,14.1,Medium Risk
+Antihypertensive,472,3.63,255,55,Summer,Refrigerated,148.42,30.1,61.9,7,8,130.0,Low Risk
+Antacid,182,9.9,495,72,Spring,Cool & Dry,449.39,40.6,63.5,11,0,18.4,Low Risk
+Syrup,17,18.85,245,9,Winter,Room Temperature,242.37,16.6,30.2,3,3,0.9,Low Risk
+Vitamin,358,8.93,339,48,Summer,Room Temperature,258.67,26.7,46.3,8,1,40.1,Low Risk
+Antacid,25,4.6,624,65,Spring,Refrigerated,332.78,38.2,56.9,18,0,5.4,Low Risk
+Supplement,136,5.43,380,62,Monsoon,Refrigerated,249.28,37.2,89.3,6,3,25.0,Low Risk
+Antipyretic,192,0.77,675,60,Winter,Room Temperature,314.96,22.0,44.6,0,5,249.4,Low Risk
+Antacid,361,4.11,551,83,Summer,Room Temperature,375.33,39.3,54.2,3,4,87.8,Low Risk
+Syrup,124,5.31,559,77,Summer,Room Temperature,382.67,18.1,88.9,19,1,23.4,Low Risk
+Antidiabetic,311,3.83,210,10,Summer,Cool & Dry,484.78,22.7,69.1,18,4,81.2,Low Risk
+Antihypertensive,304,18.85,302,24,Winter,Room Temperature,251.87,16.6,38.4,11,8,16.1,Low Risk
+Supplement,210,16.74,450,54,Winter,Room Temperature,91.48,40.9,63.8,1,2,12.5,Low Risk
+Supplement,412,15.67,197,42,Monsoon,Cool & Dry,272.77,40.0,31.4,17,6,26.3,Low Risk
+Vitamin,205,17.33,303,28,Spring,Room Temperature,86.25,31.6,74.2,20,9,11.8,Low Risk
+Antipyretic,408,11.35,294,80,Monsoon,Room Temperature,183.92,19.4,68.4,10,0,35.9,Low Risk
+Antipyretic,117,11.32,56,67,Spring,Room Temperature,227.76,38.6,59.9,8,4,10.3,Medium Risk
+Antifungal,320,8.43,703,57,Summer,Refrigerated,227.06,34.7,59.3,17,4,38.0,Low Risk
+Antacid,31,3.77,429,87,Summer,Room Temperature,36.64,31.0,32.3,2,3,8.2,Low Risk
+Antacid,334,2.56,381,20,Spring,Cool & Dry,484.24,32.9,51.5,12,2,130.5,Low Risk
+Antidiabetic,292,1.47,28,78,Winter,Cool & Dry,97.64,23.4,70.4,5,7,198.6,High Risk
+Antacid,150,7.75,307,76,Monsoon,Cool & Dry,495.24,23.1,37.6,5,9,19.4,Low Risk
+Antibiotic,425,7.79,438,18,Spring,Refrigerated,28.04,23.9,78.3,11,2,54.6,Low Risk
+Supplement,279,12.68,321,17,Monsoon,Refrigerated,51.49,31.5,78.5,1,4,22.0,Low Risk
+Antacid,161,1.09,570,46,Spring,Refrigerated,336.32,25.5,53.1,5,7,147.7,Low Risk
+Antihypertensive,17,4.38,618,74,Winter,Cool & Dry,456.79,38.8,63.8,19,4,3.9,Low Risk
+Supplement,289,11.75,430,66,Monsoon,Cool & Dry,12.36,18.5,32.5,17,7,24.6,Low Risk
+Painkiller,197,13.55,43,73,Winter,Refrigerated,434.48,40.8,89.1,20,8,14.5,Medium Risk
+Antidiabetic,264,1.32,66,62,Monsoon,Refrigerated,93.35,27.7,55.8,21,7,200.0,High Risk
+Antifungal,167,10.27,563,49,Winter,Room Temperature,483.17,33.4,87.5,2,2,16.3,Low Risk
+Painkiller,231,8.17,543,84,Monsoon,Refrigerated,299.23,39.0,87.0,9,3,28.3,Low Risk
+Antibiotic,439,16.52,384,43,Spring,Refrigerated,356.46,30.7,63.1,19,0,26.6,Low Risk
+Antihypertensive,412,16.3,175,57,Spring,Cool & Dry,266.06,39.0,71.8,18,1,25.3,Low Risk
+Syrup,446,3.85,660,81,Spring,Refrigerated,225.5,41.5,64.9,13,0,115.8,Low Risk
+Antacid,332,16.92,285,8,Monsoon,Refrigerated,62.34,31.8,48.1,2,2,19.6,Low Risk
+Supplement,187,11.8,305,86,Monsoon,Room Temperature,371.1,29.2,42.0,21,4,15.8,Low Risk
+Syrup,495,19.29,586,79,Monsoon,Room Temperature,445.15,18.0,30.4,13,6,25.7,Low Risk
+Antacid,409,16.53,707,33,Winter,Room Temperature,88.11,30.3,75.1,7,1,24.7,Low Risk
+Syrup,126,9.94,235,52,Summer,Cool & Dry,341.67,35.9,54.9,4,7,12.7,Low Risk
+Supplement,14,9.74,356,65,Spring,Refrigerated,247.5,21.1,71.6,21,3,1.4,Low Risk
+Supplement,79,12.14,599,18,Winter,Room Temperature,186.06,17.3,77.6,19,9,6.5,Low Risk
+Antihypertensive,125,17.62,702,72,Summer,Cool & Dry,156.18,29.5,61.0,8,1,7.1,Low Risk
+Supplement,134,14.18,48,17,Monsoon,Refrigerated,465.91,20.2,51.4,18,8,9.4,Medium Risk
+Vitamin,492,10.61,126,18,Monsoon,Refrigerated,401.25,41.1,78.6,9,8,46.4,Low Risk
+Antibiotic,385,12.53,565,60,Spring,Refrigerated,194.48,38.0,35.0,16,2,30.7,Low Risk
+Antibiotic,235,18.97,274,23,Summer,Room Temperature,453.52,24.6,40.2,14,4,12.4,Low Risk
+Antacid,495,0.87,673,88,Spring,Refrigerated,197.75,18.1,83.3,11,1,569.0,Medium Risk
+Antifungal,222,1.61,589,77,Spring,Room Temperature,277.27,36.2,53.7,22,0,137.9,Low Risk
+Syrup,161,0.94,264,44,Spring,Room Temperature,406.5,33.8,78.4,6,4,171.3,Low Risk
+Antihypertensive,445,6.13,503,34,Summer,Room Temperature,130.02,21.4,32.7,10,8,72.6,Low Risk
+Painkiller,332,5.22,722,8,Summer,Cool & Dry,323.16,21.3,70.3,13,4,63.6,Low Risk
+Vitamin,198,13.71,213,17,Winter,Cool & Dry,90.91,30.9,60.1,20,7,14.4,Low Risk
+Supplement,36,4.38,392,83,Summer,Cool & Dry,224.21,37.8,34.5,20,3,8.2,Low Risk
+Antifungal,146,15.5,382,8,Winter,Refrigerated,151.88,36.4,84.5,23,3,9.4,Low Risk
+Antacid,456,11.84,422,88,Winter,Cool & Dry,40.22,27.2,61.2,11,6,38.5,Low Risk
+Syrup,373,2.52,225,8,Monsoon,Refrigerated,343.69,20.5,69.8,9,5,148.0,Low Risk
+Painkiller,379,16.05,628,87,Spring,Refrigerated,12.87,15.0,44.0,17,7,23.6,Low Risk
+Syrup,299,6.11,610,31,Summer,Refrigerated,290.64,39.0,52.5,5,4,48.9,Low Risk
+Antibiotic,200,14.4,494,25,Summer,Room Temperature,426.3,32.8,88.6,22,3,13.9,Low Risk
+Antidiabetic,445,9.92,505,19,Spring,Room Temperature,170.14,17.5,56.5,11,9,44.9,Low Risk
+Syrup,404,3.08,524,82,Monsoon,Cool & Dry,400.49,41.7,64.2,6,6,131.2,Low Risk
+Antidiabetic,78,1.6,50,36,Monsoon,Cool & Dry,6.77,39.0,83.6,19,5,48.8,Medium Risk
+Vitamin,240,17.87,115,63,Spring,Cool & Dry,441.45,27.6,87.5,16,9,13.4,Low Risk
+Antihypertensive,72,0.75,493,67,Spring,Room Temperature,215.98,28.3,62.6,1,6,96.0,Low Risk
+Antidiabetic,363,13.34,188,59,Winter,Cool & Dry,276.17,22.3,40.8,11,5,27.2,Low Risk
+Painkiller,189,5.59,105,37,Monsoon,Cool & Dry,459.17,31.6,81.8,21,1,33.8,Low Risk
+Antifungal,288,6.27,608,57,Summer,Refrigerated,151.99,40.7,51.4,23,4,45.9,Low Risk
+Supplement,29,9.3,60,31,Winter,Refrigerated,99.24,26.1,75.5,16,1,3.1,Medium Risk
+Painkiller,216,2.54,488,23,Summer,Room Temperature,45.52,17.4,71.8,10,7,85.0,Low Risk
+Supplement,372,11.65,290,21,Winter,Refrigerated,348.64,25.1,52.5,1,1,31.9,Low Risk
+Antacid,369,8.84,567,77,Summer,Cool & Dry,331.68,23.6,32.6,2,5,41.7,Low Risk
+Vitamin,331,12.4,613,39,Winter,Room Temperature,26.03,17.9,44.0,6,3,26.7,Low Risk
+Painkiller,125,6.58,727,22,Summer,Refrigerated,309.94,36.8,75.7,7,9,19.0,Low Risk
+Vitamin,84,17.65,88,57,Summer,Room Temperature,23.16,30.6,55.0,5,6,4.8,Medium Risk
+Antihypertensive,111,10.26,630,13,Monsoon,Room Temperature,389.32,31.0,74.7,23,1,10.8,Low Risk
+Antifungal,163,12.47,528,82,Spring,Cool & Dry,270.63,18.5,38.2,21,5,13.1,Low Risk
+Painkiller,459,13.52,620,48,Spring,Refrigerated,353.62,22.9,38.7,5,2,33.9,Low Risk
+Antipyretic,123,12.33,584,62,Summer,Room Temperature,286.08,30.6,37.3,14,8,10.0,Low Risk
+Vitamin,273,6.48,224,55,Spring,Refrigerated,180.24,20.7,41.0,12,6,42.1,Low Risk
+Syrup,290,18.56,191,49,Winter,Room Temperature,246.95,15.8,79.6,5,0,15.6,Low Risk
+Supplement,304,16.6,20,37,Monsoon,Cool & Dry,285.91,38.8,76.8,8,6,18.3,High Risk
+Antipyretic,182,7.49,250,30,Summer,Room Temperature,104.38,32.1,61.3,17,1,24.3,Low Risk
+Antihypertensive,172,16.82,533,44,Monsoon,Room Temperature,417.22,35.1,53.3,10,9,10.2,Low Risk
+Antibiotic,295,19.29,374,81,Summer,Room Temperature,39.77,29.7,58.7,21,0,15.3,Low Risk
+Antacid,432,1.81,60,45,Spring,Room Temperature,355.1,31.2,54.1,19,5,238.7,High Risk
+Supplement,126,7.92,603,28,Winter,Refrigerated,463.44,20.7,55.8,5,1,15.9,Low Risk
+Antacid,31,13.84,711,25,Summer,Cool & Dry,379.26,15.0,39.6,17,2,2.2,Low Risk
+Antacid,87,18.2,191,80,Winter,Cool & Dry,342.83,17.6,48.9,22,3,4.8,Low Risk
+Antifungal,57,1.89,567,50,Monsoon,Cool & Dry,457.33,15.4,73.0,4,1,30.2,Low Risk
+Antibiotic,479,15.21,67,28,Monsoon,Room Temperature,255.09,34.4,32.3,19,1,31.5,Medium Risk
+Antidiabetic,455,11.65,295,60,Spring,Refrigerated,65.74,33.2,84.0,23,0,39.1,Low Risk
+Antihypertensive,41,19.99,380,79,Summer,Refrigerated,20.85,38.8,64.9,3,3,2.1,Low Risk
+Antibiotic,310,11.67,175,73,Winter,Refrigerated,373.49,26.6,32.8,16,9,26.6,Low Risk
+Vitamin,337,11.54,287,43,Spring,Room Temperature,26.58,29.0,82.4,15,2,29.2,Low Risk
+Painkiller,310,3.29,134,79,Summer,Room Temperature,442.15,26.1,43.0,17,9,94.2,Low Risk
+Syrup,226,11.87,652,33,Monsoon,Refrigerated,66.63,40.8,87.1,5,8,19.0,Low Risk
+Antifungal,129,10.46,658,14,Spring,Room Temperature,429.0,30.7,57.7,2,7,12.3,Low Risk
+Painkiller,450,12.07,316,30,Spring,Cool & Dry,278.65,20.9,63.3,13,9,37.3,Low Risk
+Vitamin,242,0.94,201,50,Spring,Refrigerated,148.83,38.0,67.1,15,2,257.4,High Risk
+Antidiabetic,269,0.5,708,25,Monsoon,Refrigerated,446.07,26.8,57.5,19,2,538.0,Medium Risk
+Syrup,292,15.96,614,17,Spring,Cool & Dry,94.11,23.8,36.9,15,3,18.3,Low Risk
+Antibiotic,396,8.26,61,20,Monsoon,Cool & Dry,336.13,24.3,75.0,19,2,47.9,Medium Risk
+Antipyretic,225,9.02,170,34,Summer,Cool & Dry,263.95,34.5,49.8,2,1,24.9,Low Risk
+Antihypertensive,385,11.11,190,21,Winter,Room Temperature,72.63,38.5,67.2,22,6,34.7,Low Risk
+Antihypertensive,59,14.0,117,71,Monsoon,Room Temperature,266.63,16.4,82.9,7,0,4.2,Low Risk
+Antibiotic,52,5.92,361,28,Winter,Room Temperature,216.42,15.3,71.4,1,3,8.8,Low Risk
+Painkiller,260,15.12,534,30,Monsoon,Refrigerated,110.03,37.3,88.6,3,5,17.2,Low Risk
+Antihypertensive,447,12.86,112,32,Monsoon,Room Temperature,48.49,16.9,36.2,4,1,34.8,Low Risk
+Antibiotic,299,12.08,441,29,Summer,Cool & Dry,261.06,37.1,71.7,5,8,24.8,Low Risk
+Supplement,28,3.99,682,25,Spring,Room Temperature,102.42,40.3,86.3,10,6,7.0,Low Risk
+Antipyretic,76,10.86,97,47,Summer,Room Temperature,471.49,20.6,41.3,16,7,7.0,Low Risk
+Syrup,376,2.5,280,54,Summer,Cool & Dry,368.68,36.5,82.9,16,5,150.4,Low Risk
+Vitamin,17,6.94,320,80,Monsoon,Room Temperature,384.23,32.6,50.5,1,8,2.4,Low Risk
+Syrup,384,1.09,518,60,Spring,Cool & Dry,32.76,24.9,84.8,20,9,352.3,Low Risk
+Supplement,118,12.5,513,82,Monsoon,Cool & Dry,6.47,39.3,44.5,5,3,9.4,Low Risk
+Antibiotic,259,8.52,534,84,Spring,Room Temperature,319.63,30.4,31.2,15,8,30.4,Low Risk
+Antidiabetic,290,11.66,204,35,Monsoon,Room Temperature,483.64,22.4,65.0,18,5,24.9,Low Risk
+Painkiller,269,13.94,190,30,Summer,Refrigerated,350.01,34.0,83.4,18,3,19.3,Low Risk
+Vitamin,280,15.15,209,60,Summer,Refrigerated,20.38,21.7,84.3,9,5,18.5,Low Risk
+Antacid,34,15.34,440,38,Winter,Refrigerated,10.21,38.7,38.5,13,4,2.2,Low Risk
+Antifungal,58,13.21,307,20,Spring,Refrigerated,237.79,18.7,41.4,8,8,4.4,Low Risk
+Vitamin,197,5.21,672,69,Spring,Room Temperature,495.99,34.3,87.5,6,2,37.8,Low Risk
+Antacid,128,18.45,466,57,Summer,Cool & Dry,374.14,33.0,59.6,7,0,6.9,Low Risk
+Antipyretic,211,4.76,434,36,Monsoon,Cool & Dry,48.29,32.6,45.9,6,0,44.3,Low Risk
+Syrup,90,10.26,546,21,Monsoon,Cool & Dry,495.34,30.0,38.7,20,0,8.8,Low Risk
+Supplement,420,7.72,300,77,Winter,Room Temperature,425.58,34.2,50.9,10,8,54.4,Low Risk
+Antidiabetic,342,16.61,504,17,Winter,Cool & Dry,144.77,22.1,39.6,1,8,20.6,Low Risk
+Antibiotic,39,8.26,91,85,Monsoon,Room Temperature,161.95,18.4,31.3,4,0,4.7,Low Risk
+Painkiller,442,7.02,300,86,Winter,Refrigerated,126.08,18.9,51.4,15,4,63.0,Low Risk
+Antipyretic,153,5.93,645,72,Spring,Cool & Dry,181.41,17.7,37.6,7,0,25.8,Low Risk
+Antifungal,117,17.59,18,58,Winter,Room Temperature,479.49,27.3,55.1,12,9,6.7,High Risk
+Antidiabetic,391,15.32,495,78,Spring,Cool & Dry,318.7,36.3,62.4,11,3,25.5,Low Risk
+Antacid,66,1.29,644,81,Spring,Cool & Dry,24.12,21.1,39.5,21,2,51.2,Low Risk
+Vitamin,14,15.72,303,78,Summer,Room Temperature,132.54,23.7,80.4,4,7,0.9,Low Risk
+Vitamin,227,19.16,336,24,Monsoon,Refrigerated,345.01,38.1,33.7,3,9,11.8,Low Risk
+Syrup,398,7.7,139,7,Monsoon,Refrigerated,192.92,24.6,49.3,9,0,51.7,Low Risk
+Antidiabetic,429,1.63,21,77,Summer,Refrigerated,168.41,41.7,81.5,3,9,263.2,High Risk
+Syrup,352,6.07,185,62,Spring,Cool & Dry,143.24,23.3,37.3,8,4,58.0,Low Risk
+Syrup,188,18.8,644,29,Summer,Cool & Dry,24.02,37.8,47.5,18,2,10.0,Low Risk
+Syrup,76,4.21,237,16,Summer,Cool & Dry,15.48,30.8,67.7,5,8,18.1,Low Risk
+Antifungal,322,14.14,642,34,Summer,Cool & Dry,377.47,36.4,39.6,5,7,22.8,Low Risk
+Antidiabetic,241,1.52,44,88,Spring,Refrigerated,196.14,25.2,82.4,2,5,158.6,High Risk
+Syrup,438,15.94,666,79,Winter,Room Temperature,9.37,25.3,80.9,1,3,27.5,Low Risk
+Painkiller,470,9.93,140,80,Summer,Refrigerated,169.66,17.1,69.3,2,2,47.3,Low Risk
+Antibiotic,446,3.12,487,67,Winter,Refrigerated,225.9,22.5,56.7,22,2,142.9,Low Risk
+Antifungal,124,9.55,512,15,Spring,Cool & Dry,116.11,28.7,51.9,19,4,13.0,Low Risk
+Painkiller,322,2.16,714,21,Winter,Refrigerated,480.09,25.2,71.6,22,9,149.1,Low Risk
+Antibiotic,152,4.0,619,41,Monsoon,Room Temperature,14.14,28.9,85.2,5,4,38.0,Low Risk
+Vitamin,333,8.91,720,71,Winter,Refrigerated,318.74,30.5,46.9,18,8,37.4,Low Risk
+Antidiabetic,457,16.29,543,85,Summer,Refrigerated,180.86,30.0,51.9,1,1,28.1,Low Risk
+Antifungal,192,5.31,446,86,Summer,Refrigerated,281.44,37.9,84.0,21,4,36.2,Low Risk
+Vitamin,39,10.36,702,78,Summer,Cool & Dry,166.74,26.6,78.3,4,9,3.8,Low Risk
+Syrup,218,13.99,398,27,Monsoon,Cool & Dry,302.98,28.5,88.4,22,9,15.6,Low Risk
+Antihypertensive,201,15.57,411,35,Winter,Cool & Dry,109.26,27.6,48.1,20,6,12.9,Low Risk
+Antifungal,288,19.05,583,68,Monsoon,Room Temperature,499.67,30.0,45.0,23,1,15.1,Low Risk
+Antifungal,319,12.87,717,84,Monsoon,Refrigerated,109.59,26.6,50.6,6,7,24.8,Low Risk
+Painkiller,301,5.19,655,65,Monsoon,Room Temperature,377.86,18.9,72.4,5,0,58.0,Low Risk
+Antipyretic,81,18.58,275,67,Summer,Cool & Dry,132.16,17.7,46.9,2,0,4.4,Low Risk
+Vitamin,122,3.81,227,83,Spring,Room Temperature,299.09,34.1,43.2,3,9,32.0,Low Risk
+Antidiabetic,286,13.41,413,30,Monsoon,Room Temperature,339.35,20.6,31.2,6,0,21.3,Low Risk
+Antihypertensive,434,7.97,684,67,Monsoon,Room Temperature,150.21,18.1,61.9,12,6,54.5,Low Risk
+Vitamin,277,11.0,88,45,Spring,Cool & Dry,149.99,30.4,41.0,8,6,25.2,Medium Risk
+Vitamin,199,6.58,650,32,Winter,Refrigerated,377.71,15.9,32.7,21,2,30.2,Low Risk
+Painkiller,297,0.68,451,79,Spring,Cool & Dry,286.71,33.4,74.1,19,2,436.8,Medium Risk
+Antidiabetic,54,10.21,701,77,Spring,Cool & Dry,232.01,40.0,55.6,11,0,5.3,Low Risk
+Antipyretic,393,8.76,377,62,Winter,Cool & Dry,250.39,30.8,62.2,7,1,44.9,Low Risk
+Vitamin,78,7.68,468,18,Spring,Cool & Dry,366.47,38.7,89.2,3,1,10.2,Low Risk
+Antihypertensive,65,18.85,486,59,Spring,Refrigerated,205.28,15.0,30.8,4,5,3.4,Low Risk
+Antibiotic,238,15.47,388,35,Summer,Room Temperature,394.53,35.8,50.2,22,3,15.4,Low Risk
+Antibiotic,250,19.49,191,79,Summer,Refrigerated,491.62,41.8,65.0,13,5,12.8,Low Risk
+Vitamin,264,8.28,364,26,Winter,Cool & Dry,69.95,19.5,79.2,21,1,31.9,Low Risk
+Antacid,441,16.56,147,32,Summer,Room Temperature,34.56,16.4,80.6,21,9,26.6,Low Risk
+Antibiotic,389,6.43,461,51,Summer,Room Temperature,15.72,20.1,37.7,22,4,60.5,Low Risk
+Antibiotic,176,2.96,67,34,Summer,Refrigerated,238.74,26.5,31.3,9,8,59.5,Medium Risk
+Syrup,329,14.44,364,18,Winter,Cool & Dry,208.21,37.9,74.5,1,8,22.8,Low Risk
+Syrup,410,1.83,546,59,Spring,Room Temperature,370.55,20.6,32.6,3,3,224.0,Low Risk
+Antibiotic,53,18.6,84,28,Winter,Cool & Dry,475.05,37.6,53.9,23,6,2.8,Medium Risk
+Supplement,433,6.82,507,46,Winter,Refrigerated,482.35,40.2,70.2,11,4,63.5,Low Risk
+Painkiller,297,14.71,458,76,Spring,Room Temperature,227.24,30.1,57.6,11,3,20.2,Low Risk
+Antacid,261,16.86,189,55,Monsoon,Room Temperature,96.21,40.8,46.7,17,1,15.5,Low Risk
+Antibiotic,335,19.98,505,9,Winter,Refrigerated,462.69,21.8,63.6,12,5,16.8,Low Risk
+Antibiotic,371,15.85,569,18,Monsoon,Refrigerated,481.56,32.1,78.6,10,7,23.4,Low Risk
+Antidiabetic,156,8.41,298,43,Summer,Room Temperature,461.72,32.3,57.7,11,7,18.5,Low Risk
+Antacid,258,9.23,537,43,Summer,Cool & Dry,237.3,31.5,36.0,2,5,28.0,Low Risk
+Antipyretic,100,11.82,588,48,Winter,Refrigerated,162.57,18.0,36.7,12,4,8.5,Low Risk
+Antibiotic,70,18.0,481,51,Monsoon,Refrigerated,318.13,33.7,86.6,19,3,3.9,Low Risk
+Vitamin,10,4.1,288,51,Winter,Refrigerated,267.31,34.6,33.3,9,9,2.4,Low Risk
+Supplement,117,7.53,355,66,Winter,Refrigerated,369.66,33.3,62.6,9,9,15.5,Low Risk
+Antibiotic,145,18.02,245,7,Monsoon,Refrigerated,94.05,33.4,46.1,12,7,8.0,Low Risk
+Antacid,244,7.15,435,32,Winter,Cool & Dry,367.85,35.8,53.9,14,7,34.1,Low Risk
+Antihypertensive,197,19.58,690,31,Spring,Room Temperature,257.42,38.8,35.7,12,1,10.1,Low Risk
+Antipyretic,434,4.04,534,52,Spring,Refrigerated,219.6,26.7,52.4,10,8,107.4,Low Risk
+Syrup,497,8.95,198,44,Monsoon,Cool & Dry,428.27,35.2,69.7,1,2,55.5,Low Risk
+Syrup,490,18.39,141,69,Summer,Room Temperature,108.01,22.9,65.6,22,5,26.6,Low Risk
+Antifungal,396,19.11,442,32,Winter,Room Temperature,234.6,34.7,86.3,22,9,20.7,Low Risk
+Syrup,290,7.91,560,50,Summer,Refrigerated,416.36,29.4,70.4,2,0,36.7,Low Risk
+Antifungal,426,12.7,171,60,Monsoon,Room Temperature,418.81,21.0,54.3,6,2,33.5,Low Risk
+Vitamin,288,3.67,488,22,Spring,Room Temperature,50.59,34.8,76.2,15,6,78.5,Low Risk
+Antacid,13,6.11,226,73,Monsoon,Cool & Dry,233.27,39.6,71.4,17,6,2.1,Low Risk
+Syrup,47,13.36,659,45,Summer,Room Temperature,456.2,39.4,62.8,1,5,3.5,Low Risk
+Painkiller,170,17.72,99,77,Monsoon,Room Temperature,138.65,20.2,88.7,16,9,9.6,Low Risk
+Antibiotic,60,9.83,382,19,Summer,Cool & Dry,71.94,38.1,80.2,1,0,6.1,Low Risk
+Painkiller,352,16.7,320,41,Winter,Cool & Dry,444.15,29.7,48.2,21,2,21.1,Low Risk

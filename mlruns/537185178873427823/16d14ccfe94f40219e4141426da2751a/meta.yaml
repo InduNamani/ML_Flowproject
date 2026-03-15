@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/indun/OneDrive/Desktop/ml-project/mlruns/537185178873427823/16d14ccfe94f40219e4141426da2751a/artifacts
+end_time: 1773580838207
+entry_point_name: ''
+experiment_id: '537185178873427823'
+lifecycle_stage: active
+run_id: 16d14ccfe94f40219e4141426da2751a
+run_name: Model_Comparison
+run_uuid: 16d14ccfe94f40219e4141426da2751a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773580742211
+status: 3
+tags: []
+user_id: indun

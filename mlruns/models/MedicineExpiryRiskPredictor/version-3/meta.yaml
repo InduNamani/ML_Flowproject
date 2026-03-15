@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1773578514949
+current_stage: None
+description: null
+last_updated_timestamp: 1773578514949
+name: MedicineExpiryRiskPredictor
+run_id: 4485cd4dbb28492a8a840d3e68616bd1
+run_link: null
+source: file:///C:/Users/indun/OneDrive/Desktop/ml-project/mlruns/537185178873427823/4485cd4dbb28492a8a840d3e68616bd1/artifacts/best_model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/indun/OneDrive/Desktop/ml-project/mlruns/537185178873427823/4485cd4dbb28492a8a840d3e68616bd1/artifacts/best_model
+user_id: null
+version: 3
